@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SocialDesk Intelligence | News Monitoring</title>
+<style>
+:root{--bg:#f3f6fb;--ink:#18243a;--muted:#718096;--line:#e5eaf2;--nav:#101d35;--blue:#2764e7;--green:#14865b;--amber:#b7791f;--red:#c44545;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:14px/1.5 Inter,Segoe UI,Arial,sans-serif;color:var(--ink)}
+header{background:linear-gradient(115deg,#101d35,#1e3764);color:#fff;padding:24px clamp(18px,4vw,54px);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:13px}.mark{width:42px;height:42px;border-radius:12px;background:#fff;color:#1d4ed8;display:grid;place-items:center;font-weight:900;font-size:20px}.brand h1{font-size:19px;margin:0;letter-spacing:.2px}.brand p{margin:2px 0 0;color:#b9c8df;font-size:12px}.headright{text-align:right;color:#d8e3f3;font-size:12px}
+main{max-width:1440px;margin:0 auto;padding:24px clamp(14px,3vw,40px) 50px}.notice{background:#fff8e8;border:1px solid #f1dcae;color:#76551c;padding:11px 14px;border-radius:10px;margin-bottom:18px;font-size:12px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0}.toolbar h2{font-size:18px;margin:0}.actions{display:flex;gap:8px;flex-wrap:wrap}
+button,.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 13px;color:var(--ink);font-weight:600;cursor:pointer;text-decoration:none;font-size:12px}button.primary{background:var(--blue);color:#fff;border-color:var(--blue)}button:hover,.btn:hover{filter:brightness(.97)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}.stat .k{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.7px}.stat .v{font-size:27px;font-weight:750;margin-top:4px}.stat small{color:var(--muted);font-size:11px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-top:17px;overflow:hidden}.panelhead{padding:15px 17px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}.panelhead h3{margin:0;font-size:14px}.sub{color:var(--muted);font-size:11px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding:13px 16px;border-bottom:1px solid var(--line)}input,select{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 11px;color:var(--ink);font:inherit;font-size:12px}input{min-width:220px;flex:1}
+.feed{padding:0 16px}.item{padding:15px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:14px}.item:last-child{border:0}.item h4{margin:0 0 6px;font-size:14px;line-height:1.4}.item h4 a{color:#1b3768;text-decoration:none}.item h4 a:hover{text-decoration:underline}.meta{font-size:11px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}.summary{font-size:12px;color:#526176;margin-top:7px}.tag{display:inline-block;border-radius:20px;padding:3px 8px;font-size:10px;font-weight:700;background:#eef3ff;color:#315bb5;margin-right:5px}.tag.review{background:#fff3db;color:#946515}.tag.verified{background:#e5f6ed;color:#14744e}
+.empty{padding:38px 15px;text-align:center;color:var(--muted)}.empty strong{display:block;color:var(--ink);margin-bottom:5px}
+.healthgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:15px}.health{border:1px solid var(--line);border-radius:9px;padding:12px}.health b{display:block;font-size:12px}.health span{font-size:11px;color:var(--muted)}
+.footer{padding:16px;text-align:center;color:#8b96a8;font-size:11px}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.healthgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){header{align-items:flex-start}.headright{display:none}.cards{grid-template-columns:1fr 1fr}.item{grid-template-columns:1fr}.filters input{min-width:100%}.healthgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="mark">S</div><div><h1>SocialDesk Intelligence</h1><p>Professional News Intelligence &amp; Monitoring Dashboard</p></div></div><div class="headright">LOCAL NEWS MONITORING<br><span id="today">—</span></div></header>
+<main>
+<div class="notice"><b>Reliability notice:</b> Headlines are collected from public RSS search feeds and matched with explicit keyword rules. Every item remains <b>Review Required</b> until a human verifies the source and context. This system does not promise complete news coverage.</div>
+<div class="toolbar"><h2>Monitoring overview</h2><div class="actions"><button onclick="loadData()">↻ Refresh feed</button><a class="btn" href="data/news.json" target="_blank">View data JSON</a></div></div>
+<section class="cards">
+<div class="stat"><div class="k">Total captured</div><div class="v" id="total">—</div><small>Current retained feed</small></div>
+<div class="stat"><div class="k">Review required</div><div class="v" id="review">—</div><small>Human verification pending</small></div>
+<div class="stat"><div class="k">Monitoring tracks</div><div class="v">04</div><small>Education · Joshi · ISRO · Bullet Train</small></div>
+<div class="stat"><div class="k">Excel sync</div><div class="v" style="font-size:18px;color:#b7791f">Not connected</div><small>OneDrive authorization required</small></div>
+</section>
+<section class="panel"><div class="panelhead"><h3>Live news feed</h3><span class="sub" id="updated">Waiting for first collection</span></div>
+<div class="filters"><input id="q" placeholder="Search headline, source or keyword…" oninput="render()"><select id="cat" onchange="render()"><option value="">All monitoring tracks</option><option>Education Ministry</option><option>Pralhad Joshi</option><option>ISRO</option><option>Bullet Train</option></select><select id="status" onchange="render()"><option value="">All statuses</option><option value="review">Review Required</option></select></div>
+<div class="feed" id="feed"><div class="empty"><strong>No news items loaded yet</strong>The automated collector will populate this panel after its first successful run.</div></div>
+</section>
+<section class="panel"><div class="panelhead"><h3>System health &amp; safeguards</h3><span class="sub">Rule-based collection · No AI-only decisions</span></div><div class="healthgrid">
+<div class="health"><b>RSS collection</b><span id="rssHealth">Awaiting first scheduled run</span></div>
+<div class="health"><b>Duplicate control</b><span>URL and normalized headline deduplication</span></div>
+<div class="health"><b>Source traceability</b><span>Original headline, publisher, date and URL retained</span></div>
+<div class="health"><b>Verification gate</b><span>Unverified stories are never labelled confirmed</span></div>
+<div class="health"><b>Failure handling</b><span>GitHub Actions run history and error logs</span></div>
+<div class="health"><b>Excel / OneDrive</b><span>Pending Microsoft account connection and Graph authorization</span></div>
+</div></section>
+<div class="footer">SocialDesk Intelligence · Public search dashboard · Admin editing is not available on this page.</div>
+</main>
+<script>
+let rows=[];
+document.getElementById('today').textContent=new Date().toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'});
+async function loadData(){const el=document.getElementById('feed');try{const r=await fetch('data/news.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('Feed file not available yet');const d=await r.json();rows=Array.isArray(d.items)?d.items:[];document.getElementById('total').textContent=rows.length;document.getElementById('review').textContent=rows.filter(x=>x.status!=='verified').length;document.getElementById('updated').textContent=d.last_updated?'Last collection: '+new Date(d.last_updated).toLocaleString('en-IN'):'No successful collection recorded';document.getElementById('rssHealth').textContent=d.last_updated?'Last run: '+new Date(d.last_updated).toLocaleString('en-IN'):'No successful collection recorded';render()}catch(e){document.getElementById('total').textContent='0';document.getElementById('review').textContent='0';el.innerHTML='<div class="empty"><strong>Collector has not published data yet</strong>'+escapeHtml(e.message)+'</div>'}}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){const q=document.getElementById('q').value.toLowerCase(),cat=document.getElementById('cat').value,status=document.getElementById('status').value;const a=rows.filter(x=>(!cat||x.category===cat)&&(!status||x.status!=='verified')&&(!q||[x.title,x.source,x.category,x.summary].join(' ').toLowerCase().includes(q)));const box=document.getElementById('feed');if(!a.length){box.innerHTML='<div class="empty"><strong>No matching news items</strong>Try another search or monitoring track.</div>';return}box.innerHTML=a.map(x=>'<article class="item"><div><h4><a href="'+escapeHtml(x.url)+'" target="_blank" rel="noopener">'+escapeHtml(x.title)+'</a></h4><div class="meta"><span>'+escapeHtml(x.source||'Publisher not identified')+'</span><span>'+escapeHtml(x.published||'Date unavailable')+'</span><span>'+escapeHtml(x.category)+'</span></div><div class="summary">'+escapeHtml(x.summary||'Open the original source to review the full report.')+'</div></div><div><span class="tag review">REVIEW REQUIRED</span></div></article>').join('')}
+loadData();
+</script>
+</body></html>
