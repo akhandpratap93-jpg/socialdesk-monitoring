@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T09:01:03.946149+00:00",
+  "last_updated": "2026-12-14T09:05:14.614203+00:00",
   "items": [
     {
       "id": "36474fd8bb665695",
@@ -4779,19 +4779,9 @@
     }
   ],
   "collector": "anonymous-public-rss-bing-pib-rss-search-v10-instagram-priority",
-  "feeds_succeeded": 58,
-  "feeds_configured": 67,
-  "errors": [
-    "Education Ministry: news: HTTP Error 429: Too Many Requests",
-    "Education Ministry: news: HTTP Error 429: Too Many Requests",
-    "Education Ministry: news: HTTP Error 429: Too Many Requests",
-    "Education Ministry: news: HTTP Error 429: Too Many Requests",
-    "Education Ministry: news: HTTP Error 429: Too Many Requests",
-    "Education Ministry: news: HTTP Error 429: Too Many Requests",
-    "Education Ministry: news: HTTP Error 429: Too Many Requests",
-    "Pralhad Joshi: news: HTTP Error 429: Too Many Requests",
-    "ISRO: news: HTTP Error 429: Too Many Requests"
-  ],
+  "feeds_succeeded": 11,
+  "feeds_configured": 11,
+  "errors": [],
   "status": "ok",
   "note": "Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."
 }
