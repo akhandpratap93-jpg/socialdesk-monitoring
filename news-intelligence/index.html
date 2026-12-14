@@ -31,7 +31,7 @@ button,.btn{border:1px solid var(--line);background:#fff;border-radius:8px;paddi
 <section class="cards">
 <div class="stat"><div class="k">Total captured</div><div class="v" id="total">—</div><small>Current retained feed</small></div>
 <div class="stat"><div class="k">Review required</div><div class="v" id="review">—</div><small>Human verification pending</small></div>
-<div class="stat"><div class="k">Social media posts</div><div class="v" id="socialTotal">—</div><small>YouTube · Facebook</small></div>
+<div class="stat"><div class="k">Social media posts</div><div class="v" id="socialTotal">—</div><small>YouTube · Facebook · Instagram</small></div>
 <div class="stat"><div class="k">Latest collection</div><div class="v" id="lastRun" style="font-size:16px">—</div><small id="updated">Waiting for first collection</small></div>
 </section>
 <section class="panel"><div class="panelhead"><h3>Live news &amp; social media feed</h3><span class="sub" id="resultCount">0 results</span></div>
@@ -39,7 +39,7 @@ button,.btn{border:1px solid var(--line);background:#fff;border-radius:8px;paddi
 <input id="q" placeholder="Search headline, source or keyword…" oninput="render()">
 <select id="cat" onchange="render()"><option value="">All monitoring tracks</option><option>Education Ministry</option><option>Pralhad Joshi</option><option>ISRO</option><option>Bullet Train</option></select>
 <select id="dateFilter" onchange="render()"><option value="newest">Newest First</option><option value="today">Today Posts</option><option value="yesterday">Yesterday Posts</option><option value="7days">Last 7 Days</option><option value="30days">Last 30 Days</option><option value="all">All Dates</option></select>
-<select id="platform" onchange="render()"><option value="">All Platforms</option><option value="News">News Articles</option><option value="YouTube">YouTube</option><option value="Facebook">Facebook</option></select>
+<select id="platform" onchange="render()"><option value="">All Platforms</option><option value="News">News Articles</option><option value="YouTube">YouTube</option><option value="Facebook">Facebook</option><option value="Instagram">Instagram</option></select>
 <select id="status" onchange="render()"><option value="">All statuses</option><option value="review">Review Required</option><option value="verified">Verified</option></select>
 </div>
 <div class="feed" id="feed"><div class="empty"><strong>No news items loaded yet</strong>The automated collector will populate this panel after its next successful run.</div></div>
@@ -50,7 +50,7 @@ button,.btn{border:1px solid var(--line);background:#fff;border-radius:8px;paddi
 <div class="health"><b>Source traceability</b><span>Original headline, publisher, date and direct post/article URL where available</span></div>
 <div class="health"><b>Verification gate</b><span>Unverified stories are never labelled confirmed</span></div>
 <div class="health"><b>Failure handling</b><span>GitHub Actions run history and error logs</span></div>
-<div class="health"><b>Social source coverage</b><span>Public YouTube and Facebook results only; no login-only or private content</span></div>
+<div class="health"><b>Social source coverage</b><span>Public YouTube, Facebook and Instagram search results only; no login-only or private content</span></div>
 </div></section>
 <div class="footer">SocialDesk Intelligence · Public search dashboard · All dates shown in India Standard Time</div>
 </main>
