@@ -12,6 +12,13 @@ TRACKS = [
   '"Ministry of Education" India OR "Union Education Minister" OR "Dharmendra Pradhan"',
   '"Department of School Education and Literacy" OR "Department of Higher Education" India',
   'site:pib.gov.in "Ministry of Education" OR "Department of Higher Education" OR "School Education"',
+  'site:ugc.gov.in/Notices UGC notice circular public notice university India',
+  'site:nta.ac.in/NoticeBoardArchive NTA public notice examination',
+  'site:cbse.gov.in/cbsenew/examination_circular CBSE examination circular 2026',
+  'site:aicte-india.org/bulletins-category/announcement AICTE announcement notice',
+  'site:ncert.nic.in NCERT notification circular textbook curriculum',
+  'site:kvsangathan.nic.in OR site:navodaya.gov.in notice recruitment circular',
+  'site:education.gov.in "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR "APAAR"',
   'site:education.gov.in Ministry of Education India announcement OR notice OR scheme',
   'UGC OR AICTE OR NTA India higher education university examination',
   'CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE India central education',
@@ -43,8 +50,7 @@ RULES = {
   "ministry of education","education ministry","union education minister","dharmendra pradhan",
   "department of school education and literacy","department of higher education",
   "शिक्षा मंत्रालय","धर्मेंद्र प्रधान","उच्च शिक्षा विभाग","स्कूल शिक्षा और साक्षरता विभाग",
-  "ugc","aicte","nta","cbse","ncert","kvs","nvs","nios","ncte","iiser","nit","iiit",
-  "iit","iim","central university","higher education","school education",
+  "aicte","nta","cbse","ncert","kvs","nvs","nios","ncte","central university",
   "national testing agency","national education policy","nep 2020","national curriculum framework",
   "pm shri","samagra shiksha","nipun bharat","pm evidya","diksha","apaar",
   "academic bank of credits","swayam","ullas","cuet","ugc net","jee main",
@@ -87,19 +93,25 @@ def resolve_url(url):
   req=urllib.request.Request(url,headers={"User-Agent":UA})
   with urllib.request.urlopen(req,timeout=8) as r: return r.geturl()
  except Exception: return url
+def keyword_match(hay, keyword):
+ if keyword.isascii() and re.fullmatch(r"[a-z0-9 ]+",keyword) and len(keyword)<=5:
+  return re.search(r"(?<![a-z0-9])"+re.escape(keyword)+r"(?![a-z0-9])",hay) is not None
+ return keyword in hay
+
 def add_item(items,seen,category,title,link,source,pub,platform):
  if not title or not link: return
  if pub and pub < NOW-timedelta(days=30): return
  if platform not in ("News","YouTube","Facebook","Instagram"): return
  hay=(title+" "+source).lower()
- if not any(k in hay for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Search" in (source or "")): return
+ if not any(keyword_match(hay,k) for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Search" in (source or "")): return
  if platform=="YouTube" and re.search(r"youtube\\.com/(channel|@|user|c)/",link,re.I): return
  if platform=="Facebook" and not re.search(r"facebook\\.com/(.+/)?(posts|videos|permalink\\.php|reel|photo)",link,re.I): return
  if platform=="Instagram" and not re.search(r"instagram\\.com/(p|reel)/",link,re.I): return
- key=hashlib.sha256((link.split("?")[0].rstrip("/")+"|"+re.sub(r"\W+"," ",title.lower())).encode()).hexdigest()
+ key=hashlib.sha256(link.split("?")[0].rstrip("/").encode()).hexdigest()
  if key in seen: return
  seen.add(key)
  items.append({"id":key[:16],"category":category,"title":title,"url":link,"source":source or ("Social media" if platform!="News" else "Google News RSS publisher"),"platform":platform,"published":pub.isoformat() if pub else None,"summary":"Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.","status":"review_required","collected_at":NOW.isoformat()})
+
 def parse_feed(raw):
  root=ET.fromstring(raw)
  out=[]
@@ -152,6 +164,15 @@ def main():
    with open(OUT,encoding="utf-8") as f: old=json.load(f)
   except Exception: pass
  seen=set(); items=[]; errors=[]; successes=0; configured=0
+ # Official PIB Education Ministry RSS in addition to Google News RSS.
+ official_rss=["https://pib.gov.in/RssMain.aspx?Lang=1&ModId=6&Regid=3"]
+ for feed_url in official_rss:
+  configured+=1
+  try:
+   entries=parse_feed(fetch(feed_url)); successes+=1
+   for title,link,source,pub in entries:
+    add_item(items,seen,"Education Ministry",title,link,source or "PIB · Official RSS",pub,"News")
+  except Exception as e: errors.append("Education Ministry: PIB RSS: "+str(e)[:160])
  # News article collection via Google News RSS.
  for category,queries in TRACKS:
   for query in queries:
@@ -183,12 +204,14 @@ def main():
  for x in old.get("items",[]):
   plat=x.get("platform") or platform_of(x.get("url","")) or "News"
   if plat not in ("News","Facebook","YouTube","Instagram"): continue
-  if x.get("id") and x["id"] not in seen:
-   x["platform"]=plat; items.append(x); seen.add(x["id"])
+  url=x.get("url","")
+  key=hashlib.sha256(url.split("?")[0].rstrip("/").encode()).hexdigest() if url else x.get("id")
+  if key and key not in seen:
+   x["platform"]=plat; items.append(x); seen.add(key)
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-search-v7-expanded-moe-keywords","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"News RSS plus anonymous Bing public RSS search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Expanded Union Ministry keywords include departments, regulators, central institutions, exams and flagship schemes. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-pib-rss-search-v8-moe-keywords-deduped","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Google News RSS, official PIB RSS plus anonymous Bing public RSS search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Expanded Union Ministry keywords include departments, regulators, central institutions, exams and flagship schemes. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
