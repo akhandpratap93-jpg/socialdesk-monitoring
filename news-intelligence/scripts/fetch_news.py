@@ -36,7 +36,7 @@ HOSTS = {
  "instagram.com":"Instagram","www.instagram.com":"Instagram"
 }
 def clean(s):
- return re.sub(r"\\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
+ return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
 def parse_date(s):
  if not s: return None
  try:
@@ -66,7 +66,7 @@ def add_item(items,seen,category,title,link,source,pub,platform):
  if platform not in ("News","YouTube","Facebook","Instagram"): return
  hay=(title+" "+source).lower()
  if not any(k in hay for k in RULES[category]): return
- key=hashlib.sha256((link.split("?")[0].rstrip("/")+"|"+re.sub(r"\\W+"," ",title.lower())).encode()).hexdigest()
+ key=hashlib.sha256((link.split("?")[0].rstrip("/")+"|"+re.sub(r"\W+"," ",title.lower())).encode()).hexdigest()
  if key in seen: return
  seen.add(key)
  items.append({"id":key[:16],"category":category,"title":title,"url":link,"source":source or ("Social media" if platform!="News" else "Google News RSS publisher"),"platform":platform,"published":pub.isoformat() if pub else None,"summary":"Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.","status":"review_required","collected_at":NOW.isoformat()})
@@ -130,7 +130,7 @@ def main():
  for category,_ in TRACKS:
   for platform,site in SOCIAL_SITES.items():
    configured+=1
-   query=SOCIAL_TERMS[category]+" site:"+site.replace(" OR "," OR site:")
+   query=SOCIAL_TERMS[category]+" ("+site+")"
    try:
     entries=google_search(query); successes+=1
     for title,link,actual in entries:
