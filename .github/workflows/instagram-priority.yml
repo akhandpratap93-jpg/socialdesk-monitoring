@@ -1,6 +1,10 @@
 name: SocialDesk Instagram Priority Collector
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/instagram-priority.yml'
+      - 'news-intelligence/scripts/fetch_news.py'
   schedule:
     - cron: "*/5 * * * *"
 permissions:
