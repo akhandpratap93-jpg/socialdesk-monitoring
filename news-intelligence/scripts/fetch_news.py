@@ -9,7 +9,8 @@ NOW = datetime.now(timezone.utc)
 UA = "Mozilla/5.0 (compatible; SocialDeskIntelligence/2.0; public-source-monitoring)"
 TRACKS = [
  ("Education Ministry", [
-  '"Ministry of Education" India OR "Union Education Minister" OR "Dharmendra Pradhan"',
+  '"Ministry of Education" India OR "Union Education Minister" OR "Pralhad Joshi" education',
+  '"Pralhad Joshi" "Education Minister" OR "शिक्षा मंत्री" प्रल्हाद जोशी',
   '"Department of School Education and Literacy" OR "Department of Higher Education" India',
   'site:pib.gov.in "Ministry of Education" OR "Department of Higher Education" OR "School Education"',
   'site:ugc.gov.in/Notices UGC notice circular public notice university India',
@@ -22,7 +23,7 @@ TRACKS = [
   'site:education.gov.in Ministry of Education India announcement OR notice OR scheme',
   'UGC OR AICTE OR NTA India higher education university examination',
   'CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE India central education',
-  'IIT OR IIM OR IISER OR NIT OR IIIT OR "Central University" India education ministry',
+  '"Indian Institute of Technology" OR IIT OR "Indian Institute of Management" OR IIM OR "National Institute of Technology" OR NIT OR IISER OR IIIT OR "Central University" India education',
   '"National Education Policy 2020" OR NEP 2020 OR "National Curriculum Framework" India',
   '"PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR "PM eVIDYA" OR DIKSHA education',
   'APAAR OR "Academic Bank of Credits" OR ABC ID OR SWAYAM OR ULLAS education India',
@@ -35,7 +36,7 @@ TRACKS = [
  ("Bullet Train", ['"Mumbai Ahmedabad High Speed Rail" OR NHSRCL OR "bullet train" India','"बुलेट ट्रेन" भारत NHSRCL'])
 ]
 SOCIAL_TERMS = {
- "Education Ministry": '"Ministry of Education" OR "EduMinOfIndia" OR "Dharmendra Pradhan" OR UGC OR AICTE OR NTA OR CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE OR "NEP 2020" OR "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR "शिक्षा मंत्रालय" OR "धर्मेंद्र प्रधान"',
+ "Education Ministry": '"Ministry of Education" OR "EduMinOfIndia" OR "Pralhad Joshi" education OR "Education Minister" OR UGC OR AICTE OR NTA OR CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE OR "NEP 2020" OR "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR "शिक्षा मंत्रालय" OR "शिक्षा मंत्री" OR "प्रल्हाद जोशी"',
  "Pralhad Joshi": '"Pralhad Joshi" OR "JoshiPralhad" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"',
  "ISRO": 'ISRO OR "Indian Space Research Organisation" OR "इसरो"',
  "Bullet Train": '"bullet train" OR NHSRCL OR "Mumbai Ahmedabad High Speed Rail" OR "बुलेट ट्रेन"'
@@ -49,8 +50,10 @@ RULES = {
  "Education Ministry": [
   "ministry of education","education ministry","union education minister","dharmendra pradhan",
   "department of school education and literacy","department of higher education",
-  "शिक्षा मंत्रालय","धर्मेंद्र प्रधान","उच्च शिक्षा विभाग","स्कूल शिक्षा और साक्षरता विभाग",
+  "शिक्षा मंत्रालय","धर्मेंद्र प्रधान","प्रल्हाद जोशी शिक्षा","pralhad joshi education","उच्च शिक्षा विभाग","स्कूल शिक्षा और साक्षरता विभाग",
   "aicte","nta","cbse","ncert","kvs","nvs","nios","ncte","central university",
+  "indian institute of technology","indian institute of management","national institute of technology",
+  "indian institute of science education and research","indian institute of science","iiser","iiit","iit","iim","nit",
   "national testing agency","national education policy","nep 2020","national curriculum framework",
   "pm shri","samagra shiksha","nipun bharat","pm evidya","diksha","apaar",
   "academic bank of credits","swayam","ullas","cuet","ugc net","jee main",
@@ -189,17 +192,27 @@ def main():
  # Standard Google Search (google.com/search), using public indexed pages only.
  # No login, cookies, API key, or account connection. This is deliberately not Google News RSS.
  for category,_ in TRACKS:
+  social_queries=[SOCIAL_TERMS[category]]
+  if category=="Education Ministry":
+   social_queries += [
+    '"Pralhad Joshi" education OR "शिक्षा मंत्री" प्रल्हाद जोशी OR EduMinOfIndia',
+    'UGC OR AICTE OR NTA OR "higher education" OR "central university" India',
+    'CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE India',
+    '"NEP 2020" OR "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR APAAR OR DIKSHA',
+    'CUET OR "UGC NET" OR "JEE Main" OR "NEET UG" NTA education India'
+   ]
   for platform,site in SOCIAL_SITES.items():
-   configured+=1
-   query=SOCIAL_TERMS[category]+" ("+site+")"
-   try:
-    entries=bing_search(query); successes+=1
-    for title,link,actual,pub,desc in entries:
-     if actual!=platform: continue
-     add_item(items,seen,category,title,link,platform+" · Bing Search",pub,platform)
-     if items and items[-1].get("url")==link and desc:
-      items[-1]["summary"]=desc[:700]
-   except Exception as e: errors.append(category+" "+platform+" Bing Search: "+str(e)[:160])
+   for term in social_queries:
+    configured+=1
+    query=term+" "+site
+    try:
+     entries=bing_search(query); successes+=1
+     for title,link,actual,pub,desc in entries:
+      if actual!=platform: continue
+      add_item(items,seen,category,title,link,platform+" · Bing Search",pub,platform)
+      if items and items[-1].get("url")==link and desc:
+       items[-1]["summary"]=desc[:700]
+    except Exception as e: errors.append(category+" "+platform+" Bing Search: "+str(e)[:160])
  # Preserve previous verified/manual statuses and records; do not retain old X/other platforms.
  for x in old.get("items",[]):
   plat=x.get("platform") or platform_of(x.get("url","")) or "News"
@@ -211,7 +224,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-pib-rss-search-v8-moe-keywords-deduped","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Google News RSS, official PIB RSS plus anonymous Bing public RSS search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Expanded Union Ministry keywords include departments, regulators, central institutions, exams and flagship schemes. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-pib-rss-search-v9-expanded-institution-keywords-social-clusters","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Google News RSS, official PIB RSS plus anonymous Bing public RSS search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Expanded Union Ministry keywords include departments, regulators, central institutions, exams and flagship schemes. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
