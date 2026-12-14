@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T09:07:35.163619+00:00",
+  "last_updated": "2026-12-14T09:08:50.805356+00:00",
   "items": [
     {
       "id": "36474fd8bb665695",
@@ -4778,7 +4778,7 @@
       "collected_at": "2026-12-14T09:01:03.946149+00:00"
     }
   ],
-  "collector": "anonymous-public-rss-bing-ddg-pib-v11-instagram-priority",
+  "collector": "anonymous-public-rss-bing-ddg-lite-pib-v12-instagram-priority",
   "feeds_succeeded": 11,
   "feeds_configured": 11,
   "errors": [],
