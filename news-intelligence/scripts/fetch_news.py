@@ -1,4 +1,5 @@
 import json, os, re, hashlib, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
@@ -78,6 +79,32 @@ def parse_feed(raw):
   link=n.find("{*}link")
   out.append((clean(n.findtext("{*}title")), (link.get("href") if link is not None else ""), clean(n.findtext("{*}source") or ""), parse_date(n.findtext("{*}published") or n.findtext("{*}updated"))))
  return out
+class GoogleResultParser(HTMLParser):
+ def __init__(self):
+  super().__init__(); self.results=[]; self.href=None; self.parts=[]
+ def handle_starttag(self,tag,attrs):
+  if tag=="a":
+   href=dict(attrs).get("href","")
+   if href.startswith("/url?"): href=urllib.parse.parse_qs(urllib.parse.urlparse(href).query).get("q",[""])[0]
+   if href.startswith("http") and not any(x in href for x in ("google.com","google.co.in","accounts.google")):
+    self.href=href; self.parts=[]
+ def handle_data(self,data):
+  if self.href is not None: self.parts.append(data)
+ def handle_endtag(self,tag):
+  if tag=="a" and self.href is not None:
+   title=clean(" ".join(self.parts))
+   if title and len(title)>12: self.results.append((title,self.href))
+   self.href=None; self.parts=[]
+def google_search(query):
+ params=urllib.parse.urlencode({"q":query,"num":"20","hl":"en","gl":"in","filter":"0"})
+ raw=fetch("https://www.google.com/search?"+params)
+ parser=GoogleResultParser(); parser.feed(raw.decode("utf-8","ignore"))
+ seen_urls=set(); results=[]
+ for title,url in parser.results:
+  url=urllib.parse.unquote(url); platform=platform_of(url)
+  if platform and url not in seen_urls:
+   seen_urls.add(url); results.append((title,url,platform))
+ return results
 def main():
  old={"items":[]}
  if os.path.exists(OUT):
@@ -98,21 +125,18 @@ def main():
      if platform!="News": continue
      add_item(items,seen,category,title,link,source,pub,"News")
    except Exception as e: errors.append(category+": news: "+str(e)[:160])
- # Public anonymous Bing RSS search for social URLs. No login, cookies, API key or account connection.
+ # Standard Google Search (google.com/search), using public indexed pages only.
+ # No login, cookies, API key, or account connection. This is deliberately not Google News RSS.
  for category,_ in TRACKS:
   for platform,site in SOCIAL_SITES.items():
    configured+=1
-   query=SOCIAL_TERMS[category]+" ("+site+")"
-   params=urllib.parse.urlencode({"q":query,"format":"rss","setlang":"en-IN"})
+   query=SOCIAL_TERMS[category]+" site:"+site.replace(" OR "," OR site:")
    try:
-    entries=parse_feed(fetch("https://www.bing.com/search?"+params)); successes+=1
-    for title,link,source,pub in entries:
-     if not link: continue
-     resolved=resolve_url(link)
-     actual=platform_of(resolved)
+    entries=google_search(query); successes+=1
+    for title,link,actual in entries:
      if actual!=platform: continue
-     add_item(items,seen,category,title,resolved,source or platform+" public search",pub,platform)
-   except Exception as e: errors.append(category+" "+platform+": "+str(e)[:160])
+     add_item(items,seen,category,title,link,platform+" · Google Search",None,platform)
+   except Exception as e: errors.append(category+" "+platform+" Google Search: "+str(e)[:160])
  # Preserve previous verified/manual statuses and records; do not retain old X/other platforms.
  for x in old.get("items",[]):
   plat=x.get("platform") or platform_of(x.get("url","")) or "News"
