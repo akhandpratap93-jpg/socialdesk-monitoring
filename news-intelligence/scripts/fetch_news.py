@@ -187,12 +187,35 @@ class DuckDuckGoParser(HTMLParser):
    self.mode=None; self.parts=[]
 def duckduckgo_search(query):
  params=urllib.parse.urlencode({"q":query,"kl":"in-en"})
- raw=fetch("https://html.duckduckgo.com/html/?"+params)
- parser=DuckDuckGoParser(); parser.feed(raw.decode("utf-8","replace"))
+ raw=fetch("https://lite.duckduckgo.com/lite/?"+params)
+ html=raw.decode("utf-8","replace")
+ parser=DuckDuckGoParser(); parser.feed(html)
  out=[]
  for x in parser.results:
   link=x["url"]; plat=platform_of(link)
   if plat: out.append((x["title"],link,plat,None,x.get("snippet","")))
+ # Lite results use result-link anchors; parse these separately if classic selectors were absent.
+ if not out:
+  class LiteParser(HTMLParser):
+   def __init__(self):
+    super().__init__(); self.results=[]; self.active=False; self.href=""; self.parts=[]
+   def handle_starttag(self,tag,attrs):
+    a=dict(attrs)
+    if tag=="a" and ("result-link" in a.get("class","") or "result-link" in a.get("id","")):
+     self.active=True; self.href=a.get("href",""); self.parts=[]
+   def handle_data(self,data):
+    if self.active: self.parts.append(data)
+   def handle_endtag(self,tag):
+    if tag=="a" and self.active:
+     title=clean(" ".join(self.parts)); link=self.href
+     parsed=urllib.parse.urlparse(link)
+     if parsed.hostname and parsed.hostname.endswith("duckduckgo.com"):
+      target=urllib.parse.parse_qs(parsed.query).get("uddg",[""])[0]
+      if target: link=urllib.parse.unquote(target)
+     plat=platform_of(link)
+     if title and plat: self.results.append((title,link,plat,None,""))
+     self.active=False
+  lite=LiteParser(); lite.feed(html); out=lite.results
  return out
 
 def main():
@@ -271,7 +294,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-ddg-pib-v11-instagram-priority","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-ddg-lite-pib-v12-instagram-priority","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
