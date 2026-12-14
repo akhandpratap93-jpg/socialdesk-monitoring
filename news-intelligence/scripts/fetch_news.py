@@ -31,7 +31,7 @@ RULES = {
  "Bullet Train": ["bullet train","high speed rail","high-speed rail","nhsrcl","mumbai-ahmedabad","mumbai ahmedabad","बुलेट ट्रेन"]
 }
 HOSTS = {
- "youtube.com":"YouTube","youtu.be":"YouTube",
+ "youtube.com":"YouTube","m.youtube.com":"YouTube","youtu.be":"YouTube",
  "facebook.com":"Facebook","m.facebook.com":"Facebook",
  "instagram.com":"Instagram","www.instagram.com":"Instagram"
 }
@@ -65,7 +65,7 @@ def add_item(items,seen,category,title,link,source,pub,platform):
  if pub and pub < NOW-timedelta(days=30): return
  if platform not in ("News","YouTube","Facebook","Instagram"): return
  hay=(title+" "+source).lower()
- if not any(k in hay for k in RULES[category]): return
+ if not any(k in hay for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and source.endswith("Google Search")): return
  key=hashlib.sha256((link.split("?")[0].rstrip("/")+"|"+re.sub(r"\W+"," ",title.lower())).encode()).hexdigest()
  if key in seen: return
  seen.add(key)
@@ -85,8 +85,11 @@ class GoogleResultParser(HTMLParser):
  def handle_starttag(self,tag,attrs):
   if tag=="a":
    href=dict(attrs).get("href","")
-   if href.startswith("/url?"): href=urllib.parse.parse_qs(urllib.parse.urlparse(href).query).get("q",[""])[0]
-   if href.startswith("http") and not any(x in href for x in ("google.com","google.co.in","accounts.google")):
+   parsed=urllib.parse.urlparse(href)
+   if parsed.path=="/url" or parsed.hostname in ("google.com","www.google.com","google.co.in","www.google.co.in"):
+    qs=urllib.parse.parse_qs(parsed.query)
+    href=(qs.get("q") or qs.get("url") or qs.get("adurl") or [""])[0]
+   if href.startswith("http"):
     self.href=href; self.parts=[]
  def handle_data(self,data):
   if self.href is not None: self.parts.append(data)
