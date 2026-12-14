@@ -1,42 +1,6 @@
 {
-  "last_updated": "2026-12-14T09:26:33.036014+00:00",
+  "last_updated": "2026-12-14T09:52:32.860807+00:00",
   "items": [
-    {
-      "id": "d9331ac12870f29d",
-      "category": "Education Ministry",
-      "title": "YouTube",
-      "url": "https://www.youtube.com/",
-      "source": "YouTube · Public Search",
-      "platform": "YouTube",
-      "published": null,
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "10e1231ef0d18e28",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad bullet train: India eyes Japan's new E10, not old models - Industry Odisha",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk95anY4aW1qa3Vud2IzckVlbXFyQjNjZ0JUMjJnaUF6RjJ2WHQ3dVZRLTMweUhvLTZwakZaU3daRlcxalZObEhESnhWMHlDa2tPSzlMNG5lbFlRTUN1UVpFVlRtbnp2Qm9ackNjek1TbVlQcDRmV3hva01QckpvVlJVajdCaGxMQlk3eFQ3bXN5anVldEZia3MxaktkMU83ckZfOS1YRTh0NlZm?oc=5",
-      "source": "Industry Odisha",
-      "platform": "News",
-      "published": "2026-12-14T09:00:05+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "f05399e6a5e3cd44",
-      "category": "ISRO",
-      "title": "30 Odisha students selected for ISRO visit through Tata Steel's astronomy programme - EdexLive",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQm9oWnA1NDJORGVzUVhTdGhUZ3A3MEVsZWJGLVZabGtNZHNGQ1ZWUTlOLWNuRzBzYmgtVElVenAxR283aUJMWVRZUFdHWEFSNFdXYThxbG8tck56UUlZMWs0OXM3NXBqRElmY0tfU1NBYnVKaEt4Wkx0QmlOQ2pjaFpVcWtTbjI1aWEyd01HS3NEcm82OU9wb0ZsY0FwV3g5UkFVSTdNLU1pRnZSTlMyOVVn0gG_AUFVX3lxTE0xLVp6dEtpXzZpS21GTFFRUmdKOUtlYnQ5cUxLYnBpdTlSN0dRRjVKd3Joc2t3QkNUb2VZeV9xdDVvclh0ZFFNWE1taGQ1SEw1ZmRKdWtpM2dXZC1Xa2RvMTAxQlVuQjFMeTgxeHg5VXJRbFpUTTRmeERPcGVNMlV4OUNqTHJ1ZVdwT1E4eGhPYnRvTWROdVJnM1Q0WHd4YU9XamVNY0U4WV9OS2UwR3poclFtRVNiT2hNVG53WDdR?oc=5",
-      "source": "EdexLive",
-      "platform": "News",
-      "published": "2026-12-14T09:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
     {
       "id": "80e2058bf68befb7",
       "category": "Education Ministry",
@@ -50,18 +14,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "5efb6bb2e9291bb8",
-      "category": "Bullet Train",
-      "title": "India's bullet train takes a sharp desi turn from Shinkansen to swadeshi - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQOTdjdnJkLWtqbU1PNDFHdnpLMFhEc1B2VG5UbWVISkhUeENaM01QQmFUa3BMX0owXzFSYjZVMUlKVzF4d3pldW9SVHlVTEgySG51bi1vRkNLX3M3cUk1M3BfWW9pVmpKSFB2Zk9jejFXYzg0NjQxNW14d2hES3VVWXVvSXptMGFFZ0xUcVlPa3owb1VKcngxdlVrZVl5VkYxWWJIajRjNVBXSnI5b0RNaHdQOHM2S1Y4R0FtSndGMzVmRDd2cUd6R0JyQWptQmxPNWRiZVlhejNvMUxGSGg1Tzl1Tm1RWGdLT2ZnMUpfT2NLT09sYWlyazdlQkdSUjRodzJTODBwVDNYR3QzMmFCSG1CRVYxRk1fTUpyc2I2VGlxbHE5d013S1BqdEFxOWtHT3BjYXNxelc5c3dZRE41aFMzc9IByAJBVV95cUxPM2xJWGtTcEZDSTFRUjNjNnZkUm4wMHNzbGs4dHFGcmNFeEFzbWhDME9udlU3TDNvNHRqUm5TZUR4TnRFVHJRdFNJOWd6SVhScDRSWEVKNWxsOXBMR3V1bzNNOXpIQVd1aDR0VUdPNmxvS3ptbWhSRkJ3eUVKU1p0TFVYcngtYk1SLUlXRzcxRkZ5WG9xdGJjd3QtZkdqVUdtRWJQaHdPdktfb2I0MnhqUHZBMWRQRUVDSDNlWG91UXFBbENmQ0drMVA4cVU3aWNqSC1hZ0lBaUphc3NTNUV5UGJDWm04akxWQW1GV2hyNFhaZi0tdHBpZ3VxNjNDVVdOMDVzVVFZZGhFUVlwczdWTXBZMC1uSFh0SVctLXJuVjR4anc0UWowMUV6WmhrOFhMN1FQcy1raE01eXU3WXJiWDlTb0hGb1BR?oc=5",
-      "source": "The Economic Times",
-      "platform": "News",
-      "published": "2026-12-14T08:46:40+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
       "id": "36474fd8bb665695",
       "category": "Education Ministry",
       "title": "UGC NET December 2026 Begins Across India, Thousands of Candidates Appear for Eligibility Test - boldnewsonline.com",
@@ -72,30 +24,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "7fd40a5ffecce5b5",
-      "category": "Bullet Train",
-      "title": "E10 Shinkansen: India Unlikely to Run Older E3 or E5 Trains on Bullet Train Line - Metro Rail News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50NFNQVFNxMVpMazVISk1kcFotQm42UDNUdkxSRTBDdVdiMmxhX0NhMUhQYzM4VXZkRm5qbWlPVS1fTnBkYVphcVVGbHpjQWU5TnZOc3FsbkJHRXI0a1RGNzRlMExIcFNYSkNn?oc=5",
-      "source": "Metro Rail News",
-      "platform": "News",
-      "published": "2026-12-14T07:07:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "617addeeb6d80569",
-      "category": "Bullet Train",
-      "title": "BEML to Dispatch First Bullet Train Prototype in February 2027, Deliveries to Begin in 2027-28 - Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFkwWi1QOVJ4QlppeGc5cnRWTDBhTnRQekRqbnZSd3NpM3NTLWhvQ1h5dUpmNmFwUjl3MmtudnQ0TDE5eHNSVWdiMUZLaUhWd0E1dEkzTGx3bC0zcGxrNHY5bEVOcGl0RTI3N2xCbHkwMnVHcWs0RlZmNDd0UW9FVEYwckxZazhHbEdjS2xRZ1lOdE9vSXVDNkh2eFpJRlJK?oc=5",
-      "source": "Indian Masterminds",
-      "platform": "News",
-      "published": "2026-12-14T06:58:30+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
     },
     {
       "id": "6125a4512569daf3",
@@ -146,18 +74,6 @@
       "collected_at": "2026-12-14T08:40:44.936502+00:00"
     },
     {
-      "id": "d30741ff921da56d",
-      "category": "ISRO",
-      "title": "Land for ISRO’s Scientific Research Is an Investment in India’s Future: Karnataka High Court Upholds Acquisition - Law Trend",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXBiMXV0U0dGTnVja3Q4R2o3S0lBOHJvVzFscUpQYkhZVnhxQnJHRlY4QlhlUGE5b211Q0Q0alhGUjlBbWhZd0pZUzFsVlNQTWs4T3duQlNaazhET0RnUUV6M3VEOTZsX2s1YTg3WmtLbTRLWVZiVmVfQmphSTZkSGRLd0dpaklaQm5BWFVRUEZtRkhVTGNaODduQWdWNUZjSlVUSTFqSVVqbE5waFZodEJkbjByZDJhRUZ1a3ZhbmdKQlhETlpSbXVR?oc=5",
-      "source": "Law Trend",
-      "platform": "News",
-      "published": "2026-12-14T06:01:36+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "be736f84d66ba850",
       "category": "Education Ministry",
       "title": "IIT Kharagpur graduate's Plan B was an omelette stall. Today, millions learn from him - India Today",
@@ -170,42 +86,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "d1549449cb5b44f0",
-      "category": "ISRO",
-      "title": "Forget about Nasa: Former Isro chief calls for youngsters to join Indian space agency - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVUJTZTVTS0t0dUVPSFBQbTRPbHl0WGtzX0FMRnVyLVFZQXotMldCZk1uVDlmZFczVWFkekZCVHJBRC1SSnhkMDYyeF9FalVoSV9sbm5HcGRkQUhnamNMYW5acTZQM3hCaXF1MWthTnRSNEpYZFhGQm5yd2RVOW5USzBKVkRxenBTVFBxQzEyZ2RHX1Iya01KRVpsWGFidWVvOGJLRC1VdnFjWmp3bENwS2lMWnZCYTZPMl85aW44LTB3dWE1MV9QMTJFUGJVVGZXT3RXVlpvekJfaWo5dGR3eUk2NTQ0WDU00gHuAUFVX3lxTFBDdUd1UlFXOFNXVjBTaHB0ZUhUS1R6ZVJIMXlsU3hxNTJ5SUhrOUpVeDRnX1hjdzk0NHp0OWNfdVZSbDlPem13dS1EemVncU43SXo0bHB6QnNRbjFWaXlKLWpyM3g3anFUc1ltS2Z0UnlVMFFfby1kaVVSNTg4UGl5cnpfTTA0ZGtCcUpXeUpaZlB5eWp4U0kxRmxvWGRlY09OSjFmMzRxanExN0V0clBuMHp2aFMxTUh4ZG9sY3lpYjV4ckU0dTVUMXN0TFZLYXpkUnRFZDVpWlhaLTZmQUNxWDloSWdlal9rQjFDT2c?oc=5",
-      "source": "India Today",
-      "platform": "News",
-      "published": "2026-12-14T05:57:33+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "b0f9549bc4407b91",
-      "category": "Bullet Train",
-      "title": "Ahmedabad Bullet Train Station: Railway Board Member Reviews Metro Link as Structural Work Reaches Track Level - Metro Rail News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TMnZpXzluemVQcktNUFNESE1lRlBVODIwSmt0UGFLMDZ0bkhZOTg5TGFaaHhuY2JjdG8xRTFaZWYxN2NuZUpiUUFiSzJlcGtkcktuZlB3LUZ5LXFMUm9id05STWozV2pGVVhDdzFLemk?oc=5",
-      "source": "Metro Rail News",
-      "platform": "News",
-      "published": "2026-12-14T05:53:09+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "cfacfa3bd843f279",
-      "category": "ISRO",
-      "title": "30 Odisha School Students Selected for ISRO Visit Under Young Astronomer Talent Search - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX2g1UjMxRVBZVnN3N09XY2xpTThQeS1OQkpxZUYxQkx2QXAxRXJXR2E3STJuZHhRY0dFcjk0WFpZQ1E3SDF0N1dCV2h2WWdmWW5rTk85NGRvSzlpUEZ5MkwzU2pvVGpJbElCd3dqN0R4cjluVHpnT0hWYnphNlVNcVNyZ29aa2l1Mkg3ZmlWdTl6RE9RbWxMT29KOUZDbkRTb0ZZZE4ySXdmSnhxeWVLNmdwVzgtNUZFWUpoemFBMVRpZG_SAcoBQVVfeXFMTTBUZnNsVVYwLWVxZlpNMk9Beko4dkRldHp6MUJXS21oMFh4ZUtKTDVNalgyTWNvNUNmNXlBRVVobFNOdEdGeXFMRFlQaFdMR0NkRGpYTFRVVDJHcXhuYVFRVUxHVnJpd2FGY3dRbTJhc0NHMEMyc0lqTlVmSkhHOEZnZ3Jnc19JVkh1T25kVzZEV3AySlpPMU5FVzU5bTk2cnAwWFJjcmpRXzljOW11MWV0dmFYU1UwTVE3bTBfTGp2RGlDY3ZIdWJmdw?oc=5",
-      "source": "Jagran Josh",
-      "platform": "News",
-      "published": "2026-12-14T05:50:56+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
       "id": "81326510b544050d",
       "category": "Education Ministry",
       "title": "Karnataka To Upgrade 353 Century-Old Government Schools Under KPS, PM SHRI Schemes - BW Education",
@@ -213,30 +93,6 @@
       "source": "BW Education",
       "platform": "News",
       "published": "2026-12-14T05:27:50+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "e7140ffbbaf5412a",
-      "category": "ISRO",
-      "title": "ISRO opens free online space training for 2027: How schools, students can apply - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMzVEenpZckRMT3laRmhTQWVjU3BjeVk4cVZMSUlzTWlXYlZDWlhjWHZ2Z0xDRGVfTGpFbDFXWHJ6Wk9BQWFkeC1nMDBCaGtIWFppcjlIeTBLbGttdmlOWFBZekxFd09ILUxtelFnM3lwYVJuYWJRX0VmSnJJc1ZsT01BRlFWaVFGbTNlSFNOUWJvOHkwS3U2STJnZVlrNmlvdnlhbFlCdjhFQThzMjJESFpSZ1F2RDJXRU1KMHdQdG1wWXNVYmQwMmNuSWJGX044QjFxTHZOOXBaeDlsTFVFanVXbFNhV0luaTRXUV9R0gH0AUFVX3lxTFBURGJYZFg2OGdLMEYxelJzV242U0VvZjNnWFkwOUVNT0VJZGc2b2lNWnBzSXRkTDRFV09mbEhmTVZOTzNzN0ppRll6YTRYMXhEZWcxaXJWVVNGUTgycEUwaHFydVZBemVhdElPTG5aV2JnU3ZCZkVwX3ZIMGxkMl8xMktJZGtnTnlPMjVXRGxNaEs4NlhwYks5UVBJX0lUd1lYVEhHbFBoakZWal9zbnRSN3A0aGdqcWh5T1NBZ2NhOVpBOHhMWE40YmZPc0p2MktEWDUwWnN6ZktkMUx1U0d1b1VWM2c2QzV2bm5zZlQ1dUlBczQ?oc=5",
-      "source": "The Indian Express",
-      "platform": "News",
-      "published": "2026-12-14T05:01:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "041fe8d5cf6ce7d8",
-      "category": "ISRO",
-      "title": "30 School Students Of Odisha Win Chance To Visit Indian Space Research Organisation - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2NMOGhHZ0lFWHBwLVhodWZzbko0Wm5rQlUtS3ZEaG1Dc1lfQXl2M2MyYXUxNTQzREEzMTRIRHFfcUQ0UUt2Sjc3Y2RnZXZ4V2ZNZVZnNWxPc3NfdXYwSHhVY0txejFpZGROVklQOERiajkwcUJ0RGY2Wlh1Q2ZjUUNrZFA0TTNwVVJUSkNIUHd5ZXh1QXZQdFZqdTFRQnRPbkVrWTN5SFBKSW1wQlFQZm1MRl8zZFU5dzBZeFdNc1HSAcgBQVVfeXFMTkJwUk5Cb0xwZlNaTWJxRGZUU1pHN3JfdWE1ZFVKWkh1N2Z4ZVY0Y0NiQjlyRkNqMmJkU3FFZWVmN2lEeXZMWmNzSUFPaU9fQ0J6NXYtbW9mVjhrNnNVLUZoWVNzZk43T3Vucm84MU50VzJudENHM2c0eHJiVXN3eEZ3S2E4d0l6NThNRjBtUzFPUkR1aEw5QlFhMTZjbEpsdnQ1SjZkVk9peHFBdl9HcDI3R1Q2bWlfSUtqTmNWWUtDTi0ySGZNMVU?oc=5",
-      "source": "NDTV",
-      "platform": "News",
-      "published": "2026-12-14T04:48:59+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -302,30 +158,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "67767b01442160c2",
-      "category": "Bullet Train",
-      "title": "Bullet train project: India to insist on latest Japanese offerings; refurbished trains not in plan for Mum - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQS2hick00NkVyblh6am91d0lSR3E3c1RyWFhvWVZIZF9RSmtuc0J2QzNoN3lsUXpkZ1NKS291azFLN3IxTFpqZ3ZrcDMyeGNqX2p0LUNYY3Nla1NjZEhaSTFoMnlDRnpEWnpMcjVNNlFVeG1UTl8wdHBPLVdWUUVuNm5qaFBrcHFreWd3bHNMc240SUFMN0F1aHhZMUZhcHZLQlVGQ09MRTFfUjdUaVBhMUV4OS13WkJ0bmhnM3RYcktkTnROMHhMN3lkY000OGlaR1k0UmJ2ZUFLX0ctb0tHSGRFR3hWdWpVWDE0OE43NWtBTWZZa2t0ZnBtN0l5Q0x5YU5rYlhsUk1PS3ppa1B6U2NDZWpxczI0TGVfWVMzeEQ3VENOLXNOYWhGa3JOczZKQkx6QXVPRjdJTjY1SWFDZHo0S3fSAb4CQVVfeXFMTkI0b1l4RHdWeGNZVGlrTGpqR0c1Z3dPRGlNai0wVElRQUhTMjdCYmRvTlBtQTJhWkZ6NWJNenhsUXNrSXRMaXVUeHdOalhMZDNPMTZKNHNYdHNVNEZ3YV9xY0tOVVVKQVVYLVlsSE4wS3RmU3VmVk5iX1p0RFdhcTNGbXB4MWltZW9JaWI0Si0waEFZVDZQSkdGdWYtaFU4RjRxbU1lOXhHNjVOQVk4SlJkWmI2S1dRZlJZZ0ZQR05kM0lpM2FrLUNNMU8zUS00UUp1MDVjb3NlYVBhZzIxUlNLeV9aUk43RmFIbndFZGc1dDJnWEtCSmpQZ0MwV3RIdUZheHhrWHhzTmR2eUY1THAtOFFoY1FyRDhMUDk4T2thaWU4TXozMkxjdV9rclAyNk5mclVrbFEyQ1hCelNR?oc=5",
-      "source": "The Economic Times",
-      "platform": "News",
-      "published": "2026-12-13T19:40:36+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "df6357da579156a2",
-      "category": "Bullet Train",
-      "title": "Bullet train project: India to insist on latest Japanese offerings; refurbished trains not in plan for Mum - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPMG1OWkhfYUxtRmNOWUVDajBBSkpfYWplRTZZdHRuSVR6bHJpX0ZqNWVPckcwaFlqXzBEbTNvZERFYXQtQktsZHZsQnBQanR2ZUlqOFdkX283WGtGU0tvbVZydW5lLXlGVkhTaGxET21KeGNJYUpHazhyVWRlckFzYTFvOERnWHVzVW81bGlEZGx2ZUctRlpyTFRXNFNaaWdsNnoya193Z3IwS0toM1gyN2Flcld2NVFwano2c05KZGczNkxHMjJsOVY3T0hpTTVaeWgzOC1iYWZ5dHZxQUNxeUNBLTNSbjZzS201TnV2RW1oS2tmYy1PcGN3TlAwMWcyeGg1S3Q3cDhTaDdvd3FWd2FvbTFvaUZvOEEtVG1CTHdDWmhIWWxWVHllUEFMUzIzcE5kVjhCeTnSAb4CQVVfeXFMTkI0b1l4RHdWeGNZVGlrTGpqR0c1Z3dPRGlNai0wVElRQUhTMjdCYmRvTlBtQTJhWkZ6NWJNenhsUXNrSXRMaXVUeHdOalhMZDNPMTZKNHNYdHNVNEZ3YV9xY0tOVVVKQVVYLVlsSE4wS3RmU3VmVk5iX1p0RFdhcTNGbXB4MWltZW9JaWI0Si0waEFZVDZQSkdGdWYtaFU4RjRxbU1lOXhHNjVOQVk4SlJkWmI2S1dRZlJZZ0ZQR05kM0lpM2FrLUNNMU8zUS00UUp1MDVjb3NlYVBhZzIxUlNLeV9aUk43RmFIbndFZGc1dDJnWEtCSmpQZ0MwV3RIdUZheHhrWHhzTmR2eUY1THAtOFFoY1FyRDhMUDk4T2thaWU4TXozMkxjdV9rclAyNk5mclVrbFEyQ1hCelNR?oc=5",
-      "source": "The Economic Times",
-      "platform": "News",
-      "published": "2026-12-13T19:40:36+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:46:12.219711+00:00"
-    },
-    {
       "id": "1ee5b0bec3e953e6",
       "category": "Education Ministry",
       "title": "512 Govt School Vocational Alumni Land Jobs At Samagra Shiksha Mela In Rangareddy - Deccan Chronicle",
@@ -357,18 +189,6 @@
       "source": "The Times of India",
       "platform": "News",
       "published": "2026-12-13T15:02:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "89c88402b8ae2629",
-      "category": "ISRO",
-      "title": "‘Investing in India’s future’: Karnataka High Court backs 81-acre land acquisition for ISRO - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzd1bEJtUnF1QlVxRE1mZFhIVGlUaHdfY1lkTlJ1TnFidUo5enF4aHBBQ0xXWWlRVHlYcWFHYzN5V2gxeHprc2ZZakxUTjhYaDBneFhRRzAxeHNDNWN3N21DUk45VlZVd3MzMDNJb0tNalppbVNQTzVrX1lPTTc5TzlsVDNnSm1NX0ZTczhPSFFCUzhUamxiMEd1ZG9SdzljMnlhemlsMnIxWVo2Smhz0gG2AUFVX3lxTFBEaXJiMmlHRTFtbXo2SGJvbTg2VXRPWDJvbDdfM2g5S25QT0NNNG10TjFtSmpZM0hVV2ZybWNVWXljWjZqdnhFbm16V0xwTWlvZy1UQ2xlaUxxd3pydXJ0UC1nV2hyazl1anBrSkZCNFZFTThzN0h5R2pNaEowbFdNVEJYb0ZCWUhIa1hBVi1iQlhoN0NUTlpKbUVfTEg2emYxM2t5VzUwZm8tRmxENEx1X0V1R2h3?oc=5",
-      "source": "The Indian Express",
-      "platform": "News",
-      "published": "2026-12-13T14:38:00+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -422,18 +242,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "9bb2605d41bbf21e",
-      "category": "ISRO",
-      "title": "30 school students of Odisha to visit to ISRO - ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDZvRGhyWkoxVmpITi1mSENYV0VJbmlBQkZtXzZjMUYyaXVxRkU4a21rbThJN0RsSXd4UlYyX3lmcVoxTEphb2xSR2dlSGFCXzhoa2hjYzkzekNxYlU4cThMdkpoNWN2VFpaaUx1Xy1scGRhcXotdkFKbG9XdHBLRW9GeVhhQ0HSAYwBQVVfeXFMUElfQmpudzdRSHhiX0daMlRyMC1XMm1OT1ZVR0locXhMczVzeHJGZ2FhTS1TWkgwbHp5dnVEMzZRb2dEM1hNaVFFQ0dYNFNuQU5xMGhqTlRhMXFHTXlqS2ZENlZJeHdZRkZfbFJWVkU3NlMwTHBNeERVREpsdGJYQWFxOG9TY1lzSDQ2M1o?oc=5",
-      "source": "ThePrint",
-      "platform": "News",
-      "published": "2026-12-13T12:46:08+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
       "id": "3904572708c3cbf6",
       "category": "Education Ministry",
       "title": "IIM Indore plans student intake expansion with Rs 500-crore ABHYUDAYA campus project - ET Education",
@@ -470,30 +278,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "9130c7f9a3e37ca9",
-      "category": "Bullet Train",
-      "title": "India's High-Speed Rail Future:Building a Standardised Path for Expansion - Press Information Bureau",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjNEprWlVKLWhfWjlaMDRsNkdiZ09maFRyNjB4TFBfRFhVT2ZJd2tzNHJIWUNKSC01Vkc2aFdheHFzOEhNa3FraktyaGJLWDZTakZqby1LcG1YT05ydXdGeFF6d29ETTJvaWYxdkdKVnpRTDRYZzcxWEtDbw?oc=5",
-      "source": "Press Information Bureau",
-      "platform": "News",
-      "published": "2026-12-13T11:24:04+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "71f297431e04a1d9",
-      "category": "ISRO",
-      "title": "ISRO offering free online space training: How you can apply - NewsBytes",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3ZYZ05oS19OWVhHbldGdGJmczQ3ZjQ4c3dIZV9PMTU2U19RcUV4d0RxQy1WRWJLZUNQOGxrOHZHQl9HRVJ5Ty1KcGtDd3FBRmJscnhMVHlyTkRndTBnSG9SUG45RjlJTzRXRmVtRmZXbEpBTUdLdFFMSG5jMDBVcmRLT3dOWEh1Z1pyUEhkT0FRY2UyUjFQWlo4Z1djcmxPTl9HZ2pSdW0?oc=5",
-      "source": "NewsBytes",
-      "platform": "News",
-      "published": "2026-12-13T10:55:09+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
       "id": "356516c985a83196",
       "category": "Education Ministry",
       "title": "Defence Minister calls for doctrine-led military drone development at IIT Kanpur - India Today",
@@ -501,30 +285,6 @@
       "source": "India Today",
       "platform": "News",
       "published": "2026-12-13T10:36:34+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "1f98e90f606efaf3",
-      "category": "Bullet Train",
-      "title": "Railway Board Member Reviews Ahmedabad, Sabarmati Station Upgrades and Bullet Train Hub Progress - Gujarat Samachar",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdG5UTjNlZVVORmFwcGZhY0xHWVZMT3lWRndzbDdtRUVXc0ViZUZDbFFyRm1fdWhuVzNlemwtMGQ1cWpYX0hveWZQZGs2Z2Q4WXhDb3U2T0J4RmtlaElnTFpwd0VzR0dBemowWllHMUw0ZndEdlBPNUp2MVM5VXk3SXE5b0ZfWWZsSXRZZUs4VWNTbVBNUXlDX3Y2TDltRlMtY3dpQTZUS0w2NmNQZ2wxb2h6WWJCWExnTC1kb1g0cGsxTmR6cU5oQ1ZhWEMyOWI4dTlpa2Fua0diSFJfeGFlTVVZUGl3aklWLW1Xd3FqZw?oc=5",
-      "source": "Gujarat Samachar",
-      "platform": "News",
-      "published": "2026-12-13T09:56:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "512bddf1f6202a4a",
-      "category": "ISRO",
-      "title": "ISRO START 2027 registration begins soon; free online space science training for UG, PG students; check dates - Careers360",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeTJHa2JtTHJIczFYaTZENWh2SjJmSWN6OENBVktvN3RWYlBCTWtNMkNzSjBVNkl0VEJSZkVuUzluZG41cW5RU2dEbklQM3UyeDkySmJCTWgzMzlUZVQ5d3d3SFFCYjdDdTF5YUtVS2xaUVFIWFMzYTQ2SDlkZFRLdFI3SzJOSGxXSFBTNWgxbXpWWUR0MXc4aDBDckFXaEhfLXp1SzdXTlRoUHhaYmZLNm1jclo0ZVlxMFc2UnJKUEFWTmxKS2pBbjVkZWR4SG_SAdQBQVVfeXFMUFBMcHFFeGo1ZHFRRlZ1c2U0bU13b2dxN2JaMVlaTXU2TkhfV3pWNXM3NzB0azNQMzQyeXFydFUxaFo4LTZhWFFuSGpCVk15bXM3c1dYenNHZlB3b3QzN0xVX0NfaXZuVU5sekhPRjlLOTRMNVFKanZmYnFiVzJfRmNYZEVQcjhQZGdZb3RSVjM4bGI0NUJ3a0MzWV8wZUlTNDEtdlhENHdfZlh0SENtQU9HMW42bGs5bE5VVGlqQm43bkFXa2RXZGdjNnlRVXIxWEkwTnE?oc=5",
-      "source": "Careers360",
-      "platform": "News",
-      "published": "2026-12-13T09:28:15+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -566,30 +326,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "734e1b2a59832054",
-      "category": "ISRO",
-      "title": "ISRO launches free online space programme for students - FlipItMoney",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFFfaDhBazBsNXV6MUl3MWlKRDVhMngwMjNrdTdYcGlzX2x4azVrUkJEb3ZLQWpoVjFxR1MxYnNPWmJscTBQRlQxekVseVRtRlFUM2VmWnZEdlZXYmktUXFKaU12VERLTERzYklyU2hYMFVoSkk4dm1weXlJZHRITEhDbm5ZaHVF?oc=5",
-      "source": "FlipItMoney",
-      "platform": "News",
-      "published": "2026-12-13T07:48:42+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "31240046ddef3bda",
-      "category": "ISRO",
-      "title": "ISRO START 2027 free online course: Students can explore Moon missions, space science; check direct link, - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNEhNbXRURVl6cTNVMkdRZVlWd3Rsb3NmUmVhQjM5RFFkXzFJdVdVYTVFLUx5SFA4cmZpTVBzV2ptYU9wNmJIaXFTblBRZEVKbi1qQTBBX1ExMmpYcjJMd3g3SDZSM0ZVdEMwYVpuV0d0LWdKZ29UTWdZYi1WbGs2VThDVzlkcGI2V3pJLVBtMUR4WHZTZkU1Zi1nRmp6R0ZxMGVlQmlsN0k5SFZLbVZORTU4a1RGTnl5bHd5My02Y015UG51bFJaVVRydjk5NDl1dnBsZGZfS21zYzJ0b09wcUFZVlFuWjhacUNmekhlYUFGME9KTF96aTJVbFFybjBNS3dhVUZuaGs5SXpSNkNzQTl0OHdwTk5JWXfSAZ8CQVVfeXFMTUZmNU0zZlVRdDRLZFVxRjVNYjdYaVB1TEw0T1JEbEY3R2EwWUNRQnFFM1dOSy1Gc1NHY0JtZlV5dFZLZ2FOdEVBRnZRSV80LWdIMFBMWll1Nk1YUS1UXzAyOFRTNFMzSi1RRmhWNlB4YWs3ODdINHhETTZuTVZyN1ZJem5CV25PV0ljSGFacjcwSHVGSzhqRzdTbHRlalpiakJvUlJQSFFYbEZxVDlwdDkxSjJlM3hQUFI4SHlfWUpFenVsUzZEenQwSnFDbEo5SjVzdjR5QUNNd3lrLXpyOGRQZUtia1d4ekFGR1JoN2tmNUZQV3Q5T0lyNzlpTzF1WmhSeHE3WGo0eGhaRHZZR2xyNFl0eVlZc2lXWGR1aVE?oc=5",
-      "source": "The Economic Times",
-      "platform": "News",
-      "published": "2026-12-13T07:31:28+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
       "id": "510bd1129112230b",
       "category": "Education Ministry",
       "title": "Defence Minister To Inaugurate India's First Military Drone Technology Hub At IIT Kanpur - NDTV",
@@ -597,18 +333,6 @@
       "source": "NDTV",
       "platform": "News",
       "published": "2026-12-13T07:30:32+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "a3bccb5d8ffbbc6c",
-      "category": "ISRO",
-      "title": "ISRO launches free online space training START 2027 on \"Possibilities with the Moon\" - FlipItMoney",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDZyZU9raU55dE5Xd1ZJd1N6NWRYNDQ2cTVqbjd6QnY3b044YnBPZ041bXBHZkxKaEowZUJmZEtYMFBGTFBJWEFqcXFyY2x2NkY2cmc4c1gxZHFESjZiUnZSUk5xd2dGcDNmZnpfRmZ5SzVCVFBDNU1GZUJBZE5MdjY4VVdGZHdYOHJJQW1kVFlCazUzeUFtMDVmZl90c290ZnRrU3R4VkhhNWpfVFE?oc=5",
-      "source": "FlipItMoney",
-      "platform": "News",
-      "published": "2026-12-13T06:53:30+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -626,42 +350,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "9af60591af5cdafc",
-      "category": "ISRO",
-      "title": "ISRO opens doors to space for students with this free online programme - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOUdEZ3lWYW5fYzZ5Wld5MFBPSldNNXJ6aHVMTFcwYlBtS2JVUGt1c1p0UTFmYUJBN3pnYkxINFRlSlBrWTk3OF8teUs0M1dhNTlDZkxWYWlEcm1XY0UtUVVXaktYUEE4ZnBZemRlcnE4MzN3dHhiMzFsUTV6am9iTUVvdnFJWFBieHVjamZXSmtSUXhqb3p1MHB2Z2ZteTlCajRGWmNXWVc5ZW1JdjNkWTBPcFRjREVfUFVjZ0Q5SEJMa2p0dDloOENTS0dJVnFhbnVjRlFrbEhlN2JBNmNJbdIB5gFBVV95cUxQSy1wV1dOOHRQWnNFM3oycmpjU0V1T0NFcm1JMjVEQ2p6R2QyRFpjR0N1TUxyM2V0UUcyQzhKdFYyS0s2UFkzeW95SzgxSl9zZlktNTBKOUU2MU03ekN6c0NURVNUdlJXbWc4RlN3QmJXMjVFM1AtbkVpZTB5S0pHaHBVbXkzMUY5TkZkaVZvcTcwMzhpLWFUNXZ6UlI5eUpKQWxDZEdSc01ibklXbDNCcFNrSHJrTllZd0ljTklCUzUzenVnQ3ZhcDVNWlRub1Y5MzhJUUVGWnNOcl82YVh5aTJqa3Qzdw?oc=5",
-      "source": "India Today",
-      "platform": "News",
-      "published": "2026-12-13T06:39:45+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "dd51f3ba9c067b81",
-      "category": "ISRO",
-      "title": "ISRO Announces Free Online Training For Students Who Want To Learn Space Science? - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkxfTFViczlzbU5EZVo2cjZaUHN1ZV9aNDNzUnc0ZlFyWmJvSFlTQWdHTlFvTERKSndCUUVDOFNQQU43bkhpOHRYT2tLTnhSNU04bW1PdEs5V2NlejczVE9ESlFxbjA4UDhBZjNlbV9CaEZ3OHdNR21JVFdEUk5SMlhrbTIzY09BWHp6YjEtR2hoWGdqeVp4RmFjN3JVcnBuUVJ3SU5fMHdKVkNVcVhVWFFlRlpsUHJIZUhUOHg0N2o2SFZX?oc=5",
-      "source": "NDTV Profit",
-      "platform": "News",
-      "published": "2026-12-13T05:48:12+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "0603893a29a87f14",
-      "category": "ISRO",
-      "title": "ISRO offers free online space training under START 2027: Here's how students can apply - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaGxJeTlrTjB2MG9kUnhWbFhKbGViTFNDdHhYazkyaWxocS1mTHNOQ2JuRlh3VDlxcGtfWnI3TzBrNG1LQVJVYndwbFlwbHJUWDliZUlyMkFqa09fUHo0VC1wd0NHM1IxaTFiS0ctR0pFZjVRZlgtdUtlN0JWSHpuTzByRl9LQnQxSXB6aEpHUk03ZUJuVDVoMkZkVHdyNGkzZDlWX0hNVTlhdThqZDJvUlZKbHdvbXBsd2t1bHVpejNOQTJWeFBMVVNZc2otUXdqZi00anpyMlgzYXhfcGRXeDZ5ZjV4VmRWLTE2VW03N3cyclnSAfgBQVVfeXFMTkNER1ZfZl9kZnBBNUQwZy1RNWF1M3RPYjU3VWNDSkpXOEdGdjBqV2lPLU9uUm15ZmNXdkxIR3o0alhuNS1RYjhsNWtpVk1iMlIwdmVtTDVNdURLa3M5Z01qS1B4VnRXc25XcDl6LW80Ql9lS1pVbWJyeEdlSElET2s0U3loSm5TY1ozT0NEeDVXZXpibmZ2ZW1vOVh4TF9MVUJScFZIcFB0NmdpWTlRZzlNd1VFM3YtVHNJTFgzVmRNY3JFZDRHaXd0Qk9QWlRMdG8tN3l5dXZkRHZOWEt3ZGRiY3l1Wmdyb0luYjMxVkd1ZkdIdWZ2SHk?oc=5",
-      "source": "The Times of India",
-      "platform": "News",
-      "published": "2026-12-13T05:29:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "848acc8bf8462bfd",
       "category": "Education Ministry",
       "title": "NIOS Launches ‘NIOS Mitra’ in Shravasti, Targets 2,000 School Dropouts for Re-enrolment - tennews.in",
@@ -672,30 +360,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "979f4b283ca5cd13",
-      "category": "ISRO",
-      "title": "ISRO’s Biggest Milestones in 2026: Complete List of Launches and Upcoming Missions - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRG0zOHB2aFY5dE8weVB2dS0wWDhZQjBZSFFHQU40VFVsbG4zUkp0c3VaMFh5MUh2dHFETHpiVnVyUEVJNF9PYmNNZDNWenR3ZThjVS1FQktDZ1QyUXphYkJSekI3Yk8zVHFnQ0s1alQ5QnZZTFZhdE9PQ1BjeHhpUk1ENWpPUHJXUFprRHI2VWVZT19VcnpKRUQtTjJCSVJxcHdEWEd4djAxZ19PMnl5YkJzUU53SFRLOWw0ZkhjenhVRjFlMzZVY0xHRlRrY2hrLVRJMNIB2wFBVV95cUxPY2k2S3U4d1p5d0VoZndqSlVVdnNmWjZpMnZQV1pzXzgzOFNwMW1BNlc4TGhqRUQyQ05UTFg1S3lZNURPckJtdnlBZlg4OC0tQXAzdEpLVGlSUjdDVUxuRS03ZmpiN0dYWWVzSWRuTHBZUHdvS0ZzZXFQTGNYSkVKYWZraFNfX3Z3LXZaWkc5bWlvSExBcG9ESHVPYU0wY0dhSlhjbzNSbHpHNS1GQzU1WG5HMHc0TFluZlpaOGE3c3ZEQm1yUkdhd0daUXlMNmE2SmIyUUlPYnFPaHM?oc=5",
-      "source": "Jagran Josh",
-      "platform": "News",
-      "published": "2026-12-13T05:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "a29826faea67c7c2",
-      "category": "ISRO",
-      "title": "ISRO Invites Applications for Space Training Programme for Students, Check Eligibility and How to Apply - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSThQVkNXNlI4bmVaRnJFWlVZUHA4dktOcW9jVjdEdFM0RnVrNU5ON2lGbUhQdWZiejY2RjNXcWd5cWNxSS0zSjdTc2pTT3MwTTFCOUlpSHF1bWhqYVNGeUhnMU1wU0RHX0lJa1BJU1owNmZNa1g4SUtnOUhFbUR1STJoUU5EOUhiYUUzSEY3OEIyUTR2bVFDU0ZrQk4wOHgxRHI0bmQwcEFtNUVIT3hadi1hS1B6bTNjWUlraE8yem5vbTFLM1hCWDVXOTBFakN5OWVrVlgyQnPSAd8BQVVfeXFMTldqdkJSSGFROXJRSXFPc2VRdFlfVy04dnpoNWNrN296cW9UaHJGU2p6ZXRmOFdDU2JrZm1tTGZNVzhPTU1jWVBBemN0S0NRUGFRQXhDTmFyMjRWN01SeUxqV1piZVVkNEYyTWMzUzFrRlZpMUJpemYtdUw1dmxWYnBVMURheXhsYWREME9VWHdPNmNobVBWaFJKVHF5VUFRRWhhZ0d3bkxFeTVMNENEdHdfb0VfTmdkakNaTGNYaXVwblJHWEdvdDUtendOZlp0cV9zdmVTSGREa0ZSUTdUMA?oc=5",
-      "source": "Jagran Josh",
-      "platform": "News",
-      "published": "2026-12-13T02:55:15+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
     },
     {
       "id": "777dec2b9cb7a86e",
@@ -720,18 +384,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "21ddf694277f0372",
-      "category": "Bullet Train",
-      "title": "Japan prepares Shinkansen trains for India's NHSRCL - Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2ZFa3BsanVkcW5BUjJmSUkzbXY1TzcwVERRa21sNHV4YVlWZ2FkN205VlhrUFktRlhvUTZnZ2FfVWdjUEl5TFd2cEtpYkhyTWgyemJINENfMm5YUVlUX2tDVU4xekpIaWh3bEMzNXVDNHY2cmoyamFUaEZQSDJIZUFMcjdCMXowVlpEX1ZMUjd0d0ZYSEhHMTNlUnA?oc=5",
-      "source": "Notebookcheck",
-      "platform": "News",
-      "published": "2026-12-13T00:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
       "id": "6960e3356bea999b",
@@ -770,18 +422,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "1f458552aef59192",
-      "category": "ISRO",
-      "title": "ISRO Online Space Course 2027 for free: Here's how colleges and students can join the Space Science Training - Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdGNSSUt0My1SSk9qV1pGbEg5eUlUWjFlOWM2X19LbXl4NFFldVRHdXRhSWpOWDYtSUtjTHZmdWZObGhydlR6WURwUkFKTUNWUVZ0emJrV1lNZVRnMGtJMHBLaDF5dDc2czBuSzBPUlpTaF9GcVNIM2NVS1hoWkxYdVRZVFdiM3JSRERNbmdJMDBBZW5PblR1SU5NelJWbGtLZEVlb2Z5amg4akgyLVRfbUhqdk1kdzVOaVpCaFFjRGllZmJVRFFtU2hjWEpwc0plMjMwYTdoNmlVdTlsUHZnYXBnRlB1Y0U5T0ZGQmJaZEh4MlF1ZEotbFBkVE0?oc=5",
-      "source": "Education Times",
-      "platform": "News",
-      "published": "2026-12-12T19:21:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "7ce885e8044eb64d",
       "category": "Pralhad Joshi",
       "title": "NEET may go fully online from 2027: Education Minister Pralhad Joshi says the Centre will decide between computer-based test and pen-and-paper in 7 to 10 days - Education Times",
@@ -789,30 +429,6 @@
       "source": "Education Times",
       "platform": "News",
       "published": "2026-12-12T19:08:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "0783c862ebd4d002",
-      "category": "ISRO",
-      "title": "Former ISRO scientist stresses technology education, social awareness in schools - Telangana Today",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAySDFVWW5sOU9PU0s0WFE3MjZpTEdiM0VPRjhTeGdOTTdsSFhFLWZfUUVzMmN6ckV4ZDFBZUJhMmxpbERKZzV1YXB5N293a21rcDZBUjNEa3pVQmV0UHYxSy1remgybjF0eVA4WTdhNE1EMnc2S2Jra2gyQXFmQWM?oc=5",
-      "source": "Telangana Today",
-      "published": "2026-12-12T18:33:03+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-13T22:07:43.449660+00:00",
-      "platform": "News"
-    },
-    {
-      "id": "7bf4cd0043550345",
-      "category": "ISRO",
-      "title": "Should private sector get a bigger role in space program? Former Isro chief answers - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbWx3b3Y0dnM4SzdwbGlnVVUxeHVsaW1jczNTTDBQOVVfcmh2RDRfWFBIU1NKNWhjN0Fva0NkNFMtVGRnbExnX2MtUk9feWlseTJBZXNfbHd1cndXelFWU1lBRWJuMHRwODdmTDlYaXdsMnhaSzFFUjV6WG9mYXVfRWRKelFZWXAtX1JEckt6eGZWV3pIdGNROUltUXdBbXlmSUtKdW14d1BTUWxDTlRlbm1rTFpkeVV4ZnFDTTVLeHJxLTBCNDAxbDdxRVM4c1R5NmNqMGNhS0NCajVwX1V2MjRDTFBSVFnSAewBQVVfeXFMT21FS1hIUkFLLU5ldnVqXzF0QWc4RVpCWWdURFBDa3p0Z3oycHd3eHQ5bVVBeXgwOXZUcXBxU0Z3UFNsdWo4WGdGRkhzaDZhcDc3bDBEMlhOUGYtZktqdWgzRlBnbEpyYkNhUnNRRjA3NU44R1VjN24zOUlGVU5GcXFRWGRJYzVlVDlNRkhLVVVILWpUR0trMUVBdGsxMnhhQ25VR1A0QkpFUDRBbGs1WEpMdDBvbk5TVjJ4cEFNZTJMNGtKOXZjcTdvU3NYY2xjem1ERlZGNGE4SFNyWUtpWnVBd2tlcDJjNkY2MHc?oc=5",
-      "source": "India Today",
-      "platform": "News",
-      "published": "2026-12-12T15:44:31+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -830,30 +446,6 @@
       "platform": "News"
     },
     {
-      "id": "d4d6b36f354a8139",
-      "category": "ISRO",
-      "title": "Former ISRO Chief Dr S Somanath On India's Next Big Space Ambitions #BestCEOAwards - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSF8tZ3B2Zm1ONzNkNHdzajEwLTY1SGpKM2F5TER2WHlhWUdNWFZtOTVsWDV4WnE1RW1LN1J4MGxMWWNERUpGUFdjVVgyN1NOUXNsSGZManVtOFN4bE50TzhqXzF6dUhabFZvUnFIYTRtNmFsakdsaHBaS1JuY012TVl1WXl3WlVaUmM0dTIxWXZyWk9oVHdpMUIwcnN0NzB6NE1NMmVVLUtEd0x2R3pvWGhadzkwX2FjS0h3Ry1zUFFuemdCTjhTZjFXNGd5NHI0NmNRM3BsX3VsTDl0ZVdLdNIB5gFBVV95cUxPNVBjRUhNWGNmb01yX3F5eEFXaGJfNjl6UWdmUjJCeTBQcXdJUnc2d1BILW00b0NfRlVlLVRrTXpfTmR2OTlnMGtoR1U2TEhPWlZlcGtid29qcjJqSDBaWmV6RDY3M0VYZU82WmcyRHVwUDRkU185TlJBSEZ4bm9MRnREZkVrY3NaWm1OZ016QUVfdzZzSG9wcTZTMmFNQUtsaG9fWk1rTTRLRk13TmVtU2ZqZTUtRWV4ZUs1QmdiYmtJZ2FXTmlLSUlZS1A0WUd6b0hkMEpmRXZHeU1sWWZjYmFQQUxoZw?oc=5",
-      "source": "Business Today",
-      "platform": "News",
-      "published": "2026-12-12T15:05:20+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "4e1e89510d79e623",
-      "category": "ISRO",
-      "title": "ISRO Invites Institutes to Host START 2027 Programme - Deccan Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2pVcUQ1dzBoazUyaEh3OTRaN0J5MXctWUgwSC1RT3dVcjlPb3RmTW95eHNOLXYzczlDTFVlbkp6cFRmXzFZUWFTRkE5Umt6dUpscC00LS1raVN5Vks1Ym1EdWVJQ2JDVWlDam9VZ0NYeWU3N2w5b2pIOWxDcVpiZ2pmUXFVMFQ5TmROWEdCaXJwV29kWWgyVlVPVXNHV190RTJHMlNqNWFPc2JydFpOclNZQmZOd21MZDA5YkM5ZFXSAcYBQVVfeXFMTlVNUjFEN0QzTXFGSmtMbUprdEJlTG9uOTFOUngtLUpMSzFlS1l1SmhyWk95b2phMGRNOVJHRWJGcjdabER4eTBaNUhzOTNBeHQwUlMxcjN6eE5odUxKMFpXS0R3bWFseEx3eURZdEdiRlVKRmF1S0NDWE16b3dvY0lGeTcwbWk3LWl6bkVWcXpnX0N2REN3TW9DT2d1ZThGVFZTQS14SGpOUlpKWkZKUlozTDQ4UXEwOFd3WHZ3dzYyZ0pJdFVB?oc=5",
-      "source": "Deccan Chronicle",
-      "platform": "News",
-      "published": "2026-12-12T14:12:04+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "c8c461003b6c32de",
       "category": "Education Ministry",
       "title": "Get into IIMs without CAT: How JEE Main, Advanced scores can get you a seat - India Today",
@@ -864,54 +456,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "a58bc6e6bb3fce09",
-      "category": "Education Ministry",
-      "title": "Ministry - Greatest Hits - YouTube",
-      "url": "https://www.youtube.com/playlist?list=PLrKd0SVVy9TVPVaob6ssYF9mPeydFn7kc",
-      "source": "YouTube · Public Search",
-      "platform": "YouTube",
-      "published": "2026-12-12T11:07:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "47bc7f48c16c08a9",
-      "category": "ISRO",
-      "title": "Race For Next ISRO Chairman: Five Senior Scientists Reportedly Under Consideration - - thepublicworld.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sdTVkTkxfSC1LaF83NUlJcmd3eWpMcVllX1lZeHRrbGs2LXQ3dG5SSDZ3V3lSZWVWRmtJR0Fkb1M0U19GWjhKal9kZjVBLTliTlVBeg?oc=5",
-      "source": "thepublicworld.com",
-      "platform": "News",
-      "published": "2026-12-12T10:53:21+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "17f1d67e1e7f1b80",
-      "category": "ISRO",
-      "title": "Karnataka High Court Upholds 81-Acre Land Acquisition For ISRO After 15-Year Legal Battle - Swarajya",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlVQeVZ2RlZTRTRRZ0hjdlRfNGZWdlcxa2R2cmRZWWtxODR4eTJpOUhzS1dCelN4U2tWdHM0U1hManJLajBTXzUyNE4yYVVCa25sRzB3TGpCZmFNQXJsTGt2c21IWkdTdUxyR2x0Qkh0OVRDYW1BX1h0TVc1YUtjWWF4eXZRT0hLZE9DQ0lucVY5eTQ5YTBnTjZ2Rmp2UnhiWFFWaG5VeloyR2ZJT3hFMkhGM29aOHlOZGFwbW43bGJFd9IB0gFBVV95cUxORzlLX096Y25la3pfYXdqRHdYTDdvQWZJLTZnVENaVUhuYTNvX3hjWWdiOTBBVkxUbU1TamU5eUU5STRsYmU2T1pCN0ZfbTJLdmEtamlPVWNOVzVFQS05Zm40d3JGY3Zab2JHWklVMUpIeWZ4NDlJd0c2SEU1SnN2aTRtektPREUxZDlUOE1YV1ZFdHkzWkJvMjViT2czeFFWVk9NM3BLNF9NeS1SYU9NbVFBcHlXNTUtNGtDM1FzWl96WEtsb3A4cFBQLWtfSnE0WFE?oc=5",
-      "source": "Swarajya",
-      "platform": "News",
-      "published": "2026-12-12T10:50:12+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "ddd4b3ddcf0f66fd",
-      "category": "ISRO",
-      "title": "ISRO Invites Academic Institutions to Register for START 2027 Programme on ‘Possibilities with the Moon’ - thepublicworld.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xUnFRT3NhOFY2Qmt1THZtYWZKcGplRzlyRzZXcUtTVmlZU0R1b2RSelIzUENmWl9feGJtbnFVVFRyNXNScTUyUzlNQm5lZDhHd2d4aQ?oc=5",
-      "source": "thepublicworld.com",
-      "published": "2026-12-12T10:35:26+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-13T06:02:55.798096+00:00",
-      "platform": "News"
     },
     {
       "id": "ed845cc5a55b79bd",
@@ -938,18 +482,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "44fdfb97683220f7",
-      "category": "Bullet Train",
-      "title": "Ashwini Vaishnaw unveils India's 2027 roadmap: Bullet train launch, AI regulations and semiconductor push | India Economic Conclave 2026 - MediaNews4U",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSzI3MElTSkxZOE1EdS1nUUVqTXNvWHhrbmtvXy13MW54NGdOc1Z3b3V4emNna2E5U09fMVJOemtGdVhIOWYtVlE2Sk16NkFOUFB4R2tRLW8tSWVmbk9WdXlGbldueVRKVG94azBZSktQU0dHU0ZkU1UzN2tZeFNwckpDWmR2NTY3VHdrWTRZLU1vZzRLTkdfSFdXTmpxb1hHVDNUQVJ1YWZYV1NvQ1JrbTg5c1ZYU3FMQldwSmY1cGpvaVcxMldtRDRpcm5WcUp3UjZjbjJBMkpvYzNIcWZzQ2RxOVVfbVR1SHVSUl9tMmRaQQ?oc=5",
-      "source": "MediaNews4U",
-      "platform": "News",
-      "published": "2026-12-12T04:50:27+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "21f3f839c03974a5",
       "category": "Education Ministry",
       "title": "Prime Minister addresses the Indian community in Toronto - Press Information Bureau",
@@ -962,30 +494,6 @@
       "collected_at": "2026-12-14T08:46:12.219711+00:00"
     },
     {
-      "id": "af8c6e86497e495f",
-      "category": "ISRO",
-      "title": "Gaganyaan, space station, private sector boom: Next Isro chief will have his plate full - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVjNzWnFDUHZwR0F6YTZvOHZTT05Xbl9tRmczd2VIemdjS3RWTUdwMWFYZTU4OE5XbGJjTEcwaHlfTXg0WG9nZ2pCWFBfbzZQaDd2ZzlnRlBLWno2TUE1ekpwVGF1a2ZlQTFuUG14RWg1WFMzTS1MWW1mS3FLaG5nOTlSTmxVUzRWMUJJLUZaMExsaHVJa2lSZ00xX1NzN2Mxekd6WV9RUGtvSjBVY2k1aHZZRFZuSWVhUFJDNVNFMHM0OU1DZ25kb3VJVHh6WWw2YlNfTDZKZ2hVZlBvLV8xVERlLW9DSHRo0gHuAUFVX3lxTFAxMERUcHpVcC1NcmdfVlU3bTZINjFvel9PbVNMYVlVZHpmV21mU3ppTE56RXg4QWRGY0JQWk9ESUxBQkNGWktPOUdScFdWTV96WWhZb05FVFZvQmhITllLdEZuQzdCLS1GSVZCVTB6aEJaUUpEVEdEZWE5aW1yYkNvVEJtSTFpYk03OGx6SjluZE9ZTVB2V0doQkdSRW9FUU5lZE5XclBzLURvRkZTNGxUQmYteHZ5Tm9uZzBhNGQzUnBmVnR2R0VPMFNheEdEa0dlS3hjTnJpQUExR29qa01raDBMaVhTc0FSZi1rZ2c?oc=5",
-      "source": "India Today",
-      "platform": "News",
-      "published": "2026-12-12T03:30:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "024e1126faeea18a",
-      "category": "Education Ministry",
-      "title": "Ministry - YouTube",
-      "url": "https://www.youtube.com/channel/UC6fUV-AHqV7lpvK9L4PB4yw",
-      "source": "YouTube · Bing Search",
-      "platform": "YouTube",
-      "published": "2026-12-11T23:04:00+00:00",
-      "summary": "Play all Ministry cranks out another blast of anthemic industrial metal on its sixteenth full-length album, HOPIUMFORTHEMASSES, out March 1, 2024 via Nuclear Blast Records.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:50:54.716368+00:00"
-    },
-    {
       "id": "6d368ed89f37c2c2",
       "category": "Pralhad Joshi",
       "title": "India’s innovation surge will drive vision of Viksit Bharat: Pralhad Joshi - DD News",
@@ -996,18 +504,6 @@
       "status": "review_required",
       "collected_at": "2026-12-12T15:00:40.402692+00:00",
       "platform": "News"
-    },
-    {
-      "id": "f07f452b1bc7ea25",
-      "category": "ISRO",
-      "title": "ISRO announces START 2027 programme for UG, PG students; check key dates - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHVwOENzVkNnTldQekRJbG84UEdSVnJ1OE1BSWJEZVE3Zy1abEZPakpLRktRSWU3ekItQ1B0Y3d4RDNDanhmaUphVW01X25WTF9BMkV1bjN4OXdpRmdEb2RTT2JQb3I5NmNKNFBIck01V2pMNVR3V0tJZWpxNUVLOWItT0JvdTNndzhxRHd4R0VuYm5xbEttdjlHdHkxdXdCeFAyWmtzMFRZZEpVYmZkX3ZseGctMEVkRjBGcDU2SFBrN0VVUU5BYVVmaFRnZ9IB0wFBVV95cUxQOXZEekJvZUJFMEVqUHA4Z2FsN3dzd1hOeE94elhiSEdJSHRfS1JVd2RPdVFxd1drRWxrekRjOTlJUzBfdkViMXJ0eTI2cXhuY1VHZHQwV1NvLTY4RVNNZnVtbU4yT1NJTWJ0NlQzVGJOb1c1ZnJhVVhWN3FkYkc2M2ZseUk1dnU4aEdod19POUlKa0loVGJNMFo2VXR0NDBuVWNucVFFeTRCNVVjTk5FTkNfT3BBcUMyMWZtdG0tQ3pqZUFWeUE2Y0c4WU50SDJiUE5F?oc=5",
-      "source": "Business Today",
-      "platform": "News",
-      "published": "2026-12-11T16:31:43+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
     },
     {
       "id": "800634a0f228c274",
@@ -1068,18 +564,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "ccf3fb428d813dca",
-      "category": "ISRO",
-      "title": "ISRO Scientist Engineer Shortlist 2026 OUT, Check Interview Schedule and PDF - PW",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQNEVVb3N0RGRGSnhiemxxa0lIdFdGNDdiTGRKRW5qR2o2YmhDWVZvRndIbnRZMEFpVEZKc2UtUEpIQndyVklQdmtROGlJS3pfU3VRd2VTa29VRktvLXA4Wi1DdFBNN1EtWW05VDk0YVdxbFNmSkdlYw?oc=5",
-      "source": "PW",
-      "published": "2026-12-11T13:35:10+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-13T06:02:55.798096+00:00",
-      "platform": "News"
     },
     {
       "id": "fc308c38a31ead5e",
@@ -1154,18 +638,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "716b3d1e763d7611",
-      "category": "ISRO",
-      "title": "From DRDO to ISRO, Naidu’s tech dream team puts Andhra Pradesh’s industrial ambitions into orbit - ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU2ZGMlZCaU5zX05xVGY4UFJLOWppNXBXT2c3ZTBPeE9VQ2dYWXV5RGVHNHRxaWdUOTNZV29BeEtwUGlNUmEtZjBXM2stRDdZMUozVTNIVGpEbDBaWUw2dlhxOFpNUlRJUG9kV0pReGR2dXFsSkZvYjhNMUE2Q016YjRHWEJtbUo0Y0N1cDBXQkNvaUJfVE9VTThTVTBDMFJOcnpqaWdGV0VYV0hEOW9PZDRkVGUyRmk4cDN3d2xOb2c0ZXgtbERvY184UWlhYmhxQ3hMS1Nn0gHbAUFVX3lxTE1LTVJTcnJhTm42eWZ5bUk0aVB5UUIyZnZqVHVlRlJkdE1uT0V0TFlZZ0pvbVFYLTljd3pBV3gtLWFVY2FFMm1mM1Z1S2FXMDRSN2dfNU4yTkZYWDU1bHFoUTVDTlhsdDdYU3NNSm5CRHZUR0hjcXZCN1REZ3dnVlo1N3Z2QzNYdGt6Wkc5ZXE4ZUs1WWk2NEFiM1h1YkItMDBzZUxLTUJ2Rk5qQWFndTcwMUd5eFBDNnlCcldjNm40b20yam9nanVPMU1vUU5DbWNhZnBuU1lEZDFGWQ?oc=5",
-      "source": "ThePrint",
-      "platform": "News",
-      "published": "2026-12-11T11:47:17+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "dcaa8bad3295e7fb",
       "category": "Education Ministry",
       "title": "DNHDD Samagra Shiksha Teacher Recruitment 2026, Apply Offline for 221 Primary & Upper Primary Teacher Posts - Adda247",
@@ -1197,18 +669,6 @@
       "source": "The Times of India",
       "platform": "News",
       "published": "2026-12-11T10:16:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "b718f4d1714a500b",
-      "category": "Bullet Train",
-      "title": "Telangana CM Announces 3 Bullet Train Routes Linking Hyderabad With Major Cities - Metro Rail News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1doRnZNUzlZOFVZX3NFbjJnTFV1SUQzSjV6X3Uyb253RXVrdzIzd1ljejZJU2oyQ3pKeXNKQXBCQTlMel92SzRxMzM0MXR5Rk1ISktaYXFCblZUQmZwbThpN1JEbkNQZWpDMEdBLWJXQXJval9wT0pYV2d2YjMtWDBpY3dRdw?oc=5",
-      "source": "Metro Rail News",
-      "platform": "News",
-      "published": "2026-12-11T10:02:35+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -1334,18 +794,6 @@
       "platform": "News"
     },
     {
-      "id": "388564f15c24b174",
-      "category": "ISRO",
-      "title": "Beyond ISRO: The Rise of India’s Private Space Industry - Sify News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFNvcWZsUS1NNVFaazdLZ0thQ09hdlhPaHQxb05ZQUZFeGt0NXJVTlcta1cxRVFDQURlQkNSRjhhc1NHVktLSF9fZWk1cURCWWF0SERlU2ZRbXliVmt4TmNoUUx0WFlfM3dvMjU2ektrbE1WWHlwdG14R2NPTFNuY1BJRk1BRm9DLWdIYnNEcw?oc=5",
-      "source": "Sify News",
-      "platform": "News",
-      "published": "2026-12-11T04:41:12+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "c506c110643d57a5",
       "category": "Education Ministry",
       "title": "AISSEE 2027 Correction Window Opens: NTA Issues Instructions for Hatti Community Applicants - Telegraph India",
@@ -1380,18 +828,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "1691f5da89f56cff",
-      "category": "ISRO",
-      "title": "ISRO successfully conducts 2nd integrated air drop test for Gaganyaan mission | Akashvani News - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2Nsb1lUVGZmZ3hVckZMMGdMMVBOZEdER2otaHJuOHFwbUhMcnE0TVYzVW9OUHdTbjBmSlFfM2JmZE9NeV9kUlRhWHQ4eUhxd1l6ZVozX0dwM0FnZzlTNDhMMUJOUFhROUszTmRyeWxPdGZLaU14QWhHd2FmMFh6ZjV1Vnh0NktGWlUwa0ZoR1k1RW05V2JmTVViQTZrbm5oNHowOGNR?oc=5",
-      "source": "News On AIR",
-      "published": "2026-12-11T01:11:10+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-11T06:45:54.432896+00:00",
-      "platform": "News"
     },
     {
       "id": "757aaef6f62102ec",
@@ -1514,18 +950,6 @@
       "platform": "News"
     },
     {
-      "id": "0a19525f8cc60496",
-      "category": "Bullet Train",
-      "title": "New look of India's bullet train: Why Japan's Shinkansen E5 has been painted red! Watch video - DNA India",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWnRtdm9CcmhqcmpzeTk2S0w5dTJwVWZoM1F0MW1XYnBac1ZqWlhnMm91aUZITEdYVUNzSEw2X0JjNk5CMk1ndVNPYVJGOGZseEswTDl4cmFXdWFrNUxsNlhLaHktSWlhOWdPNXdVdGhra2lDWFBCeGt5SE1raFpuOHpuLVFjTjF4MW1WU051QjVKZUNzaGx4UlpZZTFYcW1wVzk3LThFWGJUMFFHV3hhRXpWMGhTay1oSzJza1pCODVOM0oxUzNZWWN0c0pCLVhTUEdV0gHYAUFVX3lxTFBfZjNMaXctRVBSUEQxdkpEZmkwQzBWaGFzTWhYWUFYMW9qb0E0alVUbHJtRlNoeHhYWEpGQnhyZlhwX1RBSXkxbkZDSzdLazZWdG1iOUFieUN5QVhMSEFTVm1Kc1NLckRRdE53ak5PU1c5T21PNjNYR0pCNzVFTUg1UHJIYzhqNFlQZkI4UkczaEN4X21IdkRGQkJSeWUwbkZWWEhKZ3lEblZYUjctOFRhcUJ6Qm1lNEpKR2xHc0NiRTBZaXNkZEIwTjk0a0JNOTRnNl9zLWk1aA?oc=5",
-      "source": "DNA India",
-      "platform": "News",
-      "published": "2026-12-10T10:56:14+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:40:44.936502+00:00"
-    },
-    {
       "id": "4559fcd9e80b374c",
       "category": "Education Ministry",
       "title": "Education Ministry approves five Centres of Excellence for classical language studies - DD News",
@@ -1550,30 +974,6 @@
       "platform": "News"
     },
     {
-      "id": "4da95ea5ba57ce2f",
-      "category": "ISRO",
-      "title": "NASA invites ISRO to join its ambitious Moon Base programme - DD News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXB6MlRPY1pRdEg1cUJ4NV9qUnZNWXFKcXVoVG5ZcHlOcGt3UktnTkczN3piR1FCQXFKUU5GYTJDZThJcWFSSVZhaGFiTzBtTmdhRlBzM2MyclVCSE1hNWVOZk9aTG81QWNmX1JEUzd2MEJyamZMRjNIYkhCNmtpdFdHQVFfd05RdUFDc2dn?oc=5",
-      "source": "DD News",
-      "published": "2026-12-10T09:41:42+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-12T00:20:30.333510+00:00",
-      "platform": "News"
-    },
-    {
-      "id": "fe030f7072d8a4d3",
-      "category": "ISRO",
-      "title": "ISRO Gets Major Relief! Karnataka HC Clears 81-Acre Land Acquisition For Devanahalli Campus - Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGkySU1NT1IxX2xfcFpsc01kblhLVmhTT2tLNUVJUENYbnVkbzJSeHJNVW5TeVQtdC04ZE4zeVNPd2xkeHZObl9VSlI5cWJiOEJWNjJkck5UZEwtWGstcUNvWFdRemRNNzdublBLeXJNbjhJREpnZnNDSFAxS2JHQVc0YmZDZU5FUUtkeE8yaWw3aVpkLTRCWUVieFhpWVNi?oc=5",
-      "source": "Indian Masterminds",
-      "platform": "News",
-      "published": "2026-12-10T09:22:40+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
       "id": "b6b2d08ff23855d3",
       "category": "Pralhad Joshi",
       "title": "India's renewable energy sector creates 16.5 lakh jobs till FY26: Pralhad Joshi - Tripuratimes",
@@ -1584,30 +984,6 @@
       "status": "review_required",
       "collected_at": "2026-12-13T06:02:55.798096+00:00",
       "platform": "News"
-    },
-    {
-      "id": "9f53873a0c5e41af",
-      "category": "Bullet Train",
-      "title": "Watch: Is this India's first bullet train? Red Shinkansen spotted during test run in Japan ahead of... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWUUzLTdZSUY3bGVUS1hXbEsxM1FhXzhFX09CMy1lYzZOUVRhbGdWcjVFRTlmTWctak4yT1FIWEZ2cE92N0FwQ0R6VTdOeC1GMTFnMjNuZUJfZzJhdkQzWTFpZFRJR015anF0ZlN1eVNkc296bzZmUTh0cmJ5WUktWlNTako1NGcwcEYtWTJmQzR2VV9RX1NmUmdIdVk0a0xTMzd6SWRQcENmNU5aRHh1MVMwdGJENm00NERfeFk4T2FJWEhOZUE0SkVuaFNpZmZ0aTdqS29lVzZGTFlMQjhRUDlZcmxuTm4td296OHlUVFppOVM1T0IwSU1UVlfSAYICQVVfeXFMTTk5ZHlKNG5DT0JxQ0NGNk0tY0ZfV05QMVZxS3VLVGhzWklrZ3ZMaWRRNkI5WWVwX2FieG1rcXF3d0VoSUV4dTVEYS1sQmpyeFhTdHBTdHdsS01Sdl9lZ1R1Q1RzSWFHY3p3TFpPX3VvczQ2clJHSDVfcDFjNk54cFUzNnJPdnNaOGFvb0RacTE0dkJGTHNsOGttMU03NEsxa0syQzloaUJ4dEZJWW5kaUhlTWJ5M1o3YmlaVkV5eVRMWTU3b1ZoUGhTLVliVV8td2wzcTBMZW51SWNGcTJ2VF9FWjg5NFVnQWtnSEgyNWVPOTNjN2MzN01CYUxyTUNuYXFB?oc=5",
-      "source": "Moneycontrol.com",
-      "platform": "News",
-      "published": "2026-12-10T08:34:15+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "23227f04d42004af",
-      "category": "Bullet Train",
-      "title": "India's First Bullet Train? Viral Videos Show Red Shinkansen E5 During Japan Test Run - News18",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmhSTmZIdkVZS2toajdoWFRRR1hRc25EY19sUEVTVmxFT0ZpNU1YbnFldFc2RnN4NmstLXBRNkd2U2NOVnN4UGw0cEVZenY0UnlpeUFrSVVZcWJEbV8tZWpPYXQyODcxXzgxYW9nYnlSZzcxajN5QWZ3cFpUOGFvTDk5VzdQMG5mM1E4MFJ3ZXo0UTA1X0ZfclpqWmIyVmxQUEdJcVBBVUg3MGxXY1FpTWJqa2RxNnVfWldMYWlVeVY3S0R6LTgwVnFWSdIB0AFBVV95cUxPMWZ0eWNjbTlXc2tZVUtHMXl3YjhEaXJKSDRrMmdQQXZNcThNUlRXdHNzcFMzdjM3RWk2QTFTZ1Z2azBEVHZHRHJhaXJodVdkRUpCbThHUTA0R3RIaWR5SHVHV2x1Z2xTX2pqWXd5ZGZIMU52U1FnOWk5UUJJb3MzMW9lenJPa0ozdmtOODIwUERxamV6d1k0LWdNcjRucHYzTnZJdW0wdVpGWDBJenVuZDdSODVGQ2ptcjRFVGpZUHJTbHZJVEE5MDl6OUlWcGVS?oc=5",
-      "source": "News18",
-      "platform": "News",
-      "published": "2026-12-10T08:15:14+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
       "id": "5d614051e9f45a91",
@@ -1622,18 +998,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "0c48afb58a2ae062",
-      "category": "Bullet Train",
-      "title": "Why Japan Painted Its E5 Bullet Train Red Before Shipping It To India - APAC Media",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXZXcGQ1Ym1wOW9kcGVDamdfalRteFEyNVlPRGFBa0pNNjAwdXBBMVk4TllYZXV6NWlFMFF2dUFFTnl5S09XMmhEQnh6RjVuZldXNXdvSkVGOFhMdXN6WVpTTEV5RU9vcGdxLWtIb3ZZS3hNMmo4R3NlVjlNYjhsbmZYWV9lU3ZpZmRRYVJwX2JHemtxOWtMVGtWN0ZhQ18wSDhrdl9zcVBWZw?oc=5",
-      "source": "APAC Media",
-      "platform": "News",
-      "published": "2026-12-10T07:59:36+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "666c6dbda42bd5b5",
       "category": "Pralhad Joshi",
       "title": "Nearly 500 mn Indians moved out of poverty in 12 years: Pralhad Joshi - Business Standard",
@@ -1641,54 +1005,6 @@
       "source": "Business Standard",
       "platform": "News",
       "published": "2026-12-10T07:29:56+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "3719e97de69a9d0d",
-      "category": "Bullet Train",
-      "title": "India's first bullet train goes viral: Red Japanese Shinkansen spotted ahead of 2027 arrival - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM0lpM1dTOVotd2ROM0Q0NUJzNXhPa1ZZVEU5dHV1Z3h3dEl2M01GM0EtYkViUUhQUy01RjNlc3d6bFlnOFMxZDNmbG1CcjRqWXh0NXROcGdRc2VabFhGZE9pNWF1LXRXR012MHk3VDFXX3IzMVFYalZYV0VicUV2RkRtVTVRbWVDUzdGMzQ0VFZaa0FHajVjbGVUZEpNSDlsdlVsN0tyUWJicVlZLXFwVkxLekI0a0lDYk5nNFdmVmpnZXVaTUJsUndwdC1kQnc0TWpwUTYzRXNjQWtlX0tFV1NFQjB1dllUYXlBLXNuQmtSX0NJODhKOWhGWEvSAYICQVVfeXFMUHZDdnFLVTZMdmdFYkdTcjk5WGpZamxVcjZiZnRZSWowRTFZZE1fTHJOVC1KY3J4ZXdCbWdVMkhqUVhQWUVFUkR6SEpKVFJ6TXgwYU1VNmpwUmdVb2ttdUNZTHlUQ2hjZGpmZFpXTkNiZlY5UllNWDV2eVQweWtoSlg1X2lURFJqajNEWExFSy1yN0FJYkZfcldwUXU1WDJ1OGxPQzdKUm5oRVQ5ZVBwLXUyNHNydmJoMTBoS2FueFhIRFNnR2Z5ZC05SzVySGpQQ3Y4VnNZZWhPTlotT3liSFZEajRpY3BETXluczJmZXZ2S01RN0p5LWp0TzZ1MVp5amtB?oc=5",
-      "source": "The Times of India",
-      "platform": "News",
-      "published": "2026-12-10T07:29:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "afc6c25c55ff54df",
-      "category": "ISRO",
-      "title": "ISRO Land Acquisition: Karnataka HC Says Space Research Is a Matter of National Pride, Restores 81 Acres - Court Book",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNlRobjFPbzlTY0NibjVwTDdlQkRnWkVJZUczSl94a2J5UTRVWDlEYXNXeDhXU2VPQUhPOXJFd3Z5NmRKUlkxYlFwcTMtLUwxZ2JzczN5bUpyWEZxaWJwZXFVa18tOXNzVjlBNUJFNFNXWXFiTUhZV05rUTk4Z3U0NmJodk1iR0dTeFRZdEhuQUJZUWF1bDUzTUZSLVJoTWVtY0stREU2czZzUzBXbTJTRjJReDhwcnU2S3JHYjYzQnJYVm4tMm1GbA?oc=5",
-      "source": "Court Book",
-      "platform": "News",
-      "published": "2026-12-10T07:00:10+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "15b558fcdf828823",
-      "category": "Bullet Train",
-      "title": "Rajeev Mishra Appointed Deputy General Manager at NHSRCL - Veloxx media",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS1g1a0FYbGVhNTQxYUtfUFhPVTRRU283ZGlnYnBwVGwzX2FKTnoxQVFMTGxXbllkMWFJOE1ORHkzZUtVRTM4S2dfM1c2NjFPRTBKc3UtcHF3VUJzMkJSV05idURtU0lCZkRGTmNrMVVVZVY1d3o1djVlZkZJSTloTkh1cGo?oc=5",
-      "source": "Veloxx media",
-      "published": "2026-12-10T06:54:01+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-10T13:18:13.139157+00:00",
-      "platform": "News"
-    },
-    {
-      "id": "9bb6ffba8b172db1",
-      "category": "Bullet Train",
-      "title": "India's First Bullet Train Project: Ahmedabad's Sabarmati River Bridge And Multimodal Hub Completed, Station And Depot Works Advance - Swarajya",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR2RYNGdvOFFzOHRXT1otcW9Uemh2cUx5TnpCY2RBN2ZMUFU0ZTc1NXQ2MUdXTWFLWE8tNXNTZDdIZzBRVjlnRkNaRjJVN3ZIZjZRVG50bk9SejRtV0cyUy1sMlZWblJNT1pyc0cxNm1paUcyVG9KUlU5Rk8wQk5iUlBTSFA1ckx3V2VWSkpYMXN0ZGFQNXk2WGdtUjRyNlFyNDNFdkQ4OXdxYzhaUG1POXl2a19PU2FEbzRwSWZHR1h2WExSeC1ic3Y0YTg5cXdTWEJFX3hfaHF2bDB2Z094cDMyZXBCWE01M01ZRXFjWXE2cFJnLVlQUmlEd9IBiwJBVV95cUxQZzdhM01OVXVpWXV3N0FhWGdDTVZYZnEyc2RfRUpVcE90ZnlTZFROT3FDQ0dCWEViVkVpTFZZdmhKa1lScGM5SEs2N2F4ZGJ0ZGJTcjhpWlZSdFphTmh4ZVd4SXFZek94Z2tPaHlCR1U0WHBkcjFXODZwdnZkYjlYQnRtUkh0eWRneWpyc3I1N2RRUDFNWTh3eUZHQlJDZUlkNDFzelVzaVRWMWRaMHZkbWNSdmRod1hqeThBT3RBcjlvS1I4ZXQ3NU9sTkNsSnFxaHNrQlJZdmhnWllRU1VSbUhWd0xOejQyZzhHMlpCSzZ5c281UjR5aGxWTExaNldtdWtXMm9XMXkyWDg?oc=5",
-      "source": "Swarajya",
-      "platform": "News",
-      "published": "2026-12-10T06:18:40+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -1718,78 +1034,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "9731d9ab4fc2064c",
-      "category": "ISRO",
-      "title": "ESA and Indian space agency ISRO agree on future cooperation - ESA",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVlE1QVJUanBhbTJIcjVwb1poQVo3XzZURXZFQXlzbGJfaHFSNXVSMlZZdGhMYlluRE1CbngyajNfWk8zb3ZUS1RhNlo3RmJnVWpjVDdzUWlOU0R3bTJmVFl0WTItWVZyTkp6aklmRFA0STBKVHkydjdPZFhjeEdHNFVXV09maFh5QzQydkVNUkJWYmRGSTlpTVFGWXVQTDVLaS1ldUtlU0RKV2xxalVvOVJKZERLeGI4cHRua20tOUN4d3E2WE5rVFZKZHFxcGczbDBlbEU4UXRMLWktdEE?oc=5",
-      "source": "ESA",
-      "platform": "News",
-      "published": "2026-12-10T05:54:51+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "5ea2429ef4ed9337",
-      "category": "ISRO",
-      "title": "Land For ISRO's Scientific Research Is An Investment In India's Future: Karnataka High Court Upholds Land ... - Live Law",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdVZxcHFNSHNkMkplRUVhWHVGM25GUlNkZGtuLWt0RHRCS2w5bTFnX2tFLVBNQXdyZ080c0o1MnQxNXZLRi11SXcxWndZb3N3cFotdFZSWlV6elJ1SDZEdC1jTFJCSzFhODBHUHZFTEIwUkdIdks2c0JmUG9CSFFWUm9Xb1RsbXNqTy1reHJUMW5qVjJrd2QxSmdvU2pzOGN3RUF5V1NrS0I0RkNXWW0tTkk0ZjdOWXB0dFVOTlkxTkRQeEdCbjZWbnJSVVJscnJRanFIcE93YVhqTGhQTG0tcm5FNDZFZlJZMHAxYVR0RdIB9AFBVV95cUxOX3RtcTFPc0t0OHU5aDRZeWlONFhZdnRfTlcxMzhvb1k3NEREaU5lTk82cHJkSlhmZWY4SGI0aGNtYUlzZGc1T1JmZVRyaW5sMmVLX1JxYXZKUGMzV0FnU01EQlQ0em9nS19UX1R5RmFiNlc5TnNSamE1S2s3V3pQWlB0RmtOMmRaU25JVnhCMHRvOWZUUlVmUWgyNVU0amszSmwtWEFlWTdhbGpEeEpSUFZtUGJkdTVZc1Bhb2xza1FyZjNQX0dOR1AtZ203Sk9uTVBqWUlJR3JuWFI2TEZzMWZDNlRxZ1k3Mkx3R3NqbUVEakpT?oc=5",
-      "source": "Live Law",
-      "platform": "News",
-      "published": "2026-12-10T05:50:54+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "e3230cdd2e5675fe",
-      "category": "ISRO",
-      "title": "Land For ISRO's Scientific Research Is An Investment In India's Future: Karnataka High Court Upholds Land ... - Live Law",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX3RtcTFPc0t0OHU5aDRZeWlONFhZdnRfTlcxMzhvb1k3NEREaU5lTk82cHJkSlhmZWY4SGI0aGNtYUlzZGc1T1JmZVRyaW5sMmVLX1JxYXZKUGMzV0FnU01EQlQ0em9nS19UX1R5RmFiNlc5TnNSamE1S2s3V3pQWlB0RmtOMmRaU25JVnhCMHRvOWZUUlVmUWgyNVU0amszSmwtWEFlWTdhbGpEeEpSUFZtUGJkdTVZc1Bhb2xza1FyZjNQX0dOR1AtZ203Sk9uTVBqWUlJR3JuWFI2TEZzMWZDNlRxZ1k3Mkx3R3NqbUVEakpT0gH0AUFVX3lxTE5fdG1xMU9zS3Q4dTloNFl5aU40WFl2dF9OVzEzOG9vWTc0RERpTmVOTzZwcmRKWGZlZjhIYjRoY21hSXNkZzVPUmZlVHJpbmwyZUtfUnFhdkpQYzNXQWdTTURCVDR6b2dLX1RfVHlGYWI2VzlOc1JqYTVLazdXelBaUHRGa04yZFpTbklWeEIwdG85ZlRSVWZRaDI1VTRqazNKbC1YQWVZN2FsakR4SlJQVm1QYmR1NVlzUGFvbHNrUXJmM1BfR05HUC1nbTdKT25NUGpZSUlHcm5YUjZMRnMxZkM2VHFnWTcyTHdHc2ptRURqSlM?oc=5",
-      "source": "Live Law",
-      "published": "2026-12-10T05:50:54+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-13T06:02:55.798096+00:00",
-      "platform": "News"
-    },
-    {
-      "id": "d22373d197215d40",
-      "category": "Bullet Train",
-      "title": "Viral Videos Give Glimpse Of First Bullet Train Coming To India From Japan - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFN2WW56d0RMWHBhOHIyTzlEZTdncmMyM21KMTRoS2dZMG9TdDFETENqcUxLZGRXQmlKZEh4NFhxc1RDYnI3WGJHdnF2bzBUa01fLWhCdUpCcmFRa0xTdVQ3ZlFyMnFFOFlJanZNdC1YTEx4ZTd0VUNtWmpLOU1FaW9sT0VfUlFDSkNhcTVCREUzd0kxT3ljVW9aVy1MbWZVeDlIT1JpMkpRcGpXLU1zYzNB?oc=5",
-      "source": "NDTV",
-      "platform": "News",
-      "published": "2026-12-10T05:40:44+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "a00b5c1ea339816c",
-      "category": "Bullet Train",
-      "title": "Viral Videos Give Glimpse Of First Bullet Train Coming To India From Japan - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFN2WW56d0RMWHBhOHIyTzlEZTdncmMyM21KMTRoS2dZMG9TdDFETENqcUxLZGRXQmlKZEh4NFhxc1RDYnI3WGJHdnF2bzBUa01fLWhCdUpCcmFRa0xTdVQ3ZlFyMnFFOFlJanZNdC1YTEx4ZTd0VUNtWmpLOU1FaW9sT0VfUlFDSkNhcTVCREUzd0kxT3ljVW9aVy1MbWZVeDlIT1JpMkpRcGpXLU1zYzNB0gG6AUFVX3lxTFBJdFJMT045LWVXSDJiTUx3X0I4NTVoTVRQQzFFYUczTHpfbnBkX3hQSlhrU09wMlM0bXkyRHdKMk9ZQXdJdk9lb24zbnRSR3lRT3dpVTNhZWV6TXB3SklxbEFxVS1pWEdpUWtrdElZT3c5d0xIdFY0TWk3Zkl1S1dsTTFmSzJTZXZYVVlaazgyOGlINUl1UFJLdFZabEQ5VmNEeEFkQ3EwSWc0UGZPVVJ2NGswdzUtN1VVZw?oc=5",
-      "source": "NDTV",
-      "platform": "News",
-      "published": "2026-12-10T05:40:44+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T07:06:44.133422+00:00"
-    },
-    {
-      "id": "769c479a499ef5be",
-      "category": "Bullet Train",
-      "title": "Beyond Speed: 8 Features That Could Make India's Bullet Train Stations More Passenger-Friendly - News18",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVFRYTDJyZWxYaEZhMWVGXzBpa2pfaTc4dEJIdXRrbFJkNUlQbVNyOVRrNW9zeEtmN3lyVnJyOFZ5OUYxalRsM0FPb1FJamwzWDlKeVN3eTB0WFRJeURsTThmalpUUHIyM0Jfbk9JYXRoOWVfTEpLWU5kNUNyVXJEMTJPV3p3TWVsejhzQkRKQjVWZFZBcUdSNUNpOUtVSTE1QnNpcVVkbTJTVmpJSUhSSENUNUxpeDlzUFNSd1JBNDlYcURZY3RvdGNlcnQtNjV6SnAzcEY0VXU4elZacWNWZUg0MWtmU3hm0gHuAUFVX3lxTFAxYldKelhURHlkT2RBZV9sOUpKTEo0djhOeHpLSGNMam0ybFZnYzkzVnJEM2tPUU5NdkxEbjBXQm82X3ZBbFdhTlNIWUlGVWJENmdGd2ZlOXVkTWYtRURfQ2QtRnUxMmVzY21RZTNKTFdGbEtLTmFLOERhY2N1ZVdRTkRHQk8yV2R6VUwwSDNFV2tBMDJ0V0hSUm5seWEySXQtWS13NVBnY3pPempMQUdFTGR1LTZ1SUo3UExqWEZ2MHFnaXZKN3J3eFh5dndmWF9zd0ZoUlNFaXQxWVl2eTd0OFlnRTB0NUI0TFFLVHc?oc=5",
-      "source": "News18",
-      "platform": "News",
-      "published": "2026-12-10T05:40:15+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "25da6e2662db12f0",
       "category": "Education Ministry",
       "title": "NTA brings JEE, NEET, CUET under one roof: Is a common portal answer to exam hassles? - India Today",
@@ -1800,30 +1044,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "bdaebc175d3b1845",
-      "category": "Bullet Train",
-      "title": "Japan gives its E5 Bullet Train a red makeover before sending it to India for high-speed trials - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMC14RlJVdmEyNW5oWm1Ub0tLV2lRc2JlMno2c2wzQXhhYWdCOEtnbnp1VzctaTVUc3p2ZWd0OUZOenkzTXBjem52WTJGTU1DSGlnUndtdDlKbFUtV2RaWU9xcFBfejlSSHBKUnZfLUlYR3pleEdYcllBbUVXRkxtOVRSTmV3Z0lqX2VKaFVlTzVHTFo5ZUlTREV0Z19QbVZwYjN6azZYY1VQTkdXVmZNS20wVTBCcXBSVnZmYWFKTlZ5eGRkeVNVeGFxNXlRWHN1NVE5Rk0xRkFQTlkyRnfSAeMBQVVfeXFMTjNoMU9KeDRMT0MtV2wxNmdJcWt3c2p3cG9Bcm5rRWdRNFZQT0ZQS3htcGZMelBZbHo0OEZEa0JjSnc2empZOTlMdHJHMGppMTg4UFFUcGNGdnphQ24zM3ZJdDFpZVBKcGwyelp5U0dyWXdwa3BnRjVPLWZmLTRCa1RVYXZjQXcyZFluamNtTTRTdjRRclg2U0ZxT0dqRms5Q1lxZkFPaDlQVG9ZRlN5dWdNWkgxWDdUbzEyQ0FfM1RGODc1Vlh6dmx1cHkyZXBBcGdxM0loRlRoaHM1WkpWRjZWNUE?oc=5",
-      "source": "CNBC TV18",
-      "platform": "News",
-      "published": "2026-12-10T03:12:35+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "0830c49569d188c5",
-      "category": "Bullet Train",
-      "title": "Telangana CM Revanth Reddy announces 3 bullet train routes for Hyderabad, 2 new airports in Warangal & Adilabad - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeXNLZEloV3pfMm1faWdXOFdqdnJDODdodUZIcUI5U2tGSzRaR2Q5ekswendUbDhfdjNrMEtsVl90anRiWk1udXgxMjQ0VF9HTE1IYVZSU1lzcUhrUTRkYldac2Q2dkh2LTQtRDNLSFlMU2NDb2NyOUhVTmhfUVM1Q3B6bTBsRGNiOVVONE4zSHhSYldwVGdobEMweU9jd3hqLWp4SWh1Ry1VdDFUXzRpN1JfOGFBWFlNakdpR0Vvdk9SV1Y0a3VnSnhtMjZ3SHV3ZEhfa1EwRm9aYm5MS2otY2ZtLU9ieWppUnJ1QzQ4VVJNal9sRXIwVFNWZE5mMW9RZ3hhMUFWekQyTHVy?oc=5",
-      "source": "ANI News",
-      "published": "2026-12-10T02:49:00+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-13T22:07:43.449660+00:00",
-      "platform": "News"
     },
     {
       "id": "87feea43ea841f39",
@@ -1850,18 +1070,6 @@
       "collected_at": "2026-12-14T08:46:12.219711+00:00"
     },
     {
-      "id": "c18869cb4a04cb74",
-      "category": "ISRO",
-      "title": "HC upholds acquisition of lands for Isro’s expansion activities - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcTJGVy1TZkZiRVkzWVFTUFFoZDJidU1yMlJNTnNXV2J3R2NXemh3Z1ZJUTRrQnJISTdHR0Y0cnhSUXZkOG5hbHpTNjMtaGl1Njg1UHFSamY5eWxXUW1oX2k4VEFlbzZWM1hEbzRmZml6MlhoR0FYLUZ3MUd4WHFqX0dCMXJoajZhMDl6ODFtYXhGZGVubFUzaEJONjhGZnMya3FuenQ0bnhwb0RyRnUwWkhHdzJuVUp6UG1tRHdMR3pXMGlSWDQ5U3AxY3h2cXp0MUZZLUJ30gHbAUFVX3lxTE9HWEtBY3pPMzJ6YnJNTXhwRmVUX1kzZExZYnpOOFNtaUVRZEFQeDhtUnh0eWV4SW53ekhKQXJhcl9kbllNWnVONnVKclpBbERQaHNIakkwWFk1a1htXzIxZ3lKM2ZiQkNLNFJFWHl4dTEyWG5OTGNRMXVrX2tEdFA5NmRTd3R6dGdwSVN4Ui1KOWJJR0xfQzlmWW51d1psS2tPOHIzTi1jN21EUjlDX051X3V6akZlZnJMcXNQMmZOTVBiUS1iWDIwUDU4YnYxaGlJamd1amJwd2E4QQ?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-09T18:42:00+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-12T15:00:40.402692+00:00",
-      "platform": "News"
-    },
-    {
       "id": "7ef776c123b8730c",
       "category": "Pralhad Joshi",
       "title": "Bihar CM Samrat Chaudhary meets Union Minister Pralhad Joshi, discusses education, food security, renewable energy - ANI News",
@@ -1884,30 +1092,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "799a778ef8ab9c74",
-      "category": "Bullet Train",
-      "title": "Japan's red Bullet Train headed for India: Will it run on Mumbai-Ahmedabad route? - Mathrubhumi English",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVTZBU2FGanpObjU4RVlQbnlNTmNnZnBkWEx0SmctbnllM0UtNVMxazF5MzRxQ0dZQ1BIT244dVpndVk0d1R3YlRJc1JRUkFXRFR4R1c4VE1zWkZCcm5xanhhalU1OFBDdmxWS0plTlpyalAyZEg3Mk9UenVpRnIwUjNtNnpmbV9ma29FLUJKQ21XYlJwRzhnVE5iMzRuc0tYbERFd9IBqgFBVV95cUxPTGVlNHhRWUhHMXQyMTJVZ3pNWW03V0t0d0NxZEdPdFhWSHVyUUJwcXN4eFU1R0E2ZnFzT2dJUXhnSnZSRFp1RGNoY29wNDJCZE4tQlh2OUhSTzR6Tm1nVGFpcHRJLXA3QXFqZ05WRHhVOE43RW0zVFlOODJMRWdVcHpRTjFrYXpqRmw1OHBGOGsxMzFnT1l3eHFWS3BTY3B2NTF4c1gxbS1EZw?oc=5",
-      "source": "Mathrubhumi English",
-      "platform": "News",
-      "published": "2026-12-09T16:02:28+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "36f247cf49a0fa53",
-      "category": "ISRO",
-      "title": "India should be a creator of technology: former ISRO director - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOTJWU0FiWFFQbUl0M0c2NXNzSnNoenVJRU5YMkhRSHUtVmxsdFc2dmRPbkVVZ1V4bzJGZGdYdHYxWndfZjh1SUVmOHBkbHpCSnhkVGFveTZNYWRnR0RDdW54czNIWG1tN1VWZFF6UmowaGZGQlJvbmlPeGpwS3JvWTdDOVNwb0doa3M4bk43aUxiVHNOZERhcnNSb0tmT2h6cEJCWTQ5aVJiMkRLZml2Mi1tbHY0QzdrQVFhX2ZjSUJYbUtWaXBZ0gHOAUFVX3lxTE1wckNsRjlib0ZjR2NVbWFodnRkQ1ZPQUlkcnlsM2liWWtBY2FfUVpYamNXRjVLTndsb1E4OHF1MVZuQl9WeVJVUFMycE9fRlRIaUZaUDc3TS1pQXVYTU8xR2VHVnVJenY5ZklSSkN1ZVNidXZjX2h4YWhSTWNwcV9mWlFUV0tzc0pWdDZRV1VXcERMc2hONTZ4b1JiRXZYZndPRDc1S091SWNKTS1PQ1RQR1AtVlM1Wm9zMmV6dVR6LWM2em0wWFB2V2FZaVpB?oc=5",
-      "source": "The Hindu",
-      "published": "2026-12-09T15:38:32+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-13T06:02:55.798096+00:00",
-      "platform": "News"
     },
     {
       "id": "987ec3afa221df14",
@@ -1946,30 +1130,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "874d5a2f7a7ebec4",
-      "category": "Bullet Train",
-      "title": "India's bullet train isn't just about speed: New features could transform passenger travel - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdklmT3U0bjhWRU44NldaOVA3QmxkWjJIS1RTZmdYQlZXbHd1NUUwZ1ZfOGtEeFZnYUwyRkpCRmtpLWtKaDFPMkFEc3N1dWduUHRWRW5Cd09sMGJJVFlPYkEydS1KQ2hYQ05xQ29BR3RqMGNHNmlZRDcxU3pWWDRLd0FJdzA2dDMwRnI3MGNiR1hLWmNrVFhfREROOWJBRTI0N1NkY3daTEg2dEo4blhJUzNqUDBmbHNWR1JwNUsyNXI5dGhoS3o3VGRiWElFY2ZEV1ZrMmlrZ09FVGdYVDJCdNIB5gFBVV95cUxPREJhSXhWZ0Z1Mm1fTmhlXzk0NWxYQXhyOEdUVkV0NVhLWTBuN1hsWTRxd214dnVFcmh5bHFGM2dQQ19IY2JDTkQ1VVBqWTNCWk1CV182d3N3Wl9kQzVrUUl6R3FTVnU4alFfTllJR1RwQUJQOUwxc0lqMUlxZkdqb3hrOGJ5Q3FkUE0zTmJuaFhfMmI3LXVaYVZzVWQ2V25qc3dwV3gxZFJZUXpQTDJjTjM1NlJEejhWNVMxeGlZWGdUYjI4a19pWmVZanJPV181Z2txMUw1OGRCeGZXTEUtd0NqTVVoZw?oc=5",
-      "source": "Business Today",
-      "platform": "News",
-      "published": "2026-12-09T10:14:18+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "e0cb6c2619554076",
-      "category": "Bullet Train",
-      "title": "India's first bullet train station gets a Gujarati touch! Ahmedabad station's first look reveals stunning design - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPakJXRzlFOXhINUt2NGM5aDdIa1AwRHh2NUt0aUJFa2VROWo2Sy1pRnkzanhrc2wxRXhOcy05aHJxY28tUnR0X1hyak9WQXRGWGdwVWV4b2wtME5YS0NxRmNaM2w2MEJGbk5jRlVXV1pBYk9YU21OTmh1NHJOU3NPa1p6TUd1T01FVHVRSEJQRE1jS1NyZV91VDVOcmxhZWtwWXJjaThabk9PUkE4QlhxZWJUcnluRjUtMnZZTjVWdUwxQ200QVVMbjktaXRKRVN1STU2dmhmUDlRUF9MbDRuTFVhSHZsaFhxSzNoLTdFZHlrWHZCR2MxTUNnXzjSAYICQVVfeXFMT1lqNVBLMDlNTzdtRFg0czBad2F3eEt1Y3JzTzBQelVLdUtyQzRVWTlSTjkwamFCTjFQQ0hBVFlMRkhEamRVUnU4NjcxRW5WY0JVd2tNUUpDQ3VlekJzbzZpRkgzT1owd2JOc2NPX2YtUlpsVGZhMUtiUWFKWU85WW1zd2duejhDci1qRF9IWG83WGxwUzMwTy1pR04tRXIwUnA1MkxjWWZNcW9qUmVsVlRiRU5YNHBaMU1vZFhGaHkzdktZVDdwWTkxNThFb1FPUTRsYXhmdEJKRUU0NnRPMks2cGlrNGhvX0xkR2NwTW9EYjNoempqUUh1bUhxbENBTEN3?oc=5",
-      "source": "Business Today",
-      "platform": "News",
-      "published": "2026-12-09T10:13:08+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
       "id": "4c276431fe803dc6",
       "category": "Pralhad Joshi",
       "title": "Education Plays Key Role in Poverty Reduction, Says Union Minister Pralhad Joshi - DD India",
@@ -1982,42 +1142,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "53d4228e56c704f2",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad Bullet Train: Japan's E5 Shinkansen Gets New Red Look Ahead Of India Trials | Viral Video - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTMmVfOHdneFBfaWM4VlB5VUdVSFhObDJIVE0tVXd5YlZ2alhhNko2VThLM096MlVMTm1lQThCWUlVMUJsamoyYlZEdElSemFxal9v?oc=5",
-      "source": "شبكة تواصل الإخبارية",
-      "platform": "News",
-      "published": "2026-12-09T09:15:57+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "dc35c8bca48ab487",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad Bullet Train: Japan's E5 Shinkansen Gets New Red Look Ahead Of India Trials | Viral Video - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNEJGZ3hLSmo2Uk1uUmg3YTdIUk00R1NzbWIzdTNGOW5CX1BSMVFOMWZEV3hxTDZWbWZIN21yaDlrTTVWY3ZhVk9xN21WR0tYOHJnaGN2UlRBSkVUdVZtOW51N19YTFBjcTk1cFd0U2F6TEFGeVBacTUzalRKdUpIWDA3NGNxZEtORTlpRzdId21ydmZtaTFwZlpXcS1xcUs2Zmt3Q1N6LVBiaXA2RFdZeUdnSDhnbzRWTW9KMFR0cWNfMUpQMS1yR0lDVnN0ZUNzdG9Tc3Raa2xMcVVG?oc=5",
-      "source": "NDTV Profit",
-      "platform": "News",
-      "published": "2026-12-09T08:55:23+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "0566805c218554dc",
-      "category": "Bullet Train",
-      "title": "From Kite-Inspired Architecture To Metro Links: Inside Ahmedabad's Upcoming Bullet Train Station | PHOTOS - News18",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaFVZMWgtSmZjaklpMTFidkpfZHhpWGtIR2lyUWVoZS02QTJ0OXUtbUtLVDZNMkpZb3FWb29LU0FscmpsbkozdTl6UEVuOHFMeDEyQTZzSmZwbGtrVUZoOHhlLWg3VXpGSGJLLXBicjN4bDhKWlFoVEppcW9hY2VDM3ZVSU41azhxRWhodmVsZlFjSE1qakQ2WXh5dHFaMXJIYmRWbTA5MzZpMlRVbDlBa0dzaVpjVFRKOFVPWFZKZXVCdmFOTmpmYWhLdXdNOV9nb2FlUkZuZEpaOUR4UzYxYkdGYm9mcjVDV2o2MGZ6SGtOc2Y5b2hyS0VVVWNDTGlJNFUw0gGIAkFVX3lxTE1iVWxYazVrbGtNSXdJVG94Q1pUQXJHdGtRQnI2QV9Ccm1kT3lVU001LWppem90ZnNUUVpqTWU1bGYyWGtsWk9qQ1JnTDd3em1qd1dyek9pWTJfWVJEcExZZWJ1Y2ExdEhWa3M5X3UtLXp4c3J1WENyR09vNjRiVFpXNHpEN1hoNWF0NHYyaEdNWEFlWGVPY0k4cXE2dXJUcWUxTGdUNWtmSHp2dHVpaXBacFQzRFQ2X2QtSE9Fb3YzNzd3YzFXS3BGUTF6RWxIaDlwcmpJMVI4em0xaEwzeDlRVnU3c3Q5RTZKM3MxZXFCSGEwdTMzVEpEanJQWnJPak9hWkFLM3o5cw?oc=5",
-      "source": "News18",
-      "platform": "News",
-      "published": "2026-12-09T08:45:16+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "12d68c1d4488f3ec",
       "category": "Education Ministry",
       "title": "IIT Kharagpur's Shreyan Ray gets Rs 5.2 crore Jane Street offer; BS Maths student missed BTech CSE and became India's first Codeforces Legendary Grandmaster - Education Times",
@@ -2025,42 +1149,6 @@
       "source": "Education Times",
       "platform": "News",
       "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "60d02d438e0bc47b",
-      "category": "Bullet Train",
-      "title": "Bullet train ticket booking: When can you travel on India's first high-speed train? Ashwini Vaishnaw share - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQSmM1LVQwbFp0dkZib29wdnpfbmt5eE5JWjV4MWEtQVh0bWdweWlsbXNsRnE4MGZhNTZoMnRTYnAydmJ1cHNiQlJweFEtWU5FRDJwOHo3VlViUEh0SjU4UVBoX3p0YUVDWjk4SE9nallIM0w4YlZoMTlQcGd4S0M5TkN4bWhnY2E1SW1XZlJsRmlvZ0xJckhLNW41ajZlYm5SNkFfTUZNam1hTjBJWmZlaHZVZUx3b3RvWXhSVENxVl9uUFJwRVMwMjA2X0NaYTk3TVltZDcwR1B5STcydkd0SzJKUm1oYzgxNjM3am5VOEFHQmxsZkxtZUx5RGJrUk1QWE1WZWtRcHAwTm5aLWZyWWJvRTJaTG9SMk9BQnJsSXQzN0RjUWV4dW9yMkhobGM0b25ZalBUVdIBvAJBVV95cUxQd1FhZjJEV2liRVVGaGV5bk9kYnZ3OE1TU0Q2Y1dfVVg0OW5WMUV4Wm5BcXZNTkFlMkpNUTdzajU2R0VUaTFPOGM4ZE9ncXVPRWZKajc2TExkbFlWUEIxRlNFdTF0alJseGlLSDQwYTE3VGxpQ21SZnhWT2dCZ3BuV1hjTDg2eU5ldll3MkVlWUcxUEI5VUw5UUpjZEYxNVRLVUZMcExYUHRqeUJLdHRZdGc2WVhyejFtVmFZazdIZzlZVGxEQ0Z1T0Zva0VETE8zSk9BZjFoU2FuM1lFSTVOOURfV202ZFNQVHYwV2dMOUVMdlVTaVZWSXNHbUs1TzRVQlZmZm9MWW52U0loWjdNemZTUUdLbDljaEZETkw4cW82YmFrZzJ5Y240dHQ1bFhCZ3dIdGxUM1RKQk9S?oc=5",
-      "source": "The Economic Times",
-      "platform": "News",
-      "published": "2026-12-09T06:59:35+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "e2569f4b2233621b",
-      "category": "Bullet Train",
-      "title": "Japan's E5 Shinkansen gets a red makeover ahead of India visit: Bullet train undergoes trials in Japan bef - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPNUlLTExIV19TRWJiT0Q2LVAzbDZtYkMwdDdxNFBnVzNScEctZHVMNGxjNWxFOGxweGhEeVZ5dEFQSE1mSlZHRExOckItcVdKdTNSUkJKTGVPRk1RTHdCOS0zWVc3TWlFQ3FKTkk0aGR2cWJxTEFNbzkxVzFFY3JIajJkYi1hYlJHY2hWTGFHS3lSNWRaZU1NazZ6YWVzUUVjTWM4M0x4X2VOaG00WHVjbENESW5MSTduU05lYWtTSTIxb3NzWWpWMVdlMzBlVk5oVkRCeFpIMWVPb19Ed25wY2ZzQ1NhMW9Xbk5wVlJDV1J2dkxlYnNsYTE2ZDFhdHVsUmJhMnhNeG9WdTRZTnExcTRJNVRaRW54eVJlN25IRjZkLWFWbGYxN2NyS09BUlZWMlJBY1BOekx5a2xTck82ci10Z25HUdIBywJBVV95cUxQVHVHa3VwcWVqNGhudzV3SW5FYWlpeVExcnJ6NUZBNlVpc25QOGhBeURxUFV2ZzhLTDVmOFZCNjB2LUx1eWN3aU9PQWREOG0yUW1xQWVPNnpvR0xfQ1l5bjN1aU1QdWYtZ0U5aTJrR3JEaDRMejNhZWItWW9yanZvazhqeklGdUk3NFNnMDRKbEdsRkw2V0tINkUwMm5Nejh4SFYtZEJFR19PLURDNWl3eU9POEQxWHhwREZzd2tSdy1ucFJQMWdQUzk2UnYtQ1hLUDkySFhEajBPaVR3Y0s5c0ZoVy1rbHhoN1dRc2ZNZXFhbzd4a3A0ZlpMQ2I1ZXJ2Um9kU3lKNHlzb1EzSTFtSmp1RzN0ckNCWXZSellfakxWaEFISUZrQ2VNd2JDeTVBNFJJdmk3OVQyWGJSMnZYazlra24zLUwwUlE0?oc=5",
-      "source": "The Economic Times",
-      "platform": "News",
-      "published": "2026-12-09T06:33:51+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "1cf87bc343f01ed3",
-      "category": "Bullet Train",
-      "title": "Ahmedabad Bullet Train station first images out: Kite-inspired design; check stunning features, constructi - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQYVp6ODJuRjVFMG5Md0kwMGRKVm4wclk0RVVoenNFY01ZOUxVM3FVNGIxQzBWeFRWTHhMVVBtSzdVaXdJdE0xVWRqdkRQUHlyWS1rRlozS1ZYdDRHQUo4UkQwUVFFWkx1ZUo1THJVZ05wbkhKVDhMc0V6QlBUb29WMWRVNU8tNHJ2R1pOTUs4MVVpZVlRVGxLQkN1WHN1T2M1dW4tQXdxTU9vV0JlRXVuOXB5QVVycnFNbWlYTHNEVVFwNWY5dVQxcXFMRlJnem03VTRjNUhpZW93X0xOU2NVU0VObXhVUTJvTDBEOVRHWDNvYmVPQThmcUN0b014OGYwSEs4eW5MdVA3R2M0aGhxS1lyT3ZlV2ZWT3hjcEhCWUZOdGVaajQ2ZWFfSV9kMW1DS0HSAbcCQVVfeXFMUFBHSkY1MTAxLVVlbktLdlNEa0pHSTlYNG9YUUI1a2JvT3IxTGgwSFR3Q3I2V0c3aklzZUM2NUpBdnl0cW9KeDQ0Zlphd1FoVnFFRHdQUDNBaS0teDQ1X0d4NWxQZ2hGcHZaQmt5b293Qk9BdXFKRzIwMzF1LU9IdjFKXzVjZ1YzbGJNRUswNnVfZXNkZWw1LUVxMkhqQ01XaWRaWDdjcU1uWGdEV3o3cU0tTXdzZjBTZEI0TVFYbzRubGJoa0RHODk4eHBKTnllZl82SDcwdkJLeEc4MGt0VzJjcGpBRWZNYk9JTkdOb0dyZFpYZXZMVzk4cXNyUFBzNHhRaUwwMWtUTWpPM0g1UmhnMTdsTWN1WF9SR2Q4MnpOLTVISk51MzZ1a251U0RVcUZYMnVnTnc?oc=5",
-      "source": "The Economic Times",
-      "platform": "News",
-      "published": "2026-12-09T05:41:51+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:25:07.889087+00:00"
@@ -2102,30 +1190,6 @@
       "platform": "News"
     },
     {
-      "id": "f79ff3d93940cba1",
-      "category": "Bullet Train",
-      "title": "Kalupur Bullet train station takes shape with kite-inspired facade - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYndnTk1jVUVuMHY4b2FveE9hb1pHZVdUZFZOdzVGWW51V0dhX2J3a2UyMjVWdGVncF9jTG9VSC15d3lmUG83QmMyUTRpY1puQU80SXBjeVdJRnVhcGR3Vl9ma2k4UEhiQmpfdWZCMGpXdkRLOGJTekFPT3g3cmpJSmFNTVhyc2hyYVI4RWI3SW1kYXlFY3NlelZ1bEVpMFVrRmpnWUZPOTY4OVRCaDJONl81RFdPZHNNay1GUkdYWnVGUkZoNC11aVdhWThRLWQwYnh0M0huWFhabUXSAeABQVVfeXFMTi1jQlRJZEZQS1daWHpFaWZGV1g4UlZVandfTERxT1JWd0xhMU0zVmJNUm5KUlI1djg5VEtfWGZFaGFEck11dDN2V2VLX2d0cU5BbUVlQ3k0WVNHQ3R5Y2pwa2FBMlgxeDY1aWYtcXF1SzdqZzFFWWM2aG1zRU1jRzd0VXZWWG1mNU1oOVhGZ0FmV3hYUE1ERnVmMXFra0tadnlGTGwweDBBc2pfYW5qNEJaZTBadlhNZkZzYVlZdjVLZG5QdG4tcS1CMnRGaVljbzU5TGhtVWYtNmdCMFpoZUw?oc=5",
-      "source": "The Times of India",
-      "platform": "News",
-      "published": "2026-12-09T02:17:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "8ce86781bfa45d84",
-      "category": "ISRO",
-      "title": "ISRO racing against time for launches - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1ByYzFGLTNoam55RnhBZVFrbWRDSnhPQ2JndjNrMnN2bDFtSkpnSUVSZS11c0tTTU5DZFNCM09QQVRYOHpDWDVJYVR5cWpxNU1rd2NCYS1ObWREWnc4XzNqRFd4eEhuSGFIZVJRVU9ad0pFcnlScUVxSWRwbXJYN2h0UG1iNktBVnVCTUFiRGRiYk5hSkRFSEJpcTFXZE1T0gGuAUFVX3lxTFBiYUU1WjJUbnJGckJXa0NQdWlseDU1c2IyWmo0Znd0Tk96QzlWV2tqTXRZeUFTRWw4YzF5X09zV1hia2NIaFVGRXAtZE9hNmZxdTBDY0JvWlJnaTBkMUFmMlFITnJEZGhVTlJ5OG01UEVyVGxxVzdYM1V1QWRLM2FUY2lSVE5sWXJhYW9pLTBjcHpDVmQtczB6ZTA3TmlMdXVydE10bkZUZ1ozYVVfUQ?oc=5",
-      "source": "The New Indian Express",
-      "platform": "News",
-      "published": "2026-12-09T00:47:31+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "c2c48f865b9cc448",
       "category": "Education Ministry",
       "title": "UGC NET update: Category 2 and 3 candidates get six more months for PhD admissions - ET Education",
@@ -2148,18 +1212,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "d101cfc6e5abe8bb",
-      "category": "Bullet Train",
-      "title": "Ahmedabad Bullet Train Station To Get Kite-Inspired Design, Roof Modelled On Sidi Saiyyed Ni Jali - Vibes Of India",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMklkUjkzLVp5MEZ4T01ETkpPNDBMcUI1Unh2Mk5peVRLcWdaRXNtRDBhRVpxYU5NVnRBR3g2UXloVE5ERW55b1FWZ0gzWUR1QUR1SGtSRm9KVDFFMC1wZmh6SXJ0V3cxRm1fek04MXU4blVUUEtPcjFIc1l6SmlpRHA3bGx0VGlKRjNjTzdqUGpYWmx4OHlpSTQzSE4zanhSbUZB?oc=5",
-      "source": "Vibes Of India",
-      "published": "2026-12-08T16:58:08+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-11T06:45:54.432896+00:00",
-      "platform": "News"
     },
     {
       "id": "c1fb688b0ff8c311",
@@ -2186,30 +1238,6 @@
       "platform": "News"
     },
     {
-      "id": "46de2ee8ee0664bf",
-      "category": "Bullet Train",
-      "title": "Kite Facade, False Ceiling: Bullet Train Station Takes Shape In Ahmedabad - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMXFSWWNoU0NXTHlBX3ROaXdZU1JsTUlwb010aExqTW43SmZVbjRQNnB2aXhua1ZUdlNBRXpVOHVIVTVSRC1wSGdsaVJkeFBKMlZROFpWTXlDcUdEcWp6SFpLdU9uclVpMi1qR1F5d3JkVnF4a2xBTVRPWlZFU3VyUURxeGhDemU5QmoxR1o3cFZtTmxDdnE1QTBnanpOS3B6bEJnNlNMaVhrUnp3TFZvbzln?oc=5",
-      "source": "NDTV",
-      "platform": "News",
-      "published": "2026-12-08T15:36:34+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "0d06a4990fc5e146",
-      "category": "Bullet Train",
-      "title": "Kite Facade, False Ceiling: Bullet Train Station Takes Shape In Ahmedabad - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMXFSWWNoU0NXTHlBX3ROaXdZU1JsTUlwb010aExqTW43SmZVbjRQNnB2aXhua1ZUdlNBRXpVOHVIVTVSRC1wSGdsaVJkeFBKMlZROFpWTXlDcUdEcWp6SFpLdU9uclVpMi1qR1F5d3JkVnF4a2xBTVRPWlZFU3VyUURxeGhDemU5QmoxR1o3cFZtTmxDdnE1QTBnanpOS3B6bEJnNlNMaVhrUnp3TFZvbzln0gG6AUFVX3lxTE50ZFVBT1dKaWhiMWtiNnB2SU5nbUdOQzk1Y01ZRGNTeHRfM1dKWFpCOHlUcXFnYm1iTWNrVWNkZGNkaVI2YVd3bzdPaDZ5WVYxRjRjM0RJRGgxbnRxTGJuX2ZIQUFWWFRKd0FsZmNJVHdLcDlkbFhmMmc2S3VHSnN2VlZRTFJxVjZtQ3kyOUU3TS1kd2wwSHlzOVduV3FpaVhQQ3U0Q241bjhWd0VRSWUtYzRRZWVjNEx3Zw?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-08T15:36:34+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-13T06:02:55.798096+00:00",
-      "platform": "News"
-    },
-    {
       "id": "37fb906e9399a86e",
       "category": "Education Ministry",
       "title": "CBSE to hold monthly open house meetings to resolve school affiliation issues - ET Education",
@@ -2222,42 +1250,6 @@
       "platform": "News"
     },
     {
-      "id": "36c0c4b217a5329f",
-      "category": "Bullet Train",
-      "title": "E5 Shinkansen for India Repainted Red, Makes Test Run in Japan Ahead of Mumbai-Ahmedabad Bullet Train Trials - Metro Rail News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rX09qLVNkOHZxTFZrZ1dKWExGWV9CSi02SXEydXoyWWFhWVY0SXEyQ1BReGx0X2cyYXEtX2FGUkMzcUdPWE14dnFMcnhrSG9FY1BTdHhGR0RGMnpkTGwtTkhndkdjUE8tWnp5QjlOYUNNa2JDdEJtSQ?oc=5",
-      "source": "Metro Rail News",
-      "platform": "News",
-      "published": "2026-12-08T13:05:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "979c3f0728c605ab",
-      "category": "Bullet Train",
-      "title": "Gujarat’s bullet train goes vertical as Railways races election clock - The Statesman",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaXVRS2swcnJjcU0zaWVEUkFHbnp2VEdFU3pRejU3MlNxTVlyMTI0TTZpVWEwLXVPOTc1NUdKcVdCWkhlck5yZ3ZoaGlNNFV3MlUtNzdhQnBsNDFEcU9YT3JJcWhJLWExQ25ERzlUSDZHdUhKUl9vOVBxTGxaMHBpRTVWdmFCQXVlUE82aFFGZHlmTHhGZ2lMRFdYcUJiQWQ3Unc1ODFNd091UzA5Qkp3M0FTMWNHT2lMalVjYkpJenlhZEl6Wjdr0gHMAUFVX3lxTFBHaG4ySHdzSWQzREowTjE0Nll0ZzF4YVREVERIYUxqUkw2OTd1SVZ0NlU4WlIzdGo1Q04tSmF0TzRIVTk3ZTNnN3hyU1JzUGtONkFzWjAxSjI2SzNRZXBLU2ZfdHZRZER6eW83T1N1ZFVHWjdNUWVtaVpDb1JGekJaNVpXZXl4VGYyLXF3b01BajhUbzRSNGNFeUxqMjRMNFdscVNCc3lwM3BOMHJkbUFIRUJBZXBlSWZjcDZpOV9YUi1Ba0oxc0g0anhtMw?oc=5",
-      "source": "The Statesman",
-      "platform": "News",
-      "published": "2026-12-08T11:40:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
-    },
-    {
-      "id": "926a33a84b53542f",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad Bullet Train: 7 Accessibility Features Planned for Divyangjan - News18",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYTFDYWg2a01sVHQ5LTkya0dyU1l1QVByMEhPM0JWeDctZVpOUnd6Z05NQ3prMFBiT0JidDJHR2NfczRDMXZIX0tJLUNuTmtmUW96eElDY3I4MW1MdDZXcnhDWmU0NFZTeTMxNldyMndKa211ZHRUTXdVNFc5aDA1ZEFoUTd1YzZ4cDBFM3BhYk5HcEhST3hINUM4ZnRjdGVfYTlqOXhpR3hLLVdNWk42akp2QnJiY3lZSmQzcHVFVzNfczBBUTZJM2JBMjfSAdIBQVVfeXFMT0hZaFlHc3dlNURkR0QzaVltUTFHWVNwdzJ4aFhDSE1FZG11WWljalJUYlR6bENYQXBGbWlMaEc4VlROZWJsQV9qdUM1QUhNVW9QQWZrZmRsTTJaTFB4VG1OZ1BGTHFrWnVoN1lhNkQtY05pWGZVeHlNUTJmaTB3MjVTX09GNV8xMnZTVGQ2d0pTTk9QSUx6aWVhanE5LUxEejlOSWhXMDZJck9NWEJZb1JtSkpWandyOWNBcHV3enBoV21IRjV0a2tBSU1rUkxtUnl3?oc=5",
-      "source": "News18",
-      "platform": "News",
-      "published": "2026-12-08T11:30:35+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "b2ee7d5b639df458",
       "category": "Education Ministry",
       "title": "UGC equity rules: What changed, why students protested and what the SC said so far - India Today",
@@ -2267,42 +1259,6 @@
       "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-12T00:20:30.333510+00:00",
-      "platform": "News"
-    },
-    {
-      "id": "919979418934cecb",
-      "category": "ISRO",
-      "title": "How will Chandrayaan-4 pick up Moon soil? ISRO scientist demonstrates 4-metre robotic arm - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdG5ESXdCSEtkS1phSlk3WjlzYzZXTkV6UWE1WkFQSUY2SHpESnh1emNrbnR1RlVCc3lvUzRQemctV1ZYZHdCMGJQYlFWZzBFN3RRRVFpdWhfdXhVU0FJajhFeWRHUDJBNHQwR2hYVDJXYkpKeV9LSU9jMFhOSU4yRzFrUVMxYkFSa0stUGFuMjFSeTAwbGlxaWNqeTZxSGNNWHNIekJZQkdFbVAxQzZndENYcWNBcnFEczBQV3lrZjNpUHU0dVhtWXpsM1JKanEtUzRDYWpVM0NoMUJVQlZBNtIB5gFBVV95cUxPcVNSZjRvQTZVbXdQSXZtNFViMFJ0aXZFazg0MGZkWVBiWUZwbzZvUHlJQmRoaWtmZlIxWjU4dmpfczVyMndVd1UxaVgwazRMejRQbTFiaGdkQU5GdHhyT2wzWlVGTkNCQWZibm5MYXdxQVItenNiNGNXZ0lzM0V2ejY5U3VMWDRvOTVvendEZ1UtS1VtRm9CTWJQQkVtNTNJMUJ5bUYtUG85U3ZtSk5iTnRMSU13d3dHWXo4Ni1WWDlEdlVGTVllM3loanh4ZHhnRHBJOGMxZEZHVGJXUlJKZTVfUU13dw?oc=5",
-      "source": "Moneycontrol.com",
-      "published": "2026-12-08T09:13:29+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-12T00:20:30.333510+00:00",
-      "platform": "News"
-    },
-    {
-      "id": "f945e464b3127c55",
-      "category": "ISRO",
-      "title": "From Gaganyaan to Chandrayaan-4: ISRO Chief V Narayanan reveals India's 7 major space missions and... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNV8tbkJJbW45ZUMxNnpRMW56WUcwenVxOGV1ZmY4THJIb2hQbEt0WUdvUHlmVzB6WW1EcmVPWjRtYjBqVlV2NkFDd2YydVBwNTlXX3Y4b2hnLUdxMnNrdFNEY3lLdzMzY3lKR0dzOUJnUUFsR05GUEVEMnc1alRwcE9QcFU0RV9aMnYtaVhYSWlueHNlWTZ3Wm1lZXM3TFBJbzN3djl4SDV5MVprUzYzRVVVZE5RWFFCQkxUbTg1NldHMkVTVEc1cjZESEZSbmV6dHViRm50WmlVUWJUMHdZTXRZNm1JdEFtaUtWMnJDRnBHRUcw0gH6AUFVX3lxTFByd0xWUGtpeXZob3JkOU9kWGkwdkRmaGZWVExSMWNuVTFyRl9aY1lNbDZkcXdwcEhDNmhFSDVxWUhIa3JZQ3ZaNjhFVFg1c0Q2TlpNLTVXaTNweE9IMUNKTGFPX3h5emlQN0lUVUY5OHJ1Tlk5YldLNFUwZ2J6Y1AwYm5GZDJ1WnZDWS1BdDRqYUUwQWJNWlRWWHowMjYtWnV5QlBOV0NsX1U3WkNNbm02TnBQeGczR1VlWE5MTUVEOHhCTzRfY3pWWkhsS0JOcGNIZXJwOUxaanRhY1VjcG5HZ245Rl9WYnhucGpZWG9kRDZEQkxCRkxUbGc?oc=5",
-      "source": "Moneycontrol.com",
-      "published": "2026-12-08T08:52:32+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-12T00:20:30.333510+00:00",
-      "platform": "News"
-    },
-    {
-      "id": "e81ab451c0b6a017",
-      "category": "ISRO",
-      "title": "Chandrayaan-4: Isro scientist demonstrates how it will pick up soil from the Moon - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSVdFcmh4OTJEWDBWaW1YMEktVlFERGtVZFhiXzIxZkVwZmhOc24yODZkOUc4MU1TUHFXMF9xendXcEttTG5PRXlMRUFFRU5HYkZTU3RYWm90aXlyYmtlbTk2ZkotOTdlNUIzbThoaTZ6dW9xTW5hYW9Jb3pHUnRhWmFEZHFYZVRyRVV6alc4MjZ6LUlGSnV4T2tZV2hSNjRhUl9mNjVrY2Vpbm1xREozNXlYUXZZdEhwdkxOSk5XWC1vWFEwY3dEeUNaZlJkMlpDVWFFcEZFcjJsZDhvNGdMbEw5dTBpaGJFYUF5T2VBZU9QazjSAfgBQVVfeXFMUHVaSWd5Q3d0RHM2Y2RSajN3ZVZBUmZCOHdjMVpzNng3ZkFSRkoxSGxQNGczcTNOWkNUM1AtWk9FdlJ3UkZJUUNGS0s2MUozYS1TY3h5VGtkcThXTnQ4bi1tTTBVM05lMmlWUTJuNm5BSnNpNThsdWlDbEtNa0RPZU5PcGhqNkY2a19HcWdHLUE4RHFQS0J2azJaT2l2WVAxV2U5SXRQWFJRNGxmMjlDVzhlWm1BVUhyX1JGOWI2aWhOODMzV0lqQlFvMnk0NXl6MWhxel9XdlpGdERiemdtRWdmM2JWRFk2dnJxR1RYLWZ5R2I3bDdVdm4?oc=5",
-      "source": "India Today",
-      "published": "2026-12-08T08:08:49+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-13T06:02:55.798096+00:00",
       "platform": "News"
     },
     {
@@ -2342,18 +1298,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "b432542658a3561d",
-      "category": "Bullet Train",
-      "title": "High-Speed Rail Rolling Stock: Can India Build Its Own Bullet Train Future? - Metro Rail News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83bFo1UmZBU01ZNnpxWlpwUWx5YkR5VUttNk1NcTJZdjQ3ajlheFlOTkRhN0FTeUhSY08wNFdSdDZ0V09la2czNUxxOUdkUUJwZHN5dFY0aUVYbi10SHRoalZseF9iQVJCWkNUMW1QT3Z1NmtZNGZ3WnhCQ0IxRlk?oc=5",
-      "source": "Metro Rail News",
-      "platform": "News",
-      "published": "2026-12-08T06:41:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "6f3e0a8b5aeb7251",
       "category": "Education Ministry",
       "title": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2 - The Times of India",
@@ -2366,18 +1310,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "715827f33fd9e07b",
-      "category": "Bullet Train",
-      "title": "China Advances 400 kmph CR450 Bullet Train as India Prepares Indigenous B28 Trials in 2027 - Metro Rail News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdW1vQURYYTFyMmlsTkY2QVBuM1l2MmNjVHBWOTY2SXJ0RW0tTU5Nd0ZYWGlBZmRkT1p5bWZwenhjb2hodWlBWVhrdldseV9RMFNZd0YxUWRwYkp1YjlmbG1HU0lZWEhPajFTMW5GSlVVZnM1MEdn?oc=5",
-      "source": "Metro Rail News",
-      "published": "2026-12-08T06:32:46+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-12T15:00:40.402692+00:00",
-      "platform": "News"
-    },
-    {
       "id": "6802b3896406ff8c",
       "category": "Education Ministry",
       "title": "UGC NET December Admit Card 2026 released at ugcnet.nta.nic.in, direct link to download here | Competitive Exams - Hindustan Times",
@@ -2388,18 +1320,6 @@
       "status": "review_required",
       "collected_at": "2026-12-11T06:45:54.432896+00:00",
       "platform": "News"
-    },
-    {
-      "id": "673f48ba1064fc1c",
-      "category": "Bullet Train",
-      "title": "Ashwini Vaishnaw On Delimitation, Southern Seats, Made-In-India Bullet Train & Social Media - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVmpUaEU2b3VuSFp2eWlwNHpLdE1KNG1KNHdObmVIejd3UnJxMGhKY3NmUWRva3BRT09pVUFGOGk2OVZfb2Z5SkZiNjRmY2dqcldXVVE4SHhaMGVTZ1htbVpFdkFHeFV5eUJrQVFzNkVpOHl4QURXSmJwMExzMEpCdkY4Nzd0MDctaF9rdDZmQ1lNWGt3WHlxUUVhZ1dHWXJBVnNCYU13RUlIcVJaV3laNWJLc1E2dXhfQlFCci1qdnZkU1c1LTBGaEdkRktnd254LUN5LTQ5ejAxU2RBV3lZODczSmpiVUVqcm1sRdIB8gFBVV95cUxOajBmSkhlekg3THpVYngzVGVTRG0tTzNDRnlDNVhXLXphX3g0WVMtdGVKM0c4TlJaemQ2c2QyT0ZOdzB1Z3ZLU19xQnE5R2ZFa0MwUDEzTkZiU2RLQ1I3cTJPTzQyejJ5Zk83cXNyaFNOV1FsNVhxZ2pFS21PSEZud3B2WTNLQTNJeV94OUtQT2p5WDhOQ1gyMDFhbTdSRGxhWlJERFlmZlpoZy1KR2t6UjYtYUpHYmN2Z2l4QjZtcmlPaGdiQjR2Sk9IaS05aTdLdVNfNW5WRktiRVUzQTBZc1VrRUl0Q242dWkyT2cwd0Nydw?oc=5",
-      "source": "Business Today",
-      "platform": "News",
-      "published": "2026-12-08T04:52:32+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:25:07.889087+00:00"
     },
     {
       "id": "d648d509bc5f0b1e",
@@ -2426,30 +1346,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "8662b8ce75c74548",
-      "category": "ISRO",
-      "title": "ISRO Advances Cryogenic Technology Despite Foreign Restrictions - Sarkaritel.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVdKNnluTzVlZUw3Uko5US03eU40cmFTNlAzNVZfVXAxT295S2FBR2JWSUFXVENyR2dEVnloX1F3SGViQnI1bFljUVozNGdRVDhIS09WelZwTEc4d0ltc3RlYnlmTC1SdVJNRWxGZ0Iyc0JZLXFLaG5waklyN1dNYm9YNC1fTnF6Zzg5dGJjbUc?oc=5",
-      "source": "Sarkaritel.com",
-      "published": "2026-12-08T02:19:50+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-11T06:45:54.432896+00:00",
-      "platform": "News"
-    },
-    {
-      "id": "29c358f7cf254253",
-      "category": "ISRO",
-      "title": "R Madhavan to play ISRO scientist Nambi Narayanan in his directorial debut film Rocketry: The Nambi Effect - Mumbai Mirror",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWXFHSExfOTFRWXZjdWJ4bHVFOWE1U3RYZk5RVFJheHl5NjFkaGN6cmc4SGNMVXgzZGRWMnhIc3dReGFHaWEyQmY1UEhHY0lOZ3VyUUNrVjRNUWt6RzQxdG5wSHJ3RzNVX2hUdXJleHg3TmFJYlJWNmViOW5hYnljYThTUUhjOF8xQjdqT3JaMUdyckFSQlZ1VVBBVXEzXzhIdUFvdm5nLXlPbzN3RnFzNG1FdFl0OGxiZXFpWl9IYkJ5WUdsY3dlTW5RYnc4aTZCX1p0WV9MNl9oa2VIV2JWZlJucG5IVkJXUFFaTQ?oc=5",
-      "source": "Mumbai Mirror",
-      "published": "2026-12-07T22:29:41+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-12T15:00:40.402692+00:00",
-      "platform": "News"
-    },
-    {
       "id": "606ce9925ed31520",
       "category": "Education Ministry",
       "title": "DDC reviews progress of Samagra Shiksha works in Kathua District - Daily Excelsior",
@@ -2460,18 +1356,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "549592e134c146e2",
-      "category": "ISRO",
-      "title": "How Two Former ISRO Engineers Built India's First Space Unicorn From Scratch - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSUdXUEdwNEJKdndpX0ljdlBmdjZ1MEYwY3BkdEo2XzdkT2VCbzRwSlhSWW9qbG9GVGVUNmtvYmsydUltT2JtQlk4ZVRPQkhMMGk5Nnl4WURWREVVTmtlQy1JZGRTaUsyendkbDJEX2NJYTROX1M4VmpoZG1XYTdNMnNqOElwOHdCaGxGLUxlUmxna1VJVWk3dXlKeWFyVGtyLURIMWx6eUJTaGJIbmRRNzhRRHNRb0gwYTRBOVZsaldLQWVaQ1l4VmZ1SjJ1cl9FdE5rX9IB3AFBVV95cUxPUDRfdTdPMVdXRUtma2JQelpsV2dXaEFFZWxPZjVUdzNTTTh3SFdRdzdDc3NTdDhOcTRQcUxfaGdneUhaRVFMazg4SElVMlpNcWJVV1ItSUJFYklYbHUtME01R3FjZXR2S3dkYnNuYU9RcTFDTzVpcnNiX3djdWR3SkNBc1IzN1NBa05ybFUtNmtmZkJReC1vckxVNFQ2d1BDcFVaQjdXZXYwb3RERWdGWFhFVk9zeXlfQUw3dk9GSDZDRkxtbHhVdVV0NDd1UmJZNjJIdDN4ZXI4elBX?oc=5",
-      "source": "NDTV Profit",
-      "published": "2026-12-07T14:43:15+00:00",
-      "summary": "Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-12T00:20:30.333510+00:00",
-      "platform": "News"
     },
     {
       "id": "799e282487844af3",
@@ -2522,18 +1406,6 @@
       "platform": "News"
     },
     {
-      "id": "55ca38d5eb135962",
-      "category": "ISRO",
-      "title": "Significant growth in cryo field in India since 1990s: ISRO chief - DD News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWppOFEyZEZ5a3VOMWdGMnU4ckFpUUNGdVRqY3Q2WlJWa09XMUxFN1hUR1l4UFI1LUctTVhodlpIMnZHd3JEMVhqQ2ZWaG5GMkNsNW04VXF1c1MzWW9MZm10ei1LV2hRZ1VaYTNQRG1UNU0taWJkeHRjYzg0WkhaSk5KeTNMeUJlYjdGVWhpbVJKTE5t?oc=5",
-      "source": "DD News",
-      "platform": "News",
-      "published": "2026-12-07T09:07:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:58:49.313443+00:00"
-    },
-    {
       "id": "de9c580d6ce53bfe",
       "category": "Education Ministry",
       "title": "UGC equity guidelines under review, SC seeks panel report within 8 weeks - India Today",
@@ -2582,18 +1454,6 @@
       "platform": "News"
     },
     {
-      "id": "ec4078871019d3a0",
-      "category": "ISRO",
-      "title": "ISRO Official - YouTube",
-      "url": "https://www.youtube.com/channel/UCw5hEVOTfz_AfzsNFWyNlNg",
-      "source": "YouTube · Bing Search",
-      "platform": "YouTube",
-      "published": "2026-12-06T23:03:00+00:00",
-      "summary": "ISRO Chairman Dr. S. Somanath will be LIVE on Instagram (@isro.dos) on Saturday, August 3, 2024 from 6 pm to 7 pm IST. He would answer selected questions from the audience.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:49:07.598414+00:00"
-    },
-    {
       "id": "051256a7bfad1dca",
       "category": "Education Ministry",
       "title": "IIT Ropar National Conclave: Social media, digital overload and student well-being in focus - ET Education",
@@ -2604,30 +1464,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T08:46:12.219711+00:00"
-    },
-    {
-      "id": "72a6bd8f2f686ef5",
-      "category": "Bullet Train",
-      "title": "China’s New Bullet Train to Run at 400 Kmph, Clears Major Tests - India Business Trade",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3hZam9EQjNuMmo4cEhDVm1FU2dUT0lva1FQQl9FSXpXZFVRZEtXMHRmQjAxNUJmZ0hfSm5qTGw2SVRtQmMtR2tZZ1ZqRG1yNFQzSXY3ZW1MaDlvOTFvQk5YZzVOeDRqaHZoU2Fpa3NPbVIwTkVON1JyMDBkQTUzLWhIQ29hVWlBak9ac081bnQwQXJnV01yRW50dw?oc=5",
-      "source": "India Business Trade",
-      "platform": "News",
-      "published": "2026-12-06T07:03:59+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "72f28014a0a68514",
-      "category": "Education Ministry",
-      "title": "Running into Sunset LIVE pov - YouTube",
-      "url": "https://www.youtube.com/watch?v=7OQEeL526a0",
-      "source": "YouTube · Bing Search",
-      "platform": "YouTube",
-      "published": "2026-12-05T16:09:00+00:00",
-      "summary": "See what others said about this video while it was live.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:50:54.716368+00:00"
     },
     {
       "id": "fca006bdc3ef0d06",
@@ -2664,18 +1500,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T08:46:12.219711+00:00"
-    },
-    {
-      "id": "9ff87d0c54e81811",
-      "category": "ISRO",
-      "title": "ISRO’s navigation satellite NVS-03 active, yet far from service - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHFRT3BTNUpkLXMzdUI0clNpRVNDV1E4X2NQSWxLWl9ScUVSVkNmT2dRSlB3ZXdiVzVuYkhOMU92R0NwRy1JOUJnUENxRG56bUFkWG5uQ210c085U3hWVlJONG1MdUZMNTBoY3U2Q3c5Qng3ZW5zZVNiRTY0b3dMT0w4V0NlSGxvT2VCR3RuZzN1aVNlOFdja1E5ODNoTVhEMUpkcm52a3Bwa3dvb1pZ0gG8AUFVX3lxTE0tc2RfMzBxZU0tVEZicDBaQXBrQ29TMmtCcFQtN1A2b2V2TmtPWEtmQW5MTUxaRlhoU1h3VEFFTWVmdG0xV1BSd1JnVFhmci1nZTJXMHRNUHZCRjY5aThpaWkwN2Y5YnFLMmVKVEs0NmdTNFptY3ByTUJWOW5wME96SkU5WWE0QnpQWnBzaExhUVNJbWM4OXFOLWpDcnM3SXhJTTNEMVpPQ1lqOXNBSkM2aHhnUC1XWXhSZlpy?oc=5",
-      "source": "The New Indian Express",
-      "platform": "News",
-      "published": "2026-12-05T02:27:41+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
       "id": "9da5acaf7042cd75",
@@ -2726,18 +1550,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "d216ed3156389b67",
-      "category": "ISRO",
-      "title": "\"Another step towards realising PM's vision\": Union Minister Jitendra Singh lauds ISRO as NVS-03 navigation satellite becomes operational - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPd21kVnJXQU5iWjBEXy16SHRnX0Z6aW56VFJrMWdCTDBZVjVIel9UWTlFbjJFemVBYUdlN1VpMVZBQ1hHdFZiZEQtVTZVQ3VOclFZVXdUN3BhT1UxWHI5QmNlcVBSRmlUak9iWFF2eTdmS2g1UnpzWU1ib05IUkY2SDBLc3psRWFHcXpVTlBvT0JrNGxwdmFkdU1SVW94U3Q4cXhJWEx0YW1CakJURmp6T1YxTVExVlh4ODE4U3FkVmxxaHZkVUVUY0tCRnUwaW1Hcko4SXlac3EzTExpckttS20yOEE4ck9wWlAwZjVMTnJtYnRkQnJraDdQWGloa0dZbmZhVTFYdmdVLUdMZ3FVYUNmcFN2VUg5enhLcFozNEFMSktU?oc=5",
-      "source": "ANI News",
-      "platform": "News",
-      "published": "2026-12-04T09:38:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "76a9cfe6109ce969",
       "category": "Education Ministry",
       "title": "The Union Ministry of Education develops ‘Exam Prep Karo’ portal to provide free preparation resources for entrance and recruitment examinations - Press Information Bureau",
@@ -2745,18 +1557,6 @@
       "source": "Press Information Bureau",
       "platform": "News",
       "published": "2026-12-04T08:11:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "4ed1505a7cc99317",
-      "category": "Bullet Train",
-      "title": "Safe, Comfortable, Independent: How Bullet Train Stations Will Ensure Accessibility - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUmY0eFBFNXIxUEM0d09nWnpBQTBDcDFCSnRxQl8yRWRBdXdpa1FweWU1bm9GOUUtSENWLWlpUEQxSXpOSklqV0JtNzRjWnBRTGY2T0hQLWZPN3NVMWl4N0JtMUtTQklkWF94LVNXZ1gteVVOUWVJNHQ4SnZGRmtBLTVtaDFxNGwzMTktZm0zWmp5c2dWeEsza0RLSmRwLTNQdUZqUFhnLXFZcklqaDUtOHRwS0RCVXoxaFpZSUNfNWwwRUpQTzl1Qm5yVEdlT0FCMWQ1aS1rUkdzVGlnUGfSAeYBQVVfeXFMTlhYZzR2WG5hS0lHd2RfMEpieXFuVUQ3QUktam9MYmkwZlJCTlYyUWhNdXVrRzdEUkhmS2o0VFBUX1RkZ0FQUTQtSEVNTUQzNjZWY0pMV1Rhb0tEaU9UYWtTR21HQTFpQURkdFJrNkV5cmpKXy1YNTR1LUtac2Z3Szh1d3NwNVlCUHB0RXRQRmtyVjVDWTZ5MHYzRllRT19hTG5IdjlFV2JqV216dXd3Vmxxa20tRmxCaVVvQzJaN1pkVURieWZPUGY2UnN6VkpuZ3FUbWtfMGJoN3dLYTAzdjU1QUxEMWc?oc=5",
-      "source": "NDTV",
-      "platform": "News",
-      "published": "2026-12-04T08:00:00+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -2793,18 +1593,6 @@
       "source": "Kashmir Despatch",
       "platform": "News",
       "published": "2026-12-03T12:09:33+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "1ea4651cc2a988c3",
-      "category": "Bullet Train",
-      "title": "Bullet train stations to get Braille handrails, tactile paths and wheelchair-friendly facilities - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVzAzMkR6LU9JRTctOGw0UWdFT1p1bERqSGJDN3o2b3lIRGkxSmVtd042N3FsSHpPSzFiVHA3NlYxNnhIcFBtZU1MYlZZMVdYc2xEMWwybS1pUFFfNTh5YjdFZFFUdkkzdEtXT3FIMkFreE12bTUwbmRqdVN0NVl1eUJURzV1c05PQjhzQWpJci10VGtxcS1zekhhcTlqb0l5X29VS25oYnRnTWN4UnFnbmdIMWVsWm4yTk5kTXJCYXEyUjJ1b2kzckp3cnh1RGc4Z25IRlY3SW9aSlI0cjlr0gHsAUFVX3lxTE9FSlNkQzNKVjhHRFEzc2JpV21wUm1lcmhTNXV1Yl9maVJvcndrUXVCSjJrU2h3X2dOeUpjcFA0UG5qVHpMNjIzdVJDel9pUFpzMEJIZUZHbmdJVURrYmhaMTNralFFUkY3b21jaVlITmNJLWVwTlhqMUhIal8td3RFejR1OFZIYUI0YUJQYjBDczdHbHA3UzhTWkZUdzZxQkJvQ2pUX0E4Zm5fR2RXSUh6WTFuNzhONlRfSnZtNmFYa1V2NldzdkMxT1BKcGFtRHRTeDdaajI1OWN4QWtQUG92VklvLWVWTDlXM1N5?oc=5",
-      "source": "The New Indian Express",
-      "platform": "News",
-      "published": "2026-12-03T12:00:13+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -2930,42 +1718,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "42a7913d54a9c725",
-      "category": "ISRO",
-      "title": "MyGov Brings Young Space Enthusiasts Closer to India's Space Journey Through ISRO Visit - Press Information Bureau",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42VlRYSFkxWkVBUmhmSnNpcGcxOWMxcVFmMy1qMFlFT0FUTDlweENMR2V1YmVHTUk1ZlRFRllGa2c5M0dGVTRnU0NhQnZ1Zy01TWFaOEt5dGo5cUZjWWxGZzRUOTA1NG9V?oc=5",
-      "source": "Press Information Bureau",
-      "platform": "News",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "64a6c7b42264a2c8",
-      "category": "ISRO",
-      "title": "MyGov connects young talent with India's growing space-tech ecosystem through ISRO, Agnikul Cosmos interactions - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeS03T3hDb05vd2VKbV9vRnh2TGRrcW1wanMxZTBOVkhSNlN0cEgycUpZSnBtYldvVWFtZi1IdGZjMERGS25ENHFrRmROYTJaVVhYOEJDU2d1Q2tGVHBkd2h6T2Fib19NREE3Tm5oNDlUNWNxaGF1S2J2VlU5SGpVdEhMemVBWHE5ZjVzTWhsMDhMTFBPd0JHNGhSakxKOVNUOU9fbmxxTVFjT2N1REh6N3EwRnJVSWk0NXNLQWJ5b25XWTdsOS1vOWdFSGhlSlB4b2FZamFkeUN5eFdzeXRGOUdFcTlGRU9LNVhJWEI0LUtlckU?oc=5",
-      "source": "ANI News",
-      "platform": "News",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "1d22564d0b6354bf",
-      "category": "Bullet Train",
-      "title": "Third Mountain Tunnel Breakthrough Achieved in Maharashtra for Mumbai–Ahmedabad Bullet Train Project, Marking Rapid Progress in High-speed Rail Section - pib.gov.in",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRXJDczNKSmk3LUU3NUctMFR6LU1XeW5FdXBzN2xjdGpVTmIwbDVzUW1Sc3VrNnFIcUFIUlZlSGR6Z3NMOURMc2F5cDlUUWlETmpNbWNYOUdTRVdLcV84ZVNNbGtXbVNxVHNBNTJSOU4?oc=5",
-      "source": "pib.gov.in",
-      "platform": "News",
-      "published": "2026-12-02T06:23:24+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "05dd6cf6967b5a17",
       "category": "Pralhad Joshi",
       "title": "Union Minister Pralhad Joshi hails Women’s Reservation Bill passage, accuses Congress of betrayal - Deccan Herald",
@@ -3014,47 +1766,11 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "3900bf58b90c0741",
-      "category": "ISRO",
-      "title": "Isro eyes early-2027 launch of PSLV rocket after two successive failures - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNnZuRmdwdjN0eWo1SkZlRFRCWHh0akdadkttTFVUcS10WmgyNjF6enhoVFdOeHpGNjRlVnkwRmE2UHhYNnFqa1Zjc3F2TnN4YWR2SGhYcXN3Uk50anU5eFJoVHJkZjJESlBTcVA4ZldqZGhKX0lWVEM3Vzd0MkFacU5CRUppT0hrZktWdEZHYXVNSS1RVTg2eTNNY0VPUXF4eU4yNXpYNEVENlFjbGUwY3BSdWFUenpRNnhuLTZuTnlybXVEd01oUGpBdkE3NDFVbGRN0gHYAUFVX3lxTE1haUo5VnAtcXBRYjUzcEl6akh0TGc5b19IZ2ZuTlVZUTd6WEYwUTRqekJGZzI1d0kzLUFuMUtrZGZMMHkzWkkxQnF0VnNqU2ZUTDFkQWZ6U1c1SnpsR2VBaVVkcTN5TXZOcjBNLVlOQVFoYWhrdFlCN2R4em1jNk00WU02cjViNzhpU2QzTlU1Rk1YZHlMYlJfWlB2UTgwNGg4Mzk2VkE0R0xxUU13ZFNzZ0Q5UFkxRXk0M0V1ODE5TTJQWkp5U2lnbVh1RjdhT1A5QlpyVWpwNA?oc=5",
-      "source": "Business Standard",
-      "platform": "News",
-      "published": "2026-12-01T05:41:15+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "81dac280551c9cf1",
       "category": "Education Ministry",
       "title": "NCERT - NCERT",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zeDV5MjBOaGRKMjZSaFN6M09Lbi1oVjUxTFIyWll3RmVXc21qTFNkRl91dVNuZndTTng5S1NHWFdVN19sd0M2RGpHRWUtaDl6?oc=5",
       "source": "NCERT",
-      "platform": "News",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "1b5551118bad154a",
-      "category": "Bullet Train",
-      "title": "Delhi to Mumbai in just 6 hours? A bullet train may be in the works - Time Out Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWZEWTVKdVRxZnVFX0FqOXFzNHh1azljbnRncGNfWE5LN1MwaEhJQzNhZDM3c3d4X0FpTkw2NFAtQVhHWGtlb0N3eXpyWnRPa1QzSnJzMjZEVEJ0bjVkNEJuSGYtWEF2MXZQazJJTFpIWUF5dm9OZWZsWjM1bnNDZUN6eVVmaDZXSnJ5cUc2SFktTzJHdmdxUklpU1RJekdvWFFEa2Vid1RaZ0w1?oc=5",
-      "source": "Time Out Worldwide",
-      "platform": "News",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "1a8e77d76490c711",
-      "category": "Bullet Train",
-      "title": "Before India's Bullet Train Arrives, Meet The World's Fastest Rail Networks - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0hIWFRoS3UxajN4ZmRUM0F6UEpkQXFZdzFlTFhjODZoblljVlJoZVBBOFZ1MHZuOWEzd1hKRzZqT2JHbEdzamM2NFJtRDAtRFNWSmozX3hIVksyRi11SEp0LVdfNjFpdkRCRHNKYU5yaUt2U1pJaXN6SVBjNGFsZXdmVmJnWHRpSXY3cmtLdEx6VW5RajdSVlJWMWZyMHpEcVQxT0tjMmJfVDNVVkHSAbYBQVVfeXFMUFJtQ3FreGFPR2N4enZWQnZ0QlNyOVRFUVBrXzFfeTJLZTZUZ2VZWlk3di1wUldUSm9ZSTdNanBKSDNNQzN2VVgxd2FsX1FfRmVrNjVrZl9ral9EdG1tU0w5bWJndHkwWTVCUTBlV011eXFYSE1heFlHZEhMQ2RzZm1QVlRJelJvT1J0YnEzZjJTcWN2QTJPcDZRdHQ2enlzbENjMFVORWdtNEtTSGZVVV8xaFg3cmc?oc=5",
-      "source": "NDTV",
       "platform": "News",
       "published": "2026-11-30T08:00:00+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
@@ -3098,18 +1814,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "1ad28a6808cb0de2",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad Bullet Train Project: 375 Km Of Viaduct, 458 Km Of Pier Work And 105 Km Of Track Linking Completed - Swarajya",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOExlTFI0TmJ2clV6TlBfd1VUZEhfQWZsa2JjYTk5Y1BmeEp6NXl3V3ZTakphUVVMbU5TOUV6ZWE5Y3RUMTBVcEh1YkdtZ1VldXZZUy00TlRRNVF6VEVpMXFnVGNDN19ULTBmQXlLT3MzMHhBVnljMkVDMG5CcUQ4NzJURTRmNkIxWXRVZ2xWX3ZmYzlUTi05cDA3SFFIdUhINDJYUlREelRrc0pRQW4tWVlIUVd1QVZSdlM4R2pRUE9BNnpqU18xRm8yWXFiSmFlLXcwT0NWUmQ1bXlxS1VVamdWYVlmcTTSAfcBQVVfeXFMT19BMklnRzhTRHViVU5jeWZVaDQ4S0F1cjhfVGl6RlgxZTJyeGI3UGFQV1J6cE16WWkyM2I0WjFQOWRZOXNKRGRrVDR3LW1pWU4wRjFXNVI5Z3RwM1dUMkpxbzRVSE1ScnViVXVsZlBIYnAzS0pYc2pYVnJRQ1ZuSkRlV2xRWm5tR0NJd292bFJrU1lqN2hNWU9VejhQc3pPbE5nQ3cwWlJiYktOMVRzQVBlNU94STI3UlRuZ0t4Ym1reVFaZDREU2M5bWwwNnN4WTJKSnRqanA5YkNlN3BEQzdLNVYyUjUxRDY5eGU5ZXRHZ00zckRrcw?oc=5",
-      "source": "Swarajya",
-      "platform": "News",
-      "published": "2026-11-29T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "beb7d5d8e1886cc6",
       "category": "Education Ministry",
       "title": "Less pressure to score, hostel wardens sharing meals: Ministry’s plan to curb IIT suicides - The Indian Express",
@@ -3120,18 +1824,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T08:46:12.219711+00:00"
-    },
-    {
-      "id": "c8466c4027a18e09",
-      "category": "Bullet Train",
-      "title": "7 Bullet train stocks: A Rs 10,000 cr-plus deal and another bigger than a year’s sales - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWDQ2WkI0WWxhWUNJcDJOVXJGT0JUN0VnU2tDWGtYT3VmUXFsSDE1ckZFUEJzcFNDU3VDTlBVSDFQOHRveUl4U05QTjNtSDNJOFlqSUJOeHp2ZmgyakhPaFl2WXlCRi1xVDJVTmpwNlZjaTN5a0dRcFBxZWlCVGF3ZTg2bE5MN3NzZlB1RlZOcVFNMXRPcDlweVprZ1FZTDlxemdvS3RUMVJ3Nk9yTlZ0a3RxamxnTXV0N0N0Z1A0US11V3RBSkcwd0JNLTZJQlBsc3BRcXliSUhpZkQ1MU5EeNIB5wFBVV95cUxNTmQxM205dV9ienJ4UFBJaGRWU0JVbGJWc2duYVFqMTJ5RFEtR0dZNTNwdnBiTHd3R2UzdnBmVnRqb1NONHc5SzZpeHZZTHpUX05qRjVwS2tSZDQtZDBwTExzRGxzR25zWnpiVnlSNlhIcWJMeUZST0NpX0docExmeGlmeTFRb2ZrT2FvMWlqcXJUWjZSd0lqTThwanEyU0IxbjFPS094RlJmN2VNYS1JRlZCcWZSbDBTZFoxa0szRGZnbURVSzRCcjBKZ3gtcnFZWGdBemgxY1dwdUUxRmZ4WUMtYUU2TTA?oc=5",
-      "source": "The Financial Express",
-      "platform": "News",
-      "published": "2026-11-29T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:26:49.922451+00:00"
     },
     {
       "id": "46e1802b6812d0b6",
@@ -3187,30 +1879,6 @@
       "title": "“I wanted to be better positioned to take risks”: IIM Calcutta graduate reveals how she paid off her Rs 3 - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQUGdweHBGSVRreWpBNzNUZ00yNHh4ZXFDTEhNWm9WcGVkTEdIQmVNM2dtdjhIdlhYZ3BwcUxWdndiYnpBWDNBUzF3Rm9LQTFpQU45bHNvRFpfY1hwU3hYZEdOeVRrTTVoVTNmYWVHSVFXMEtfODdPY1h3SzZ0VlZQQnRiMldxbzFwd1Y5NUNQTDZQblkwa2poOEpOdHhmOC1QazJ2bG50U1cxSk9ZVUx6bnMtQmwwUktxRjg4MW9GRVNVN0RmOTZqTnpXaHM3c0ZfTV9QaHBWX00tbU1wWkdhMmtwdzJQa1VYcnNHOFZ3T2NXMU1HM2kyMW03OVRYZXFCcjI2a0dFYzBUODJrbGpXeHcybEhVdXFweXZRWUxEd2FRZVdzME9IaXhlNDNpcnVKMHVvWm85aWcwX3EtTE5pQ9IBxgJBVV95cUxNTXVycVBGTldqbTRTS0dGZkxxSWltakVPcGVxYVBkQXUtNFU0b1JGZHZWaFFyMFJtblBoMmtsUTdEYnA0Wk1jWUQ5akpDZXR6SE1CRHRrSGliRVlFRTBtdC1FMjEyMENTRXFSY3p1Rml5eHFGaUJEalEySE8yRkJGeWVTbDZfX1JUY2ppU2dvTHA0bTBSR0FhZXUwTURKR282dk11S3NWTUZZTmNMcTB1ek5Yb21JT1U1Q3B4MUk5MmNiZzZuRWQtUU9rU202UGZBTjM2ZDVCaFZ6Nmh0c29PQkZzVk44ZlNTM28yU0VRVERrWDNjSTNiZ0tGbEtVaWtuWEtlV2NEVzA1d0pXbmFNWENVZmhYdmwyR2NnT0h3N3hGeDFzN1V3clV4TGl4TXNDc1VfdTdKUGl4X1lXWWpISzJXYmpvUQ?oc=5",
       "source": "The Times of India",
-      "platform": "News",
-      "published": "2026-11-28T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "7a0d97b792fa2718",
-      "category": "Bullet Train",
-      "title": "India's bullet train: Could the Delhi-Mumbai journey take just six hours? - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTNxTjBmSmYzeGluU3JhZngwNVNqMU9PSHVJU0NJUkZQci0tNTRMaTRvUTZTQnlxXzBSMUt4UkFXTGpoTzU1Z0tGWHVjZ25qaWRyaTY2YVcwNEdQZUZYZDVjNzN0NUhpeHYyNzBOVm1FZEdwX291UnRpa3N1Rm5iems0VkFFMkwzbUxmTFZVMHpMcFFaUGVYX2E4NVlLbVIyVUpTWlhVNHB5MGdWQ0pMNHBraURQV3g3SjFHY9IB0gFBVV95cUxNbTlQejY1OFZWOVJTWUVyTUxTWk9tWUdnWXg3RWNXcUFKYTJfVHpQWFJITjVDSTItYjF0RU4yOTFPZk1acC1WRll3emRwc1ItclhSUW9WRTFkYTFtZjFzcGhPZWxCbUdwdDczd2JhM0ljMklZVGxqckM3TXU1MGZpdm5HZkdHZllUcUg4d1RUNWNyMEhOYzE3eDJ6MzBfVUhLZFc0WEl4cXE3YjFQZEh5akF5QUg0S0lhZ1hFaHFkN3pyRnhiRG5jdDM4bGRsdlJwTHc?oc=5",
-      "source": "Gulf News",
-      "platform": "News",
-      "published": "2026-11-28T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "e00c62d1ef28c52d",
-      "category": "Bullet Train",
-      "title": "Delhi To Mumbai In Under 6 Hours? Proposed Bullet Train Route Could Transform Travel Across 5 States - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVW5ZZXF0TjhITFZhd3NBNUNrVGZ6cE5BZkExT29KYVZGZ0wyWHdXUlN1UTk4by1MMlp3SUh1aHBuRkhwMjI4dUtqQzJHWWhGNjFkNk1fdXY3dXhfdU1zRzhMU3NVbXdhRzJZRmhMNFAxYk1IQUtYNllXRDBkVU1IajZGNk9vVGljR2xTMGN0aUxJdHlORGVrWktwcUlERlU2NDE5X3NqQ3RpTmNzZmxTMGMwR25PZnJUR3hYWkx1a0cyZ2tKYXE2dnNtdlJ2NE40NGfSAdoBQVVfeXFMTnZRRlZndlFLZVdfVkNZdTVxNXhNc0F4dnBYQjBHeVZiMGxTcUFtRVBFdnpYMW1IUEw3dDJ2LUVjTV9pVXlwQzlKSzRtQkd2UlowRW1IaDNPSnBwdHBHejBsaG9PcEFDM1AwSTNKVzlNaXh2ZUowXzNwZzFGOFlJTldiNWlkNUVYTGdINllGaGQxWVkxbW1sTjFsMkgtVXpVSC1WYVk4UzBaVGR5bzB5Q2liQzBIdzVCTGRkNmlvdTIxYWVYb3lzenRRZFltY2dMZjc3TUE3cm9EdEE?oc=5",
-      "source": "NDTV",
       "platform": "News",
       "published": "2026-11-28T08:00:00+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
@@ -3391,18 +2059,6 @@
       "title": "Pralhad Joshi chairs meet on internationalising Indian education - Inshorts",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHNseUs2VnpCWThPYjZFek0xNzZEMHYtWk82ajBlWl95eWlwSEZzVzBOR0FhRDRBRmMxX3pZcTlLU3hnYks4YkZfZ2w2bWI3YTY0VE5BRjNVSWxUcjZpSHllTThQZmxGczlyc29tRDZnUXJIeWk1bG9nTXVGUFBTTi1OOHFTWm1yWTI4UU92ZWpxd3FwM0JVbW5LeWJia0lj?oc=5",
       "source": "Inshorts",
-      "platform": "News",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "4f3691f9618bbe27",
-      "category": "Bullet Train",
-      "title": "India To Manufacture Bullet Train Wheels Domestically At Ramkrishna Titagarh's Chennai Facility - Swarajya",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNDBUdVI0NnpuVWtqeWdGbGxJbnpuQ2t4aFNzeGlNVFRqSmJfcXhPUFBlT0FSUjZqaTVpT1RRcFNTUjcyMzlZWHlhVUJSbjNPN1BSQUxqLXRiWlNoNnUzdlRtZUl1MEF0WExXbll1a1Zsd2pnS2JuOGNUMHBWc3BmaDRPTEZIVlhoVFJmdDRxS2xIcEJQYzJ4R21MdWVSMTZWQ09fYnQybkRTVzY0aGxRUE9jNXR2YmxhM2RVajgwaUNZUHhUN2QxWURfcHhIUdIB3gFBVV95cUxPMVlDYnNpX2p5bDZUUDFMUlA0YUdTckthMy1RMWhiOVI0Z0ZuLWZaODYyeU5PWmF0OW44Ml9ibk9vQVpOU2xMamRWSjhEbVlzRF9mRW9NU1BpZldMMEtfTl8tQnBRck9ncHZGQk5vclRoNVFNcENubkZMTmFSZF9EVHhBUFFWX3dQY3hSbG9pNmhpWFAzWlB3dnpyUkpIR3h6Yjgya19vWGxld2ZlckVISHVaZmNQaU5iVHNGMC1GNzMzakFCaTBPQVNjODFPejZGX01scE9HVV9ac2lkZ3c?oc=5",
-      "source": "Swarajya",
       "platform": "News",
       "published": "2026-11-26T08:00:00+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
@@ -3626,42 +2282,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "94245eacedf56c5e",
-      "category": "Bullet Train",
-      "title": "India Bullet Train Trials: Surat–Bilimora Route In May 2027 - Outlook Traveller",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVRfQTVITnBtM2syUlVOTENEOG1ka0RvS3ZoLWNvcS1lNTNmSTRJdmpjbWVkT0pDS3ZmUFlCOEZsamNmbm05Q096UjU4UURFSXdzd3YyRVJzUThVSG5HdXo2R05JRTFvZFFFRDZpT2EydkZRWHJkWHNkbWxVS0phR0dZZ3hpLWZSWUR6T2FNdFV2bktLQjV1aENYYzVWdUhhNDkydUZGbFRNeGszaWxQR1NyLU5kWjA?oc=5",
-      "source": "Outlook Traveller",
-      "platform": "News",
-      "published": "2026-11-25T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "642a0a8bf8b51b36",
-      "category": "Bullet Train",
-      "title": "India to begin bullet train trial runs in May 2027 - The Star",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzAxYlhPYldQN01vQUsxSm8yS25PMDI3Q3Rwa3dBcHNVT3EzTDlWVXJuQXdHM3p5OHREM2tOYXhtZG1EUDR4TmRpenFDQ0ZSQm0tX2F2b2s4ZTg2OHVZVzJFbmVKbURLbzNIRzJGeXIyUUkxZWp2QXBKMFM0OHl2Z1VkZEJGcGU0WlVyZkZ3UDQ5WUIxdXFSYzIzOXllUTBxcU5hR0JmdVZ0aVhxNnhDRWNJbw?oc=5",
-      "source": "The Star",
-      "platform": "News",
-      "published": "2026-11-25T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "47bacf3f2c61d619",
-      "category": "Bullet Train",
-      "title": "Bullet Train Trials Begin May 2027: 50-Km Surat-Bilimora Section Is Ready For Testing - Travel and Leisure Asia",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjFBQmp3blIyZ0JZQzBPUEhwZHlJNVdUeHh5RURJeVRtdUtZNGxCNUZQX0Zhc0ZhY2dmZWNuV3hTVTBVUUxGckQybEx4cG5QWE5TanQ0Sm9CQWZqdjQ3NzUwVld1UDNGZzJYNVJyQXFTdTVYREhCdUgzcV9tSkRVTkZxX0x3VU5iei11d0tfVdIBlAFBVV95cUxPY1IxYTNNQXQ5RVZtRGNBWWFOUFN4LTNETDRudElrcTVESmpBRndUeUlHRjA0aldILXFfVWttMU5iR0F2YWZTLWxwTlU2M3ZoU2ZkOFV2VzcyQk1GbV9rUmFFWDRSWnJPNC03MFFmemMzTjY0LWI5enVlOTE4Vm5FdThVamZuOTY3bzA3UXc3VFp6akxO?oc=5",
-      "source": "Travel and Leisure Asia",
-      "platform": "News",
-      "published": "2026-11-25T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "d067f95518bc4a82",
       "category": "Education Ministry",
       "title": "India-Nepal Education Partnership: New IIT campus, scholarships and innovation hub announced by PM Modi - Organiser",
@@ -3696,18 +2316,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T07:06:44.133422+00:00"
-    },
-    {
-      "id": "59a0c336de31565c",
-      "category": "Bullet Train",
-      "title": "India moves closer to first bullet train trials - Qazinform",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaEJFcWY5MlZFUk16dWZuYUVMT1BKelZnM0htclZlNDhjSllyZ0hKZ21oM1c5ZGxfRlZ4T3hKM3pXNmhuN2JGUzFySmNaT01nVkxoV3dtMHdPMXJrZWwyaEZEbEdCVGdCWm84YllyamRsVGhwQnphcjZRMTlEcmk4dkNZZ01GOU5O0gGIAUFVX3lxTFBNejN2d2FoNGYydk5SMVhZUVpyYVptVUtNTHBPS0I2WlFGMXJ6N0hXd0ZTYXFfa185WS00clJzdi14bHdWZzB0T1BKWGRWdkF6VFZWc3VOVzNBRVFOQWptYmtYaWplQWk3Ymc1UV9CWDViN050TTlJaGp4djlTS1BiQ295LWVaX1M?oc=5",
-      "source": "Qazinform",
-      "platform": "News",
-      "published": "2026-11-25T00:22:56+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
       "id": "9fc33742e68a62ff",
@@ -3818,66 +2426,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "16c557d93315da41",
-      "category": "ISRO",
-      "title": "Gaganyaan mission not delayed, preparations in final phase: ISRO Chairman V Narayanan - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVI3MHR0dHdLSGVhV04xRmZfSmtZS2pRdjZUeExrYm9rM3VKaDBjWExlaFYxWkppMVRJbzJKckRLdm5Dd09zRU1oRmlQb0tsOXdXZVFhZlFPVGZWWmxEbC03a0NPWFg1Qk1ZbzlmN2xhb200Z1lXQmdOS1k3VjB4Q2RkeGNST2c2a013am8zc1Joc2I1SnNWNFE0Z3p4NHotRDQ3cXdYTC1jNGxGeTZONkJQenA4YkhCQ3Y5VzJpblRWVzB5Q0dGVVdTb055aUdJ?oc=5",
-      "source": "ANI News",
-      "platform": "News",
-      "published": "2026-11-24T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "6e5b0cfd23a21df9",
-      "category": "ISRO",
-      "title": "Scaling up satellite production remains a challenge, India must reduce import dependence: ISRO chief - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMnFacHA4Q3NvOGNVVnk4bDFNNTJJem5Kd1BUT0haejgyWjZmZWhhV1pMeHF5aEtmcU10RTRlUW9ucF9lajJiWVB5Wks2VUdOcDRTRXZROFc3Mkh4dURpT1hzVjZTc3ZyZmNRZHRtRjZqcHpjZmdzLU1MZEozSlJUb2ZDVVpZVndaSmdZWUxySFZ4QUVDYUZ0NFM1Y09Jd0M4VlZ5cmdVVV85VTM0QUIxR1pBaWxodkl3WkNGTkNtWnpVdS1tMU1ob0ZKa0ZuUkpLSHZIeFpaOExkMVUxZG1EUXd2NVc?oc=5",
-      "source": "ANI News",
-      "platform": "News",
-      "published": "2026-11-24T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "f79036c9cd0c6587",
-      "category": "ISRO",
-      "title": "Gaganyaan mission: ISRO chief says launch preparations are in final phase amid delay reports - Open Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2VjQ1N5V0ZJbUhNM2dVTTBmcHVVSnpBR0NqaUwycFpWMzQ5X0thWFNNc1FyR3pBU1JDMzhBTi1zeEc3VGxtZTU3X2pfZ2NXTldOMGRobTF4YmpTcTd0eWw4UVMtUWZ1ZTFhdEVLalVhaDZQeHVJU25sakQ0R3RiNGpkQTJkT2tVX01HWWNFZldhSk41bDhGU0xzaEhkcnBaY1NSV3RlZU1pUUhWUjZTeUluX25uSUtJbzdjeXhvMUxLYzg?oc=5",
-      "source": "Open Magazine",
-      "platform": "News",
-      "published": "2026-11-24T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "250ad946940b8931",
-      "category": "Bullet Train",
-      "title": "India prepares first bullet train section for trial runs - TV BRICS",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2hQZ2t5VWRVamp5NXdTMmMyU0VSall0bU4zcG4xeEQ0dUcyX1A4ZTNNdE95RHdrN1hxX05Mb3FsdXpwUTNKWWdPUW1ZdzdNYWtZLVhMNnh1MHFSYTBGakM1S20wSGMxT1lXM3lVUW10VFhXZThZQ1R5QktkdTAwUFdMLXBCaEJJU05tMndR?oc=5",
-      "source": "TV BRICS",
-      "platform": "News",
-      "published": "2026-11-24T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "a19f66e0ec1be851",
-      "category": "Bullet Train",
-      "title": "India's first bullet train to begin trials on 50-km Surat-Bilimora stretch in May 2027 as electrification - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOUGpYY3pYT2ExM0ZJdE5VM0taQ2VNV084QVV5dXdNeWlQeUkzNGlzWDdsQ2FHdXNKbWVFRE5BNVFmbzBZWGJVcTJyR2xuZjNOZzNERnVvQzZTZWh4czZ1c2E3VTR0eVN5XzBROGhJYXo0SEExRzROdTBXamtvV0xhZllnZC0zbTF6ZW1FWmt0X0IwUVdxZ2t6MFRDM2tLVVl4OUdYVVl2UGh2RFlBdW14YzVWRXRVVnFIYm5mOXZrN3BXRFRmbDZSeDRLM3dibDNyVld3OHpwUHJIZWd5V2tlZDNzY0hOcXl6OUlhY21mMUZ6Q19QNnU5akR5NEFTUnROOXg4ZE5rR1ExbFowR3NwT1MxYVQ0ZmZid215ZUowVkpjYi0xd3ZtMEtmdldRR1RPOU1fUVZaQ1E5MjNCSXFsZEhBRTFnQk9FYlByMWJQMjhEekZ0Uy1VUFdmTGU2MXhfNEx6R2FRbG5GWDlna1hIa3JB0gH3AkFVX3lxTFBpOUd1Z1FrTVB2V2J2V3NwaTZsS2pMS0U0bWo4clJubTV1bDRRcTRaNnFSVldBX0VDREJHLVl2eGtMTDRGOEhETFljdWFqQ1RWTHU2QW5SZ1VRZDFpRXprdTkzM2dfcVpBZUNCelBpczJaNXY1X2FwRXpyLURnY3F2eEZqdXhYTXhXY3RkSEJsYldpb1B0RkVmSHZGemphdGFjUnp5TS1wUlVpVzR0ZFMtTmg4cnRMNVlhQnBZUkQ4TUNBeXh2aWQ5bkdmSTFXYmRJRE95RU1YN1NYMmh6Y2JrUllOMkNlY0lQanJxTHZiQ1FHUjRjbXpuQmhmbUtpTlZIbjI3WE1RVEhaR1gwdjBTOXJMR3FsZExCLXNGMW0zMlFtbGRqLUMyZ1FyZklCbDhmYUhudFBoU2FhMzhKcGJjSTlyM1FyelF0WXhZRW92N3hLYmQ4RzFBRFF5U3UwSU12dFVyTHZfcERCOFNOcGFMYlp6QlFNbw?oc=5",
-      "source": "The Times of India",
-      "platform": "News",
-      "published": "2026-11-24T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "36a2c054a5e3f1fd",
       "category": "Education Ministry",
       "title": "UGC, AICTE, NCTE Merger: Higher Education Bill Stuck As Parliamentary Panel Delays Report - News18",
@@ -3888,18 +2436,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T08:37:16.802971+00:00"
-    },
-    {
-      "id": "ec67690f794b9227",
-      "category": "Bullet Train",
-      "title": "India’s first bullet train: Latest status update — Railway minister Ashwini Vaishnaw shares important news; what he said - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNR2hkZXNlMF9RSFRJOWFqRDV4NTRYT1J3U05EaHZPLTRIN3p1YnVBTkIxQm52YldiNWFxM2RISlJaX1VJd3VtVTcxTTFRdnZuVGFIOGxSSVlVOXh1V0JYMVBhU21fVXp5WHRiZXlSV2pXMGJZb3hZTVdNVVpoMUpPMkMxcDdSczBadGwzdTVoWUtoYnhrMFJkdG1ocWlHalJBeU9xNnZXYl9NRS1aX0FvYXJxdjhmcFRlWUdwUll0T3djdnUwWkl1QkVXZkpCY2VaNjhaZmhpZ3dlZ204VVJJeGRFS0I5QTR3WnhJOC1vUWhkYU1NZ1dyaklzZkJvV1BiTDN0Q2o0UGROUkxPbDJVWS130gGXAkFVX3lxTE5VR1RHU0EyZjJCUWNPX0xjUWFfLUdjb1JLRnpCbFNpZF9maGZnbnRhbFZFdDd5a2FtWDVzMGUwUG1PT1cxd3lKVDJVdFdvMUxRZGdYQllGNG1rM3ZGSG5mR2o5cDVRMENpX3pBTG1Id00ta2FjWVcyUlNCQkdQNXJpMlFLajE1eUJNaGJnZlJEalpYT3RSSkxyWTBzTDEtVkx5R1doYUdvTXhWdG1nUl9hM2FSdlZERV9NTXVpczVEc20ydXhZNWlwd0pNOGVDMWNsYk90OVpHZWJGMTNtMHh5R3oyU25EWEh2cnhJNy1iSG04VllfaHVQcmpHWExpV0xtV2hwdDVFVjUwVzI3WWp0UnlCX2YzWQ?oc=5",
-      "source": "Livemint",
-      "platform": "News",
-      "published": "2026-11-24T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:26:49.922451+00:00"
     },
     {
       "id": "d152c8284a67a754",
@@ -3933,18 +2469,6 @@
       "source": "NCERT",
       "platform": "News",
       "published": "2026-11-23T13:54:44+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "344a422d4233d255",
-      "category": "Bullet Train",
-      "title": "Bullet Train Trials On Surat-Bilimora Section From May 2027: Vaishnaw - Sarkaritel.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORUw3RC05TlVUd0I2MHY5dU5wQVRxNmgxS2Y1aEFWcG5XMWVFTzRFS1ktd1F2Y2dHWFV5RWRkeFk1RzN0YTdMNW5WYXktTG9FOVB5QXVpQjhsdWRfQlY2d0VCa1NoS3d4RnJLRUJTNUJYZ053TnNBc1FUZUhXOS1XT2NHal82djliTzEw?oc=5",
-      "source": "Sarkaritel.com",
-      "platform": "News",
-      "published": "2026-11-23T13:29:53+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
@@ -4027,78 +2551,6 @@
       "title": "Education Minister Shri Pralhad Joshi Lays Foundation Stone for Phase II Construction at IIM Bodh Gaya - India Education Diary",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2Jmb2FHUkd4N3VNRlFQODdpM2J0Wl91c1dreWxlZUZYeEw4dFhXQndDbmJwMzFuRDdqWG5qbTZaYlZzSWlxQlIwRm8tNnpCcEVwQjZWVUxPOUxPdXZEbDdTN3FMNWE0M2kwUEpzZ3dTNC1hUUV1MFpMVUdCcGFqa25qY3p6VE9RR1RSU0dnUkItSkRUWTJuZEtjQ0xuQjJsVHNERUVSNDk1Rmx5SEVBdU4yQ0ZDd0VhakJJN1p4VmM4TnFkMU10UXhNSEVDVDQ?oc=5",
       "source": "India Education Diary",
-      "platform": "News",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "456c7bb2ae8e1bae",
-      "category": "ISRO",
-      "title": "Global cooperation essential to prevent space sector dominance by few nations: Former ISRO Chief Kiran Kumar - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMTd6T2lyTFRSUW5ra0trUmlMZzdlT2dWN2ZlYnNJS1FTNDZrU3dBWXkySlh6ejFjeUYxWFlCTDJjX3ZCMm1MdTliUjM0cFFyZDJna1A4T3RvV1ZYbXhMNm1YU1N3WHFtcHRUQzhTTkFrV0VWV0tiRGRUbnFBRFBENndBMTh2cVJPSTEzNmFpc1l0MVBOR1JyYTYtUE5ScmcwUFd5akZBZFlENFVIQ3R2WndJNkNwSUhSYTQ3R1dRODllbkg0ekxxYjNWSHVDTGFESEI0VzUzRElxU0o0WTdnLWo1OWVOZ283eWRsRXVWb3c?oc=5",
-      "source": "ANI News",
-      "platform": "News",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "d3f98baa5e7c4c02",
-      "category": "Bullet Train",
-      "title": "India’s first bullet train section nears completion ahead of 2027 trials - PRESS Insider",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYk1DQ0tGejhHNVRZc1ZCSGhZMzlDZWNpbWdQd0ZoNFBhbjltNHoxQWJLd29GdXhycG16a0pUbHJadmhzWEd3N2N2MHZpMEpMejhERkt2c3huZU94NExLWERPbEJUVkFyenRycDVuV1hTdkxCa3ktb0M3VnBpVmdnQ0s4RVA?oc=5",
-      "source": "PRESS Insider",
-      "platform": "News",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "2c27c37f38ff0707",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad bullet train corridor, India’s high-speed train project, achieves power milestone as 50- - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOYzloNHFhVUhjTXctc09hMXlkQmk2a0lIQ1lsQWU5OFBjSFN4Z0R3cUZYSVJ5U2FFaFJreXVKcVpVRnU1S3FnLTRWNU02N0ppQ0pLWERSNWVhbExMSTB3ZWtCLVgzc3dIMEF4RUdHSzVkeExwYTdnNU9QOFVkaVZFOUU2cloyOHdxdFFCWDNyRGNDYkU0QWVtcFg1UU9HVnBlN1V5Tm85eFNyQlhTSXpuSDBPZ3g0ZUNMR3l4X0lWX2J2bDFPcTVsT2lkVlFSS1l3V2pPMzJBblRpU0d5clMwUk9YSlFnandjM05EeFhLT2RGZmtwMEVZQ2I2c2dXZ2p2ZWtQQXd5UDFFSzU0TDV1dFVrZnFRdldNVEdRLTVoVlVyeDBLejhvSjd2eVZIRkxPc25RQVJCaXRGOTNnejBxSXpfcnVGcTdEYVpyekdpVGhuZUJrcVplU3RjNWhpcEhFZmZrWGRpRzdSTGluMGNKNFhlaUdvV0xoT2RBMDFPUFdBSlBLSFlkMDFzMGpGMFZ1Vkw40gGYA0FVX3lxTFBSNUdxNkYzNDFrSHE0RHlteTN3cDlueVJFQk51YWQtWV9QTjZOUmVwME4tOHBhMXZjV2V3TGRMdWtDMlNLU0owSU9SMGM2amFnWng4dTNyeF9vNzduUDN5S2FsRzlVVEN4bEdfdC1PNjZKckNtWXZfelNKSjd4NDhlc1pOSDVsWHNlREpacUZyZS1lM0V1NmJLNjAwNjlaVDkxWjJaZk8zVEd3WUU0Tk1jcDhLcHgxUWhzZzRvWEpuMVI4UjlTdHlBWHNWbVVUb3Fwc2V5RzNveE5zWVNISzBjaXFSVDBtRlF1ZE1DaGZfaDJQQjdXSkVxRV8zVV9uZXJTN2p2VzZWOUxOa0VVTU1WN2RPbHNlclNuWmVOTzhONmpkWTVacExsaUJJZTlNV3NzWmczdkMzaXpFTjJ1dl9rSlRtb28tTUJ4OXJXejY3d19UUDM3TjFHdWtid3NybzhSMUx3cHBxZ0UyR21CSHFPOXZZa2FHTXEzVjFJZlM5YWN4WDY2aUtmQjgtOGdrLXdFTzRFNmdKYg?oc=5",
-      "source": "The Times of India",
-      "platform": "News",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "65dc5029c5c8b555",
-      "category": "Bullet Train",
-      "title": "India's first bullet train to undergo trials on 50-km stretch in May 2027 - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFRUcHlqZkRLSnpqUm15MFFjS0RQMFJOWENnOTViOFJRcTBHT3R2RXBSLWNsWFJBMFhPd3daSjFld2dTeDBLNEpPZW1EUmhkNU1hTDdGVkROLTJ6c1BSODNwMWpGaXBGZTlub0UycnhmUmNZd2JUSWdaekRoZUZnMVBmNHlIZ2RDUDdLZGd4MzQtbUxIVFNOd0dUNnJ1RHh5dnFjejVlcDhjaHlUcG9mQ3I0YzJkcXl2MnZQSHNZN0lSZHlaWXZ5aElKcXRGUQ?oc=5",
-      "source": "ANI News",
-      "platform": "News",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "6dd32049c9ec8e20",
-      "category": "Bullet Train",
-      "title": "India’s first indigenous bullet train set for mid-2027 launch on Surat-Vapi stretch - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQlhrb1FVQUtvOEJGcWJWSHIyQXlTczdYOTlQcm1jZlN2eGE5ZDNWR2staU81ak1RN1ZSUTc5cDQ0WUFZWmd2MFB2bGlGYUhMeTBZY3NyR0lkeDdPMUxocExoRnE4aDJ0TnhrdVM4WW80OEh5UU9oZjF2bG5pTzU1dUVwbmNOQ2lvVU91c012bVJZcVhxRFctenczTjRndWVkMVJQUHl0b3Z2UXA0aTk0b0MwMVlaZHl3NXRzRW1CU0RxWUU?oc=5",
-      "source": "Deccan Herald",
-      "platform": "News",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "39c396feb7e95c9b",
-      "category": "Bullet Train",
-      "title": "Bullet train trials on 50-km Gujarat stretch likely to begin by May 2027 - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM0lhTTJIcWVvbXRhX1NuWm5vd2RpY0RfWmQ3aEtsQUVyX21JcTBhcEdfZzdJWmRDeXNIVGZmN2NrM25JTnB3ampLblJUd1IxT1Vjd0ZUNVN2R1NDTzR6bm1vUWVjR0d1UTg2Z1JGLXAtcy1HbkVqb1o5Sk5iRkpEdmZXcTNWTHgtSXFWT1NJLV9zRl9nVVZOMXpHSHd2Z3RsZjkyQzYwQXpzOHJ5cl9yS3F4X1Fmc2dTN1ZDMVA4ZFkyT29RR1hoUmxsckk1U3RIV2Zz0gHYAUFVX3lxTFBKOUtKcHlsUmtuRjVONnlRWUVfWjNUZGNveGwwOG1lRjRxb3RkdzlKR2ZETmlrdTVuRlhhVzlQMGZQQksteEFpZFU0RzY3S0FQa2dUNkFLemlDNVZnMUt0XzE5LUhHRkhIc01EQ2swSGFOVkpfbDVrZE5xQy0tUFQ2Q1JzektYWGlTN09GMDUwOUdSN25jMS1SVERlTnpGODhHUS1VMGh5dWREQ2tod0R6d2s5czJFU190Mmx5UlNrSmczMGQwLXZUZ3h1X25FSnI1UmR3Y2hzQw?oc=5",
-      "source": "Business Standard",
       "platform": "News",
       "published": "2026-11-23T08:00:00+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
@@ -4202,30 +2654,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "4a1d53001dc14d96",
-      "category": "Bullet Train",
-      "title": "Ahead of 2027 trial runs, India’s first bullet train corridor energises overhead electrical system on 50-km Surat–Bilimora stretch - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTWdPc28wYWI3ZHpQXzFKYWx2cDhWNkh1NF9CZmJoRnBDdjJNSS15QkVZU3FZVlB2c0FUV1A5bl9wc05pTFlGcVdfMDZvcUl2NHBpN2psQTFyN25lUEJ6SUR5dzB0OC1taGN5dEJ6bFYzZFhpZFRwb3hPcWpGSkZEM3Qya2FTTlJJNnpwWFFYQUc1N1VXODVTRlhFT01RZFQycGhES2doTGw3azZCTUcxdFNvWFNfc3JUZWVxa0xvVVh3NERPcV9tSDlWdnE3OUk2V3V4NlpVeUNxTTDSAeIBQVVfeXFMTmtFdXVFLVdoOElaUzVqVnZBTE1OVlg5dXZ5X0ZIQ3E2YWQ5Vkk5dWZyV0hPWEFxT3ZqZ2ZnMlBTX0xjajlxRi1rVDgwRzRZUEtjaWNuQTJDSmd6X1VIazQtNWR1dkNOSkdSSFpXR19GbnJiQm5Rei1WaUxXWFdwRjNhX1c2VlBYVTBrWHRySmlTeHpXS0RCdjRrX01jX1NsSFNnTFV3QkRNVWdGZ0IyLUF3R1VRVkM4ZlZaZ1E1QWJsQXI3YzkzMWw3TjBrSnJwbkdrdFF3SnRRQnd5MVpoaEtxZw?oc=5",
-      "source": "The Indian Express",
-      "platform": "News",
-      "published": "2026-11-22T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "71f5f7bb5e9c0414",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad Bullet train moves closer to testing as 50-km section gets power - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVzVvMUo0bnFicTFpc3NqNzVYcFBOSkRaYy0xYXNhS2x4cDFwZlRWMU1MRWVlcXJQT2xxXy15U2NKc21fMllSSnBXWWNLTFRfWjl5VE5iSlh1ODBHeW5mQmJPRjR2dlBBMkpBZk9vWHNLN1VqWWNOSUxjNHB5TzN6MXZfM1ZFYTQtYXBsc0gwX1NZdVFVSU9NalNueV9jOXhVSDJrS2w1cDhUajZyQ203dmh4R2gyaGNzQjZUZi0xcDNCLURhVlVuSEZBREUxcDJJNFVFMUZ2QXPSAd8BQVVfeXFMUFpzOXVqVVZtRTMwQzIwMDk1QTExUTlrZDNhbXlkVjRpbnpjVktZT2lUV3hMTzMwSGZjbUllMnd1c2M1a2FZYXYwVkhkTnJNT3p3X1FENGpLUmNGQTNkUVhwVE1UVFR2X2xUQzgzNGVJemVXSDZ2WGU5ci1Wa182eVVwUDJueHBoUWJ0ZnlkcUtMMGtqU3BtRkt0MjlzTTVzeTNfUjdmNWxRM0kxUEkyU1VLd04wcEV5QTAxTEw1VF9VNFUxWmx6ZHQ4QWxBYlI1M1VLeHhfU0otUjJpY3YxMA?oc=5",
-      "source": "The Financial Express",
-      "platform": "News",
-      "published": "2026-11-22T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:26:49.922451+00:00"
-    },
-    {
       "id": "a7977ca622c3ce88",
       "category": "Education Ministry",
       "title": "India's First Deep Tech Hub To Be Opened At IIT Kanpur's Noida Campus - NDTV",
@@ -4255,150 +2683,6 @@
       "title": "98% of J&K educators know DIKSHA, but only 23% use it daily - Rising Kashmir",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlVJRVgtamc3RTFtMVJ6Q0NsODdSYTZhcUJsR01Ic1V0eU50MUlYYXYzN09KLTc4TkVZdm1BRFMwM0g5b25NWU1sZ3E1ZWQtanNvLS1pUXlVSWwzYXZNaWpvblBTZWQ2cUZDa29ESWxhdmwwazI1YjRxZ1g1TUJVOUw0c2hPelpKTFRGWWpENDMtbkU5SGc4OE9yOVV0dWduLUgxbA?oc=5",
       "source": "Rising Kashmir",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "721356b402501eda",
-      "category": "Bullet Train",
-      "title": "India's First Bullet Train To Start In 2027, Surat-Vapi Stretch To Open First: Minister - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDVKcFN0OUp2WnBRUTZGYkg5VjVFQ3REblVhOFVnYXQwYURGc1lXby1jRFlZR1pnci14QkxEaHBjLXEwczYtWXlfbU1POE1yZnQzUVBYUEJkSFRBSDlDaHhFU0h4eXpaN1IwMjQ1T3dfZGxRM1FGOE5ESkVIZGVMZFdHMEltSE5nYkVsLVNualhkT1NvRjhBQVR4b0liMmdlLXBJOHRUZXhzUmNtUzJIRmRSX3BJVnJKWWlBYWZUd256QTlnXy1Pd0MwNF85SWxmUFJndDZZTzBQRFRRVmFyVVRfQlfSAewBQVVfeXFMUEw3clY1ZGVKT3ZYZ1R4N1VyeDlTTVVNd3BKeGlPSzVfUXFrWlhvREk3djMwYmRFTDlvMjRrYUhPS0MxbEJDbFN4Q1pwS0NZcTJac0ZHcV81ZkI5RG9oUjZwZGdoc09mejZpZU9ERnJmcGJYdGl3djZjMG9IYnl2Y2lGbmxXQ01pWTlIeEhrVXZ5MFUwNXdTMWJlbEROV0ppaHNRZ3YtWER3SVJJY1BJZHgwclNvLTNFZTJ4WWpiR3BLQzcxQmVJX1RrcVQ5NndsTzl3QTBjRTNKYTY1VklmOXN0MzFpVTJaNVR1ckE?oc=5",
-      "source": "NDTV",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "83f6bec30998159d",
-      "category": "Bullet Train",
-      "title": "Surat–Bilimora Section of Mumbai–Ahmedabad Bullet Train Corridor Energised - Press Information Bureau",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83eWNFaUlwY0IwXzktSEgwM21fWFRmN2ZiYWdxaWdUV1hHOVJvMUsxMEFzZVVQamJkOXE0SVZfTDk0ZThGVUpBcEwzT2dHYXVOR3RmQkFGVFVybU9PdFVGLW1SNHZvdm12bFB6NFNvNzQxcUd2VE9sckhQOA?oc=5",
-      "source": "Press Information Bureau",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "2533f019b8782aa3",
-      "category": "Bullet Train",
-      "title": "India’s first bullet train project: 50-km Surat-Bilimora section gets overhead power supply - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXhNS0dPWFFnUnJ3bHo5UlJOQ2VZYkFhOFZBVEI2aEF6dFdMU2FtMXMxSTFZdFNKdUZYYzdoeTAzaFhYQVE5bFhYUGh0dWVwZXF5VVVwVEd6RDV2TjFtZXFiSUxTUXM5eFl4Q1BqSlR1UU1VU3ppdzJmckg5SDJSdVlKZ3JCWDdDOEd2dlk0ODUzQzh3OWhhbmgzYkVqUDJXSlg0c01NeG9rVGhBa0tYeDdCRDBmeWlVblYycDFFLWgzQdIByAFBVV95cUxOWW5sbkgxR2VMc21zU2ZqeFNRY1dEQWFLU3E0X3JvOVJ5S3EyTW52Sl9WQTFhWldHT1hfdk9TbTdoZm5OMUQ3SGFQeVJPdUpiN1BQQlFGNG9WeGxrUUp2cnRfdWxoRl9aMUlLdHVNd0ZIQl9IWEp4V0Zyb0EwNVBlOHlDa0xrZmFQNVo2eFhFb0FYdm5tanc2V1ItMkE1U01HRmhFZ2JDLVY4dmdjMWJRWlBEY0FNcVdUZjBOUEV6WGNaN2YtX1hjbQ?oc=5",
-      "source": "The Indian Express",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "0c5ee258401fa668",
-      "category": "Bullet Train",
-      "title": "India's First Bullet Train Project Hits Electrification Milestone As 50-Km Surat–Bilimora Section Energised, Testing Next - Swarajya",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdXN2ei1UZ3VHUVViVDJyRzJGRVV0QXRfS29wLVl2TkNScGZjYjZ4TFlKUFY3WGZ5aW9HUUZVbi1MaEpxTng3aHktUUNVVmtyRUF0MVRHZDEtMVQ2Z1dHOUdaLXlyYThJMkE5TWVKYWFLZmppN1dxZ1FyTUdKNmJGUm5WV0pPbjU4STYwcE5kWlAtSjVLd0VQQ1Nxb05PRFNqT3lsYkN2Q1VYcFM0VFlZN3QtLXBJRTFFbWh6d21wLTI3M0t4RllmOWcxemJ1dmlhdmU3a2k5aDVIZ1VrVjE3bU52LWl5V0E4ZGpKUkxn0gH-AUFVX3lxTFBWMmI2MVFISDh0ZUlPT3Bxa2dxcnJMR21IdDRoRGFFUVJKakdzTnE2cVY4X2ppMTFxS1RoaUJ4Y2VIMDVPU3M2emNITmlYUW9QVWxWSGpQSl9vY2piQ2g4OVhyRkNyU2JHNTdYU1c4WXczcDhoT24tSkpsQ2ZsdWs4OUVUbW4zMVI4RVZEcFVZTkh0MC1XMVZaQks5SFlBWTBlTUtwaEMwM0QzRjAteGVseVNxeUpKSDVpRnhFcXRtakZnN3FHNlNjNWZlMEFVRERaUTlYbVVlaVhSbV9sdnpIczBUUXU4WjJyZWtKTjBsVTB5dm0ycmFWQWQtV0J3?oc=5",
-      "source": "Swarajya",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "e62e72a646029743",
-      "category": "Bullet Train",
-      "title": "Power supply begins on 50-km Bullet Train stretch: Railway ministry - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSGZSeldfYXcxQlZ4eEVpMDRNbGphQ2FQSFhBX1FMdGFLMnVNVkx6aUFMd3cyTVRzYXpidC11OVc1LUktQ0JEclRHS3lUVkFlSm5Nd1VrRUV4aTFJSUxEWmlPWklOOEJpS2tUTHVvSFF6Mnd3ZjRsNmVhaG5oblowXzVjR184dUo1bGppNU5xeHdpYnZ3MzVoYzB0eDFoaDBqWUlCcTdQWmxRWTQyQVdYTG40TU9BbVhSUjFJMHp0Vk1XVUowSTl0clVrWdIB0AFBVV95cUxQYlN6Y29Gem5FVDF5enN1N3JmcThFOE5NZ3dKNDJkSTRMejctV0gzUVMtZE5Tejc3RmtsVFFwamQzMWlUQ01IWDZEM3NoNGdjeDNZLWxqRnBLZFJPZnpWMUg5Nng2QzhMZVRiYVJMT01IM2tMOTR1TzVKcm93Nm5ITWl3ckhUY3hTT0hKSVNjNU9hRS1FUmFwN0ItODVqcDREdUh2UHJUc2laazczYkI4ZnNFbHg4N1lfNWtNZjdwYWo5eExXUEwyTmJpMDRjVG9Z?oc=5",
-      "source": "Business Standard",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "b74d25b69a3ee22d",
-      "category": "Bullet Train",
-      "title": "India’s First Bullet Train Set to Begin Operations in 2027 - INDToday",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV29FYVNCU3YzVnVydGFYZFhIVUllZXl2ODhGdGNPNDJPZW5nRnA3VVlodTgxTms5LXJVTWNqVmhUZ3YzQ0MwZ01lOGUwekMtZjZ3SFZzZWFCUTFwajEwNC05UWwwcXF5bi15RGwyRWNTWTUtb1Q3N0Rua2dLdmwxaTNGX0xpQQ?oc=5",
-      "source": "INDToday",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "7e4da23082bfd796",
-      "category": "Bullet Train",
-      "title": "India's first bullet train service set for 2027, Surat-Vapi section first - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2NPZHJKZGRRNm5qamkxdzhUZTg3dkNrNDZjb2VUZjU4SnZ0QmxWVlIxcWpPem56cGxXLVRpZWl0SXB3VnNraGpOUl9PSll3eGxKYWdBOTNfTVpqaGJacUNJWXRwY3ZnUURZSWhyQUlWekhRZTBOQkxtLV9IZ0JHWlA2RzNhVllrLUxaOHlISDlkQ0FyN0ZVREQ3UzByUnRNNF9LSERyQVZlcklKV1lCUE9iRkxSZ0ZLRnAw0gG-AUFVX3lxTFBEOGdlQWloVE10ZGtubXFoamE5UjNhRUk0OXEyeG5Bd1BiS2ROR1Qyc200NzZjOWVXV3VJWDZac0NscmdmaFVJTllWV3RSdzZnd01vRXNiT3Z1WFRYdFp4aFpwa1hRZ2tPWFpPU2RhU3A3NUp5bnFzZEVpRkJrQ3E0clZZVTdCOFlGTzRSc2I3Y2cxcEV3b3dnUXlxQWxOZ0o3cjdYbWFFOFlqeE5vSmhadFEyVVVGaDhfYmlDZ2c?oc=5",
-      "source": "Rediff.com",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "af58962ef7954e25",
-      "category": "Bullet Train",
-      "title": "India's First Bullet Train: Surat-Vapi Route to Open First in 2027; Here's What We Know - News18",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRGtxWmlMaHA5Q202ZnE5eTAxVWVHakpOTGlVbllYbDV0ZndROWl3LWZYQ3BXOTZVbnI5TTBTa0c5bHJIMGtIZkNYTUdzWU9MLXIyUFItcmpTa25TYl9JUnY2b0FoMkJBYUVwbmxWdVBLSTJoOVY3djRCT09hdFk1X2c2WGpJdnBQU1ppdENXQ1IzdENEaUtFd1NFaEY1cmg5NmlGZmd1d0ZwRnVnVkFaMHNsNHVyUlczQW9zanpBSGNBX1djekE3bk44MVlBU2tTN1RR0gHYAUFVX3lxTE4yVnFiamV6QUlkZExoT0EwMmUzazBCd1lzWi1kemt6dEpMNVN6X0UyNkhEeVVrOUpuclJsRUV2RXJmUk9IZi1henZIQ0x3UnJxNWFKaVBEendSZDJhX1piZllYR2o4U0JmZ3RpMmZ1UWw3QXpqaEI0RWZsdGl4X2Y4djdKc3lBVXU0akFDVmtEMUV0eDlpUVRYZ0Jac0JQcHg1TVRqOFZGdnhPdWpsZk5kdEEtYndMN0VoSHIwZENSSjdENmFDaExlckFMR29wR2xsUWYyaUVheA?oc=5",
-      "source": "News18",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "8bd26898ea4c6230",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad bullet train corridor achieves major milestone; 50-km Surat-Bilimora section energised -... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWV9YWVF4TWlLaWRuWXlQY1ZJSjR6SmNqR0lLZWZnMGl3UHBEWGJzVklWRFdTeTUtYURJUHpCejZpcENLa2xUQWZsRWdSbldIWk5ZQ1lraTJZR2I4WnJlWXZyN3YySV90Q1RXMGJodUdrSkhaU1ZBZi1DV0dxaFpZb1FPeHVZUHRoNGxuMU5mQVJ4RGxGR1FBbUZvcVU0UGVjYV80dVJaeEh1cWw3REkzNVRjSmsyT2JVT2YweEw3S3A3czl5NFpmWi1mMUFFQ1Q2a2sybXFuN2l4NDdLbktfU2FJdTdRdXE3ZHIxTDBJbDbSAfYBQVVfeXFMUDJGY3ZnUFQyS0NtYkJXSVl5SW5wd3NmeU5DUWk1YXZnc1hBaUhQbi1telBSclIwOWNEVXRETXRTVl9uMzc4a1BiVm8wbDlZdkR4ajVXYkNWVWNlYkhnaUQ4LWkwY2lhYnlyM3ljTDRkZ29qWm95dFRGVUxIRTV5S3IzTXBUXzdYMklCVkEzR1ZBVTVHQ0NjeHdzb3licnUyYVNQOURpTnhvcW01WnRob2JmS1Z5ZUtvOGQ4aWk5ckZkbnQta2JNb1Q5RUZnR21OdkJhcnVZZ3NVOExDeUx0eWx1SVp1V2d5MjhZZWNHSGk0d0xZMFNn?oc=5",
-      "source": "Moneycontrol.com",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "43e3799f4d3f60d7",
-      "category": "Bullet Train",
-      "title": "Power supply begins on 50-km section of Mumbai-Ahmedabad Bullet Train corridor: Railway ministry - ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaDRBSmJEUXlGS2piM2F6YUYtNEJ4Ylp6V0N4N0ctd09HV2VkcnAxTjQ1WFdBa0J6ZEFTX09HZngwMjROc3hjbTFDeVk5RFhHaHBsU0llQWJMLU4zVWtmLUZtZVAyNERzU2dhQ0FVVUlXUzR4dFNua2pWeVZHMEdwUXd5QWV5SlF6cFcxcWtrSU9GMXJhT1lfWE01bDZLaC1WU1YzN0d3bDBPN2ZocmtFcndWSzJwWFZYNWh2TUNSSmZiTEJ2QXJHdi130gHPAUFVX3lxTE9PZmk2cHF6UllYbXF4R01pcWRqZFI4TGpXNHVIbU9MeHlabDF3YUthZTNFTldrNFV4QXRlWFhWLWdYSVR2ckYxOEJYNTZiZDBHM1FvOEpubmFCNDVZbjcxSHEzanpfSXdyQVE3NUZJUW9pb1VqSzBlNzZJTWhiTzJzdHppMVdtRHdBakhuWGlpLVJXb19DR21HbGpmSUxLM3I2VXVOZFZ4Y0tIYzIyTHFkd3prcXYtb2NFTS11Y1R2Uzh2QVpIeC1uMkxiWnQ0MA?oc=5",
-      "source": "ThePrint",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "c451f4f55e95f9e0",
-      "category": "Bullet Train",
-      "title": "Overhead Equipment energised on 50-Km Surat–Bilimora bullet train stretch - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVjBIdVBjdXhSOVAzZlpxc2haWkNvV00ySlNMQXpGMDY0WjRaNWNYd2w0S3pXN2hYTlg1QTRuSkphT2hfbE9ZcElxbnBmWDJrX1ZrckZSQmZuVm9MblE0YXN1QmVyaXhjaVVRWno3UDRueXpEM0tYQkNvbm9YN25hUnBaeXJhMVNqN0ZBVHM2WmZOcGtJQ1dpRXBJRFN0RDItTXRZdmotSW55UHVIVzBzQXY5bzNRNWNEZlRrRGhJTFNmSW1ZSWNB?oc=5",
-      "source": "ANI News",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "80442f9f2cc33150",
-      "category": "Bullet Train",
-      "title": "Mumbai-Ahmedabad Bullet Train Project Sees Cost Increase to Rs 2.02 Trillion - India News Network",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNThkeGxQOWV6UlV0UXZtN3JKbmhDSlNFVUVsNHpJekRxN2JJZS1xU3ZPVWxld2VVT2IwelZFbTNmR1VzeEpOWHFoemNrNzRvVTN5U1FFYUM1ZGNrd0JMMDFLeXdqSVV1ZFYtVTFEWU80eS1mYUcxcWFpVUxCWDMzLUtYTW93VGYyeE0zN1NrTTdsSzJaeGV0RzIyOXV5RDQtcXlhb2xoM0RULXU2RkFYUUZWMmE4dw?oc=5",
-      "source": "India News Network",
       "platform": "News",
       "published": "2026-11-21T08:00:00+00:00",
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
@@ -4440,30 +2724,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T08:40:44.936502+00:00"
-    },
-    {
-      "id": "a28307cf3db64854",
-      "category": "ISRO",
-      "title": "‘Silver spoon’ to space pioneer: The industrialist’s son who helped build ISRO and IIM-A - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTkkyeUxxbkdFZUhfZEdxamc2enBDNWFOdExfaW9xalQ0ajlZaHhBUENsUExwek1VMWhmRmJnNDVTQUxlQ1d6UlpGa2pUVHhwQXBlMzhpTkxlRC1SeGdicjVDZlkxT0ZUOUxTRnVKUWFWQW4zeldHdDdqcVBqWUZTSHZRdExoQ2xNT2dzckJTLWh1SzdSLUo1LVhncDItYnZ5bElVMzJBLUNrUVlobTFwMWJYamVhRmZ1YkNQZmJlb1NnQUlSX181N1RmSDJuVENMSFBB0gHaAUFVX3lxTE1vckFJRWFoZjdHRzZUQkRYdWN0SEhCYlBicGlKemFJNk9MWHdWbVd6OVdYNGZpZVVQV0RPTkpKaVpyZ0FDdzlxTlE3TERBUGQ4M3JhQlloT3djaVhWZVJXSzJnb0dobmE3Njc4LS1JSFpSWlJPOTBTaWFVaEQ4ZW9KWFZvMVJveENrb21YT0N6bFRvelVYS2xmZDZUSlhfTWhQQnZfLWViMTFzYnQzTU53aFpadmFQTF93WkwtVE1XQndUZVZCMlBySFk2OEpybnlpemhHeEwzNnRn?oc=5",
-      "source": "The Financial Express",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:26:49.922451+00:00"
-    },
-    {
-      "id": "98b62953ddc509e7",
-      "category": "Bullet Train",
-      "title": "India’s first bullet train to hit tracks in 2027, Surat-Vapi to get first service: Vaishnaw - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUXFxajhWaTRqdWNhVUhDMzhpVTFISy1LMUU2S2t6eXVQZHlya1prRUNOV0Izb0lQMkZwTDk2TjRsWTR0cGxXQ1hIa3BkVDRrRDhfU09wRHloXzRUQzlibF9FbFBGNkZqLWd2alRGRGZLUWozVEhiNVU3Zi1nZ0dQeWM0c0kxMllfZUdrSjNyMWFuY1M2VUVLZ0l4RVRkaGY3WkpwdDRsdUlCV2VFOGJBM2I0aEdENWU1YTRzQWkyU1o1MkwtX2x2R9IBzAFBVV95cUxNQnRzQmpLOVRnY1otcXFRdzMxZ2tXU3B3QjhIQi15NzUxX1FtWGlrcUFzNnhYT0NEVXNmTER2bWdTQXRGN3BDeFJmdjRUTHZZbzZhai1DbkJXLThPU2pFbEhvc29iRWIzeGdNRHRvUVRYS3ExeW41bFQ4a2tpM3ZoSXlkZEFDNVFRc3pmT2xfbjFiX2FKM0NhaDVHRkZEbmhPTkZ4OFVObnZ3V05odXRHQzNlcTNfdGd0QmNiM3N0ck9FaGZOLXpxMjBaem8?oc=5",
-      "source": "The Tribune",
-      "platform": "News",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:26:49.922451+00:00"
     },
     {
       "id": "e503b6a8928b6dcb",
@@ -4562,42 +2822,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "c6de9000648f66dc",
-      "category": "Bullet Train",
-      "title": "Track trials of India's indigenous bullet train expected by mid-2027; first service begins late 2027 - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWWtGSGpqQUpYd1ZEb0M1cGN1RkIxc3gxdW4xaUQ5Tk5wQ1kyejBUS3F2SlNzNGlLZEJ5T0liMFJheUtYSThNdDI4ekVJMjNodk1vUWpWUUhBRG1vb1lEV2xCelpxRlpxM1I1UWEtYWhHZmxVaVN4YjdtRDlfT0J3WFNBOUlaV2NnQ2RUbXZzODA4NXpzSlpvWGloTGhfVDg0NHQ5T19JZlJYbEp2aldmZUJmRVlFbHpxSE5oTlNaX2RTNE5XT0ZnakZFbnh6aDRfRFd6VHR3TWZnZVh6TlNCUzAtaXc3OHJUX05TbllBYjVzUTQ0VGc?oc=5",
-      "source": "ANI News",
-      "platform": "News",
-      "published": "2026-11-20T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "19613c4cc617092b",
-      "category": "Bullet Train",
-      "title": "India’s first bullet train is taking shape - Kashmir Despatch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lZFdmc0F0eDUzSXFKVGJDZjhDSmZMaThKSDhsOEhlX25IdVFTZ2pwSGNqUl92aC1XSnJtdkpnRS0zRTRqRnZuSHE0VTY0QWlrY1pjQWJvV0FUN2ZpRTJhbHF0Tm9CRm1nX2tDN0NjR3dDQXV0YXZTTk1R?oc=5",
-      "source": "Kashmir Despatch",
-      "platform": "News",
-      "published": "2026-11-20T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "70331b2b0f7cdb06",
-      "category": "Bullet Train",
-      "title": "With Delhi's First Bullet Train Project, Lucknow Will Be Just 2 Hours Away - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzVzR2JUWElEeHJQcUNaXzVpeVlybWxHVTFrUERwMlh3NzBYWWYtdjRXYTZMc01sRlJBS19PYVNTM0NPMG92S3d3aURFbGFhQ3JfM3ZEc2t0TXhPNXBNMmhuQUQwdDFid2hjODdIb2t6OWp1OUVWQ3pncTk1QWZqUzZ1WDZaS01DN1h5RDg4NktqRHVsUEJrUkJRcW5JUkxfZTk0N0pEczRvbGp1UTlqbXY3QUs1NmfSAb8BQVVfeXFMT0VOY3JBRXljN1c0TFMxUFFlczdnaFRmOFFocUR3OVNSLXlsVWFkaWZqWDBZdlJIekNIb1dtQXN6MnVIY21MWnF4cHNmMFY3dl9MaVFUS3VQZWFhUDQxb2ZaYVd5bEhIdmpZdmxQNkVnU3IyQVBVbVpDOVRQRU5pU2ZPTk1falFTYVFRcU1sUGV0VWlUbm5JNzlNSmJ2UXJhMVM0YzFDdEJDdHhQSVNMREV6Z0h1SGRzOGZEWHVYakk?oc=5",
-      "source": "NDTV",
-      "platform": "News",
-      "published": "2026-11-20T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "b9f342ece738ea5c",
       "category": "Education Ministry",
       "title": "First batch of students from IIT’s Abu Dhabi Campus graduates, Education Minister Pralhad Joshi presides over the Convocation Ceremony - DD News",
@@ -4670,18 +2894,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "be7960b2f2384d51",
-      "category": "Bullet Train",
-      "title": "Delhi-Mumbai bullet train: The missing link between India’s major economy - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeFdaaEQ2bmJZQ2M2c1ZOazVONEhiSTVNVzZ2NHc2cHdDVk5WRlZYNFdUY2FxWnZWNUJfVkkzYTlVR3hBWXBHR3lKTHc0M21renlhNk4yMEt6NV81c1BSbWdIOG9CeHRmZy1iX2p6ZHNBVWRTb3lkV3NNMUFUNEdTYjRaNWdBdlJrS2RHcmI2MXcxWXNpamFubEdMWmhWcUVWM1RJQjV3R1NnbjYtY005bGVua3daVzM3ZkMtRHcwNFJHdWNXTGlXS3NhT1owMVBBZzAxaFNlUThwd3hYR2YxVDN3?oc=5",
-      "source": "The Times of India",
-      "platform": "News",
-      "published": "2026-11-19T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "cbbe3a68cbd5e0d7",
       "category": "Pralhad Joshi",
       "title": "Part-time politician, full time pessimism peddler: Pralhad Joshi jabs Rahul Gandhi on Columbia remarks - ThePrint",
@@ -4716,54 +2928,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "c61e8c70395ad537",
-      "category": "Bullet Train",
-      "title": "First section of Mumbai-Ahmedabad bullet train project to get powered up on November 20 - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOU2o0LVFNX3lmZ3M5TmZTVzVPQkFmQjRDNVdPSmNKSjlLb0EwanJHckZiMnpLSkJvQlVqdENxN3oya3FLblR6bnIzajNTTjFMWDM4RUtUV0dxUU9IWlZhVEg3QmlkWWdtUTU5LUJ3blRpcS1GT3FuTGJpdE9rTW15cUtKZ1lSdUh6VnY1WlRlZFVTX0psSlIxd2RCanVtcURQT0QyMEtwSzA3TXFBbmh5Qk8tWERPUDl4Z0xRX25QQkp2QTZyaHhtbE83Y1lRUTZpSmpfSVRlQzRaalFRY1g0NkNUOWJibGgwR2VObnl4NNIB9gFBVV95cUxOcnNpdTVYRDU1Y191WmxIS1ZiNmdVTXNnZ194S25ZNFh3R1JxcmVON0h1bmRoTVkyU3RJMHpuRGppeEljbzNsOFVzbEpaeUpmRDRJc0QzbFQ5UkZKTWNsd0FCT0FrMDZETXZ0eDloLVFjX0ttVWNDWWpGeDJxdlJldm9ia0NxS2tBMm5ZV1RZOXVmMEJVQU9UdXc4X2x6anRPVzJmTkhfTEY1UlBSQ3hjb1RxX0dUOFBzbXN6NzZRMUVGMnhmS3FaeFFDd1UtQTBSVEZWN2tnQXdHMENtNFRfd2FGWTV5X2ptR2Rmd01lX0J0T1J1OXc?oc=5",
-      "source": "The Hindu",
-      "platform": "News",
-      "published": "2026-11-18T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "90c6ae5d5d93a61d",
-      "category": "Bullet Train",
-      "title": "India’s new bullet train corridor: Delhi To Patna in 5 hours - MillenniumPost",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk1BTXAzRHlpZ1Y2Z2dCOVNZNTFDSHBwZDRsbFFqZVI4Q2hLQUN6MU9WNWEtb3RPSHRGb05TY1lGS3dNX3RSTGN4M1FWYTk3MG0wUEIwMG9fWGowNlM1WUR1V1Ruak5LcnlNcWJsWTFmMHlTaTdfaWJ6dnpzY1ZreXBrNnRvOU9IbklpNTcwWk5NN3NtZHc4Z3ZGRUg2R0o1RnZydtIBqgFBVV95cUxNNlcxNmFLMWpoMnZWRi1uRFRyUUhDXy1vdkNPTDVZYTdkRFNsUzlxUFYxUDhvcXUxZmxSWHc0RDZyUndEdmMydzJqdmNjT01wQ0FPVVJpMEE2SVc3VnNWb0xiMGU2N3dlWm5CdEJZUzJ4b3BOZ21kVmRZOURJazJMSFk0SVFTQnJuZlMwREFTZ0dDczlzNldZb0dvNU5YbmVxWGMxVjJ1LUE1UQ?oc=5",
-      "source": "MillenniumPost",
-      "platform": "News",
-      "published": "2026-11-18T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "3576ec236eaef53f",
-      "category": "Bullet Train",
-      "title": "Cost of Ahmedabad-Mumbai bullet train project nearly doubles to Rs 2 lakh crore: RTI - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdXowekZrd3h1Mi0xOXJxQWtLdTNsOEUyQ0RtOFNiQ3JKZXFQMENCWXhIRTFRbGJhX19zU2JNTG4xenVlQWlDbFhwXzVIUVB1ZXgxUE8wTEItS2RRaEkyU3hoVWZuSW9EaGwtaC1LMFU4bTdKdHNMck5pWFI1X1Y5WURZOUg5XzBaVU1pX09iSlZLQlVrdmFBX2hLTFZ4WXZtM2dScnU4YkVFQ3lmQmthXzFJZlZESUJMbU0xaTdweXZfT3lu?oc=5",
-      "source": "Deccan Herald",
-      "platform": "News",
-      "published": "2026-11-18T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "ef64a83dbce3377c",
-      "category": "Bullet Train",
-      "title": "Delhi To Patna In Just 5 Hours, Not 12. Bullet Train Will Make It Possible - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN25GeGI5d2ZrekwzVkJyUFgxVGU4VFY4ZWREN1N5REo4WHlPVGt1YnpaMDdXSTJ3T1RFa1hBVnNMTXYzSVBGQ1NDdkNRekJLNXBaZTNMOUxaQ01PaHFEZFVOT0dFaHR2c08wdzJNbUFsLWRNVWpGdUpXOVVkWmx1STVQUWU0M0hnZl96MC1jZ0daY1ZiaVFSRW82ZVVVUDRPZU8wcXY1ZUpGcndiNEHSAbYBQVVfeXFMTU1TeEppSC1YMGF6bU0wUnpwajZXRFktWV9xUEM4dEVuRzE1MzVqR3N2U0JSSHdkYm9ENmpNUkNHSTYxUWhqTFNqT2thd0VfMENQNkF1ak5Kd1YtSGRpTFhieXg5ZlBBYmNwQjJLdE9sdl9td2M5eFN6cDV4ZnJOdWpBX0h6cklYZUZHaTFTVDNlc0o1RjRkY3ZCM2J4TTV5blV1MzJGT2tsX0h4TGk0N1ZCTmpQamc?oc=5",
-      "source": "NDTV",
-      "platform": "News",
-      "published": "2026-11-17T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T08:55:40.630671+00:00"
     },
     {
       "id": "d8ad1dc6e4bd420d",
@@ -4838,30 +3002,6 @@
       "collected_at": "2026-12-14T09:26:33.036014+00:00"
     },
     {
-      "id": "ed629cad9f080168",
-      "category": "Bullet Train",
-      "title": "Indian Railways’ trains to run below Ahmedabad bullet train station, 3 new platforms ready - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ2hleDMyRHNFYkU2R2hSa0xpcnJuaVBIQl9fdXJmS3VyNm1UMG9BYTFkTHZBWVpuM3d1RUJjLWlRTUhNa2theGY3azlPVWRZTnJVUW43Mk52LUowb0wtZm1iVkhUY2UwUnctelpITFpYTzBZa2pRa1NUeXN4ZVVRLVhUb0hqSEpQNE1fUnhNSExmUkxCOUpGNzFJRkpyN1ZVWi05WXFjM1hTZXR4ajMw0gG2AUFVX3lxTE94VFJXb3JPTVVTRG5IVEpoSTFyaC1VOGg3MWdHdmVQUEl4LWpYTUpTbEhMVHdFV3lzc2w5VHlSX093SGl0SUZ6V0RQTENRS0V5RF9IWkJKbFBKbS1xd2NVcS1fN19kOFlJamxoaGFITl9STDM0OUtwRlRJbTdfUC1jLVR5VV9Ga1lDV3ZQRTNMenRWaTVOUkMyU01fZFdtMnN2Ri1IXzFQMGNOeHBnejhZTW9CdGJn?oc=5",
-      "source": "The Indian Express",
-      "platform": "News",
-      "published": "2026-11-16T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
-      "id": "2230c136de019bc1",
-      "category": "Bullet Train",
-      "title": "Kanpur set for railway upgrade with elevated corridor, bullet train and station redevelopment - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUozRXp4bXNiRV9KWkhKRjVfcnpkV1hDQV9BZzFpLUlOWmJEUFVrVHBWN2NCc3FhWWpEMkE2YW4xS1ExSkJnRUVmNlJNdlJvaVpub2c2S215OG13c3hvMFpWaXl6aEhNM211ZkVKRGpFNXRFLUYxdDZabnRqQlFyM0FaVjRYeGtVN3JoWF9pUHNRREN3RE5jdW1MREJxX09tb2VOUDNXa1ctMnZPaVhMUnl4ZzVINU1VcHdxT1o4TnR6WWPSAcoBQVVfeXFMTVZVdml5ZUtOS3lzeEhVc183b0FxWWlYeERfcDZhZE9OSVJQQ3FTVDRUMjVrVjNRbUFkblB5cl83cFZWTGdHMFNiRGNDem14X1pCTFI5dVpvaGQ0TE5Da0NGZThoMEUxSWdaNTlyWDBXeVVSUHBUMGhVNEk5aEptdzcxUHNwdmlXUEotbG5BUTRBVkZlQ3FkaXM5UDR5VU9Da3luNExtRUhhVGV4bzhVREJqZkdqY2JBYldjcTJJX1ZzaVJEakNEYUdKZw?oc=5",
-      "source": "The Indian Express",
-      "platform": "News",
-      "published": "2026-11-16T08:00:00+00:00",
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-14T09:26:33.036014+00:00"
-    },
-    {
       "id": "2867b295351b77e3",
       "category": "Education Ministry",
       "title": "Army Goodwill School Bandipora gets CBSE affiliation - Kashmir News Service",
@@ -4887,8 +3027,8 @@
     }
   ],
   "collector": "anonymous-public-rss-bing-ddg-lite-pib-v13-query-matched-social",
-  "feeds_succeeded": 67,
-  "feeds_configured": 67,
+  "feeds_succeeded": 11,
+  "feeds_configured": 11,
   "errors": [],
   "status": "ok",
   "note": "Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."
