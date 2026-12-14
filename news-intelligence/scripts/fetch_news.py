@@ -32,7 +32,7 @@ SOCIAL_TERMS = {
  "ISRO": 'ISRO OR "Indian Space Research"',
  "Bullet Train": '"bullet train" OR NHSRCL OR "high speed rail"'
 }
-SOCIAL_SITES = '(site:x.com OR site:twitter.com OR site:youtube.com OR site:instagram.com OR site:facebook.com OR site:linkedin.com)'
+SOCIAL_SITES = {"YouTube": "site:youtube.com/watch OR site:youtu.be", "Facebook": "site:facebook.com"}
 RULES = {
  "Education Ministry": ["ministry of education","education ministry","शिक्षा मंत्रालय","ugc","aicte","nta","cbse","nc ert","ncert","kvs","nvs","nios","ncte","iit","iim","iiser","nit","iiit","central university","higher education","school education","national testing agency","education minister"],
  "Pralhad Joshi": ["pralhad joshi","pralhad","प्रल्हाद जोशी","प्रह्लाद जोशी"],
@@ -40,11 +40,8 @@ RULES = {
  "Bullet Train": ["bullet train","high speed rail","high-speed rail","nhsrcl","mumbai-ahmedabad","mumbai ahmedabad","बुलेट ट्रेन"]
 }
 SOCIAL_HOSTS = {
- "x.com": "X", "twitter.com": "X", "www.x.com": "X", "www.twitter.com": "X",
  "youtube.com": "YouTube", "www.youtube.com": "YouTube", "youtu.be": "YouTube",
- "instagram.com": "Instagram", "www.instagram.com": "Instagram",
- "facebook.com": "Facebook", "www.facebook.com": "Facebook", "m.facebook.com": "Facebook",
- "linkedin.com": "LinkedIn", "www.linkedin.com": "LinkedIn"
+ "facebook.com": "Facebook", "www.facebook.com": "Facebook", "m.facebook.com": "Facebook"
 }
 def clean(s):
  return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
@@ -82,9 +79,10 @@ def main():
  seen=set(); items=[]; errors=[]; successes=0
  feeds=[]
  for category,queries in TRACKS:
-  for query in queries: feeds.append((category,query,False))
-  feeds.append((category,SOCIAL_TERMS[category]+" "+SOCIAL_SITES,True))
- for category,query,is_social in feeds:
+  for query in queries: feeds.append((category,query,False,None))
+  for social_platform,site_query in SOCIAL_SITES.items():
+   feeds.append((category,SOCIAL_TERMS[category]+" ("+site_query+")",True,social_platform)))
+ for category,query,is_social,expected_platform in feeds:
   params=urllib.parse.urlencode({"q":query,"hl":"en-IN","gl":"IN","ceid":"IN:en"})
   url="https://news.google.com/rss/search?"+params
   try:
@@ -101,7 +99,7 @@ def main():
      direct=resolve_social_url(link)
      if not direct: continue
      platform=classify_platform(direct)
-     if not platform: continue
+     if platform != expected_platform: continue
      link=direct
     else:
      platform=classify_platform(link) or "News"
@@ -113,13 +111,15 @@ def main():
    errors.append(category+(": social search: " if is_social else ": ")+str(e)[:180])
 # Preserve earlier records without overwriting their status; label legacy records as News.
  for x in old.get("items",[]):
+  legacy_platform=x.get("platform") or classify_platform(x.get("url","")) or "News"
+  if legacy_platform not in ("News","Facebook","YouTube"): continue
   if x.get("id") and x["id"] not in seen:
-   x.setdefault("platform", classify_platform(x.get("url","")) or "News")
+   x["platform"]=legacy_platform
    items.append(x); seen.add(x["id"])
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:500]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"rss-keyword-rules-v2-social","feeds_succeeded":successes,"feeds_configured":len(feeds),"errors":errors[:30],"status":"ok" if successes else "failed","note":"Public RSS search candidates only. Social platform coverage depends on public indexing and RSS availability. Human verification is required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"rss-keyword-rules-v3-youtube-facebook","feeds_succeeded":successes,"feeds_configured":len(feeds),"errors":errors[:30],"status":"ok" if successes else "failed","note":"News plus publicly indexed YouTube and Facebook candidates only. Coverage depends on public indexing and visibility; login-only/private content is not collected. Human verification is required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("RSS feeds succeeded:",successes,"of",payload["feeds_configured"])
  print("Candidate items:",len(items))
