@@ -160,6 +160,41 @@ def bing_search(query):
   results.append((title,link,platform,pub,desc))
  return results
 
+class DuckDuckGoParser(HTMLParser):
+ def __init__(self):
+  super().__init__(); self.results=[]; self.mode=None; self.href=""; self.parts=[]; self.current=None
+ def handle_starttag(self,tag,attrs):
+  attrs=dict(attrs); cls=attrs.get("class","")
+  if tag=="a" and "result__a" in cls:
+   self.mode="title"; self.href=attrs.get("href",""); self.parts=[]
+  elif tag in ("a","div","span") and "result__snippet" in cls:
+   self.mode="snippet"; self.parts=[]
+ def handle_data(self,data):
+  if self.mode: self.parts.append(data)
+ def handle_endtag(self,tag):
+  if self.mode=="title" and tag=="a":
+   title=clean(" ".join(self.parts)); url=self.href
+   parsed=urllib.parse.urlparse(url)
+   if parsed.hostname and parsed.hostname.endswith("duckduckgo.com"):
+    target=urllib.parse.parse_qs(parsed.query).get("uddg",[""])[0]
+    if target: url=urllib.parse.unquote(target)
+   if title and url.startswith("http"):
+    self.current={"title":title,"url":url,"snippet":""}
+    self.results.append(self.current)
+   self.mode=None; self.parts=[]
+  elif self.mode=="snippet" and tag in ("a","div","span"):
+   if self.current: self.current["snippet"]=clean(" ".join(self.parts))
+   self.mode=None; self.parts=[]
+def duckduckgo_search(query):
+ params=urllib.parse.urlencode({"q":query,"kl":"in-en"})
+ raw=fetch("https://html.duckduckgo.com/html/?"+params)
+ parser=DuckDuckGoParser(); parser.feed(raw.decode("utf-8","replace"))
+ out=[]
+ for x in parser.results:
+  link=x["url"]; plat=platform_of(link)
+  if plat: out.append((x["title"],link,plat,None,x.get("snippet","")))
+ return out
+
 def main():
  old={"items":[]}
  if os.path.exists(OUT):
@@ -215,9 +250,15 @@ def main():
     query=term+" "+site
     try:
      entries=bing_search(query); successes+=1
+     if not any(x[2]==platform for x in entries):
+      try:
+       fallback=duckduckgo_search(query); entries += fallback
+       if fallback: successes+=1
+      except Exception as search_error:
+       errors.append(category+" "+platform+" DuckDuckGo: "+str(search_error)[:120])
      for title,link,actual,pub,desc in entries:
       if actual!=platform: continue
-      add_item(items,seen,category,title,link,platform+" · Bing Search",pub,platform,desc)
+      add_item(items,seen,category,title,link,platform+" · Public Search",pub,platform,desc)
     except Exception as e: errors.append(category+" "+platform+" Bing Search: "+str(e)[:160])
  # Preserve previous verified/manual statuses and records; do not retain old X/other platforms.
  for x in old.get("items",[]):
@@ -230,7 +271,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-pib-rss-search-v10-instagram-priority","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-ddg-pib-v11-instagram-priority","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
