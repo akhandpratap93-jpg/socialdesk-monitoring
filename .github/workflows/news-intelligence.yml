@@ -6,11 +6,11 @@ on:
       - "news-intelligence/scripts/**"
       - ".github/workflows/news-intelligence.yml"
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/5 * * * *"
 permissions:
   contents: write
 concurrency:
-  group: news-intelligence-collector
+  group: socialdesk-unified-collector
   cancel-in-progress: false
 jobs:
   collect:
