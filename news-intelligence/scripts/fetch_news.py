@@ -5,7 +5,7 @@ from email.utils import parsedate_to_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "news.json")
 NOW = datetime.now(timezone.utc)
-UA = "SocialDeskIntelligence/1.0 (+public RSS monitoring)"
+UA = "SocialDeskIntelligence/1.1 (+public RSS monitoring)"
 TRACKS = [
  ("Education Ministry", [
   '"Ministry of Education" India OR "education ministry" India',
@@ -26,12 +26,25 @@ TRACKS = [
   '"बुलेट ट्रेन" भारत NHSRCL'
  ])
 ]
-# Explicit scope rules reduce accidental matches; human review remains mandatory.
+SOCIAL_TERMS = {
+ "Education Ministry": '"education ministry" OR UGC OR CBSE OR NCERT OR NTA OR "शिक्षा मंत्रालय"',
+ "Pralhad Joshi": '"Pralhad Joshi" OR "प्रल्हाद जोशी"',
+ "ISRO": 'ISRO OR "Indian Space Research"',
+ "Bullet Train": '"bullet train" OR NHSRCL OR "high speed rail"'
+}
+SOCIAL_SITES = '(site:x.com OR site:twitter.com OR site:youtube.com OR site:instagram.com OR site:facebook.com OR site:linkedin.com)'
 RULES = {
  "Education Ministry": ["ministry of education","education ministry","शिक्षा मंत्रालय","ugc","aicte","nta","cbse","nc ert","ncert","kvs","nvs","nios","ncte","iit","iim","iiser","nit","iiit","central university","higher education","school education","national testing agency","education minister"],
  "Pralhad Joshi": ["pralhad joshi","pralhad","प्रल्हाद जोशी","प्रह्लाद जोशी"],
  "ISRO": ["isro","indian space research organisation","indian space research organization","इसरो"],
  "Bullet Train": ["bullet train","high speed rail","high-speed rail","nhsrcl","mumbai-ahmedabad","mumbai ahmedabad","बुलेट ट्रेन"]
+}
+SOCIAL_HOSTS = {
+ "x.com": "X", "twitter.com": "X", "www.x.com": "X", "www.twitter.com": "X",
+ "youtube.com": "YouTube", "www.youtube.com": "YouTube", "youtu.be": "YouTube",
+ "instagram.com": "Instagram", "www.instagram.com": "Instagram",
+ "facebook.com": "Facebook", "www.facebook.com": "Facebook", "m.facebook.com": "Facebook",
+ "linkedin.com": "LinkedIn", "www.linkedin.com": "LinkedIn"
 }
 def clean(s):
  return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",s or "")).strip()
@@ -47,6 +60,19 @@ def parse_date(s):
 def fetch(url):
  req=urllib.request.Request(url,headers={"User-Agent":UA})
  with urllib.request.urlopen(req,timeout=22) as r: return r.read()
+def classify_platform(url):
+ try:
+  host=(urllib.parse.urlparse(url).hostname or "").lower()
+  return SOCIAL_HOSTS.get(host) or SOCIAL_HOSTS.get(host.replace("www.",""))
+ except Exception: return None
+def resolve_social_url(url):
+ try:
+  req=urllib.request.Request(url,headers={"User-Agent":UA})
+  with urllib.request.urlopen(req,timeout=5) as r:
+   final=r.geturl()
+  return final if classify_platform(final) else None
+ except Exception:
+  return url if classify_platform(url) else None
 def main():
  old={"items":[]}
  if os.path.exists(OUT):
@@ -54,37 +80,50 @@ def main():
    with open(OUT,encoding="utf-8") as f: old=json.load(f)
   except Exception: pass
  seen=set(); items=[]; errors=[]; successes=0
+ feeds=[]
  for category,queries in TRACKS:
-  for query in queries:
-   params=urllib.parse.urlencode({"q":query,"hl":"en-IN","gl":"IN","ceid":"IN:en"})
-   url="https://news.google.com/rss/search?"+params
-   try:
-    root=ET.fromstring(fetch(url)); successes+=1
-    for node in root.findall(".//item"):
-     title=clean(node.findtext("title")); link=(node.findtext("link") or "").strip()
-     source_node=node.find("source"); source=clean(source_node.text if source_node is not None else "")
-     pub=parse_date(node.findtext("pubDate"))
-     if not title or not link: continue
-     if pub and pub < NOW-timedelta(days=5): continue
-     hay=(title+" "+source).lower()
-     if not any(k in hay for k in RULES[category]): continue
-     key=hashlib.sha256((link.split("?")[0].rstrip("/")+"|"+re.sub(r"\W+"," ",title.lower())).encode()).hexdigest()
-     if key in seen: continue
-     seen.add(key)
-     items.append({"id":key[:16],"category":category,"title":title,"url":link,"source":source or "Google News RSS publisher","published":pub.isoformat() if pub else None,"summary":"Automatically collected candidate. Verify the original article, date, facts and relevance before sharing.","status":"review_required","collected_at":NOW.isoformat()})
-   except Exception as e:
-    errors.append(category+": "+str(e)[:180])
- # Preserve previous unique items for continuity, then newest first; do not upgrade status automatically.
+  for query in queries: feeds.append((category,query,False))
+  feeds.append((category,SOCIAL_TERMS[category]+" "+SOCIAL_SITES,True))
+ for category,query,is_social in feeds:
+  params=urllib.parse.urlencode({"q":query,"hl":"en-IN","gl":"IN","ceid":"IN:en"})
+  url="https://news.google.com/rss/search?"+params
+  try:
+   root=ET.fromstring(fetch(url)); successes+=1
+   for node in root.findall(".//item"):
+    title=clean(node.findtext("title")); link=(node.findtext("link") or "").strip()
+    source_node=node.find("source"); source=clean(source_node.text if source_node is not None else "")
+    pub=parse_date(node.findtext("pubDate"))
+    if not title or not link: continue
+    if pub and pub < NOW-timedelta(days=30): continue
+    hay=(title+" "+source).lower()
+    if not any(k in hay for k in RULES[category]): continue
+    if is_social:
+     direct=resolve_social_url(link)
+     if not direct: continue
+     platform=classify_platform(direct)
+     if not platform: continue
+     link=direct
+    else:
+     platform=classify_platform(link) or "News"
+    key=hashlib.sha256((link.split("?")[0].rstrip("/")+"|"+re.sub(r"\W+"," ",title.lower())).encode()).hexdigest()
+    if key in seen: continue
+    seen.add(key)
+    items.append({"id":key[:16],"category":category,"title":title,"url":link,"source":source or ("Social media" if platform!="News" else "Google News RSS publisher"),"platform":platform,"published":pub.isoformat() if pub else None,"summary":"Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.","status":"review_required","collected_at":NOW.isoformat()})
+  except Exception as e:
+   errors.append(category+(": social search: " if is_social else ": ")+str(e)[:180])
+# Preserve earlier records without overwriting their status; label legacy records as News.
  for x in old.get("items",[]):
   if x.get("id") and x["id"] not in seen:
+   x.setdefault("platform", classify_platform(x.get("url","")) or "News")
    items.append(x); seen.add(x["id"])
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:500]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"rss-keyword-rules-v1","feeds_succeeded":successes,"feeds_configured":sum(len(q) for _,q in TRACKS),"errors":errors[:30],"status":"ok" if successes else "failed","note":"RSS search candidates only. Human verification is required; feed coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"rss-keyword-rules-v2-social","feeds_succeeded":successes,"feeds_configured":len(feeds),"errors":errors[:30],"status":"ok" if successes else "failed","note":"Public RSS search candidates only. Social platform coverage depends on public indexing and RSS availability. Human verification is required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("RSS feeds succeeded:",successes,"of",payload["feeds_configured"])
  print("Candidate items:",len(items))
+ print("Social items:",sum(1 for x in items if x.get("platform") not in (None,"News")))
  print("Feed errors:",len(errors))
  if not successes: raise SystemExit("All RSS feeds failed; previous items retained.")
 if __name__=="__main__": main()
