@@ -101,12 +101,12 @@ def keyword_match(hay, keyword):
   return re.search(r"(?<![a-z0-9])"+re.escape(keyword)+r"(?![a-z0-9])",hay) is not None
  return keyword in hay
 
-def add_item(items,seen,category,title,link,source,pub,platform):
+def add_item(items,seen,category,title,link,source,pub,platform,extra_text=''):
  if not title or not link: return
  if pub and pub < NOW-timedelta(days=30): return
  if platform not in ("News","YouTube","Facebook","Instagram"): return
- hay=(title+" "+source).lower()
- if not any(keyword_match(hay,k) for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Search" in (source or "")): return
+ hay=(title+" "+source+" "+(extra_text or "")).lower()
+ if not any(keyword_match(hay,k) for k in RULES[category]): return
  if platform=="YouTube" and re.search(r"youtube\\.com/(channel|@|user|c)/",link,re.I): return
  if platform=="Facebook" and not re.search(r"facebook\\.com/(.+/)?(posts|videos|permalink\\.php|reel|photo)",link,re.I): return
  if platform=="Instagram" and not re.search(r"instagram\\.com/(p|reel)/",link,re.I): return
@@ -167,8 +167,9 @@ def main():
    with open(OUT,encoding="utf-8") as f: old=json.load(f)
   except Exception: pass
  seen=set(); items=[]; errors=[]; successes=0; configured=0
+ instagram_only = os.environ.get("INSTAGRAM_PRIORITY_ONLY") == "1"
  # Official PIB Education Ministry RSS in addition to Google News RSS.
- official_rss=["https://pib.gov.in/RssMain.aspx?Lang=1&ModId=6&Regid=3"]
+ official_rss=["https://pib.gov.in/RssMain.aspx?Lang=1&ModId=6&Regid=3"] if not instagram_only else []
  for feed_url in official_rss:
   configured+=1
   try:
@@ -177,7 +178,7 @@ def main():
     add_item(items,seen,"Education Ministry",title,link,source or "PIB · Official RSS",pub,"News")
   except Exception as e: errors.append("Education Ministry: PIB RSS: "+str(e)[:160])
  # News article collection via Google News RSS.
- for category,queries in TRACKS:
+ for category,queries in (TRACKS if not instagram_only else []):
   for query in queries:
    configured+=1
    try:
@@ -192,16 +193,20 @@ def main():
  # Standard Google Search (google.com/search), using public indexed pages only.
  # No login, cookies, API key, or account connection. This is deliberately not Google News RSS.
  for category,_ in TRACKS:
+  if instagram_only and category not in ("Education Ministry","Pralhad Joshi"): continue
   social_queries=[SOCIAL_TERMS[category]]
   if category=="Education Ministry":
    social_queries += [
-    '"Pralhad Joshi" education OR "शिक्षा मंत्री" प्रल्हाद जोशी OR EduMinOfIndia',
-    'UGC OR AICTE OR NTA OR "higher education" OR "central university" India',
-    'CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE India',
+    '"Pralhad Joshi" OR "PralhadJoshi" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"',
+    '"Ministry of Education" OR "EduMinOfIndia" OR "शिक्षा मंत्रालय" OR "शिक्षा मंत्री" OR "धर्मेंद्र प्रधान"',
+    'UGC OR AICTE OR NTA OR CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE',
     '"NEP 2020" OR "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR APAAR OR DIKSHA',
-    'CUET OR "UGC NET" OR "JEE Main" OR "NEET UG" NTA education India'
+    'CUET OR "UGC NET" OR "JEE Main" OR "NEET UG"'
    ]
-  for platform,site in SOCIAL_SITES.items():
+  if category=="Pralhad Joshi":
+   social_queries += ['"Pralhad Joshi" OR "PralhadJoshi" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"']
+  platforms=[("Instagram",SOCIAL_SITES["Instagram"])] if instagram_only else list(SOCIAL_SITES.items())
+  for platform,site in platforms:
    for term in social_queries:
     configured+=1
     query=term+" "+site
@@ -209,9 +214,7 @@ def main():
      entries=bing_search(query); successes+=1
      for title,link,actual,pub,desc in entries:
       if actual!=platform: continue
-      add_item(items,seen,category,title,link,platform+" · Bing Search",pub,platform)
-      if items and items[-1].get("url")==link and desc:
-       items[-1]["summary"]=desc[:700]
+      add_item(items,seen,category,title,link,platform+" · Bing Search",pub,platform,desc)
     except Exception as e: errors.append(category+" "+platform+" Bing Search: "+str(e)[:160])
  # Preserve previous verified/manual statuses and records; do not retain old X/other platforms.
  for x in old.get("items",[]):
@@ -224,7 +227,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-pib-rss-search-v9-expanded-institution-keywords-social-clusters","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Google News RSS, official PIB RSS plus anonymous Bing public RSS search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Expanded Union Ministry keywords include departments, regulators, central institutions, exams and flagship schemes. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-pib-rss-search-v10-instagram-priority","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
