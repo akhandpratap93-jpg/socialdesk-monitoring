@@ -104,7 +104,7 @@ def keyword_match(hay, keyword):
 def add_item(items,seen,category,title,link,source,pub,platform,extra_text=''):
  if not title or not link: return
  if pub and pub < NOW-timedelta(days=30): return
- if platform not in ("News","YouTube","Facebook","Instagram"): return
+ if platform not in ("News","Instagram"): return
  hay=(title+" "+source+" "+(extra_text or "")).lower()
  if not any(keyword_match(hay,k) for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Public Search" in (source or "")): return
  if platform=="YouTube" and re.search(r"youtube\.com/(channel|@|user|c)/",link,re.I): return
@@ -236,7 +236,7 @@ def main():
     add_item(items,seen,"Education Ministry",title,link,source or "PIB · Official RSS",pub,"News")
   except Exception as e: errors.append("Education Ministry: PIB RSS: "+str(e)[:160])
  # News article collection via Google News RSS.
- for category,queries in (TRACKS if not instagram_only else []):
+ for category,queries in (TRACKS[:2] if not instagram_only else []):
   for query in queries:
    configured+=1
    try:
@@ -250,7 +250,7 @@ def main():
    except Exception as e: errors.append(category+": news: "+str(e)[:160])
  # Standard Google Search (google.com/search), using public indexed pages only.
  # No login, cookies, API key, or account connection. This is deliberately not Google News RSS.
- for category,_ in TRACKS:
+ for category,_ in TRACKS[:2]:
   if instagram_only and category not in ("Education Ministry","Pralhad Joshi"): continue
   social_queries=[SOCIAL_TERMS[category]]
   if category=="Education Ministry":
@@ -266,7 +266,7 @@ def main():
   if category=="Pralhad Joshi":
    social_queries += ['"Pralhad Joshi" OR "PralhadJoshi" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"']
    social_queries += ['site:instagram.com/pralhadjoshi/p OR site:instagram.com/pralhadjoshi/reel OR "Pralhad Joshi" Instagram']
-  platforms=[("Instagram",SOCIAL_SITES["Instagram"])] if instagram_only else list(SOCIAL_SITES.items())
+  platforms=[("Instagram",SOCIAL_SITES["Instagram"])]
   for platform,site in platforms:
    for term in social_queries:
     configured+=1
@@ -286,7 +286,7 @@ def main():
  # Preserve previous verified/manual statuses and records; do not retain old X/other platforms.
  for x in old.get("items",[]):
   plat=x.get("platform") or platform_of(x.get("url","")) or "News"
-  if plat not in ("News","Facebook","YouTube","Instagram"): continue
+  if plat not in ("News","Instagram") or x.get("category") not in ("Education Ministry","Pralhad Joshi"): continue
   url=x.get("url","")
   key=hashlib.sha256(url.split("?")[0].rstrip("/").encode()).hexdigest() if url else x.get("id")
   if key and key not in seen:
