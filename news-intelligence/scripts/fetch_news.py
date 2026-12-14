@@ -199,12 +199,15 @@ def main():
    social_queries += [
     '"Pralhad Joshi" OR "PralhadJoshi" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"',
     '"Ministry of Education" OR "EduMinOfIndia" OR "शिक्षा मंत्रालय" OR "शिक्षा मंत्री" OR "धर्मेंद्र प्रधान"',
+    'site:instagram.com/eduminofindia/p OR site:instagram.com/educationministry/p OR site:instagram.com/dharmendrapradhan/p',
+    'site:instagram.com/ugc_india/p OR site:instagram.com/aicte_india/p OR site:instagram.com/ncertindia/p',
     'UGC OR AICTE OR NTA OR CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE',
     '"NEP 2020" OR "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR APAAR OR DIKSHA',
     'CUET OR "UGC NET" OR "JEE Main" OR "NEET UG"'
    ]
   if category=="Pralhad Joshi":
    social_queries += ['"Pralhad Joshi" OR "PralhadJoshi" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"']
+   social_queries += ['site:instagram.com/pralhadjoshi/p OR site:instagram.com/pralhadjoshi/reel OR "Pralhad Joshi" Instagram']
   platforms=[("Instagram",SOCIAL_SITES["Instagram"])] if instagram_only else list(SOCIAL_SITES.items())
   for platform,site in platforms:
    for term in social_queries:
