@@ -1,0 +1,37 @@
+name: Public Search Endpoint Diagnostic
+on:
+  push:
+    paths:
+      - '.github/workflows/public-search-diagnostic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe no-key search endpoints
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse
+          q='site:instagram.com/p "Pralhad Joshi"'
+          urls=[
+            ('google-html','https://www.google.com/search?'+urllib.parse.urlencode({'q':q,'num':10})),
+            ('google-rss','https://www.google.com/search?'+urllib.parse.urlencode({'q':q,'output':'rss'})),
+            ('bing-rss','https://www.bing.com/search?'+urllib.parse.urlencode({'q':q,'format':'rss','setlang':'en-IN'})),
+            ('ddg-html','https://html.duckduckgo.com/html/?'+urllib.parse.urlencode({'q':q,'kl':'in-en'})),
+            ('ddg-lite','https://lite.duckduckgo.com/lite/?'+urllib.parse.urlencode({'q':q,'kl':'in-en'})),
+            ('yahoo-rss','https://search.yahoo.com/rss?p='+urllib.parse.quote(q)),
+            ('mojeek-rss','https://www.mojeek.com/search?'+urllib.parse.urlencode({'q':q,'fmt':'rss'})),
+          ]
+          for name,url in urls:
+            try:
+              req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/125 Safari/537.36','Accept':'text/html,application/rss+xml,application/xml;q=0.9,*/*;q=0.8'})
+              with urllib.request.urlopen(req,timeout=15) as r:
+                body=r.read(5000).decode('utf-8','replace')
+                print('ENDPOINT',name,'STATUS',r.status,'TYPE',r.headers.get('Content-Type'),'LEN',len(body))
+                print('BODY',body[:650].replace('\n',' '))
+            except Exception as e:
+              print('ENDPOINT',name,'ERROR',repr(e))
+          PY
