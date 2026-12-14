@@ -107,9 +107,9 @@ def add_item(items,seen,category,title,link,source,pub,platform,extra_text=''):
  if platform not in ("News","YouTube","Facebook","Instagram"): return
  hay=(title+" "+source+" "+(extra_text or "")).lower()
  if not any(keyword_match(hay,k) for k in RULES[category]): return
- if platform=="YouTube" and re.search(r"youtube\\.com/(channel|@|user|c)/",link,re.I): return
- if platform=="Facebook" and not re.search(r"facebook\\.com/(.+/)?(posts|videos|permalink\\.php|reel|photo)",link,re.I): return
- if platform=="Instagram" and not re.search(r"instagram\\.com/(p|reel)/",link,re.I): return
+ if platform=="YouTube" and re.search(r"youtube\.com/(channel|@|user|c)/",link,re.I): return
+ if platform=="Facebook" and not re.search(r"facebook\.com/(.+/)?(posts|videos|permalink\\.php|reel|photo)",link,re.I): return
+ if platform=="Instagram" and not re.search(r"instagram\.com/(p|reel)/",link,re.I): return
  key=hashlib.sha256(link.split("?")[0].rstrip("/").encode()).hexdigest()
  if key in seen: return
  seen.add(key)
