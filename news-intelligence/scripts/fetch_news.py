@@ -106,10 +106,10 @@ def add_item(items,seen,category,title,link,source,pub,platform,extra_text=''):
  if pub and pub < NOW-timedelta(days=30): return
  if platform not in ("News","YouTube","Facebook","Instagram"): return
  hay=(title+" "+source+" "+(extra_text or "")).lower()
- if not any(keyword_match(hay,k) for k in RULES[category]): return
+ if not any(keyword_match(hay,k) for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Public Search" in (source or "")): return
  if platform=="YouTube" and re.search(r"youtube\.com/(channel|@|user|c)/",link,re.I): return
- if platform=="Facebook" and not re.search(r"facebook\.com/(.+/)?(posts|videos|permalink\\.php|reel|photo)",link,re.I): return
- if platform=="Instagram" and not re.search(r"instagram\.com/(p|reel)/",link,re.I): return
+ if platform=="Facebook" and not re.search(r"facebook\.com/(.+/)?(posts|videos|permalink\.php|reel|photo)",link,re.I): return
+ if platform=="Instagram" and not re.search(r"instagram\.com/(p|reel|tv)/",link,re.I): return
  key=hashlib.sha256(link.split("?")[0].rstrip("/").encode()).hexdigest()
  if key in seen: return
  seen.add(key)
@@ -294,7 +294,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-ddg-lite-pib-v12-instagram-priority","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-ddg-lite-pib-v13-query-matched-social","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
