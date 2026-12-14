@@ -1,6 +1,10 @@
 name: SocialDesk Intelligence News Collector
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "news-intelligence/scripts/**"
+      - ".github/workflows/news-intelligence.yml"
   schedule:
     - cron: "*/30 * * * *"
 permissions:
@@ -19,7 +23,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Collect RSS news candidates
+      - name: Collect news and publicly indexed social posts
         run: python news-intelligence/scripts/fetch_news.py
       - name: Commit updated feed
         run: |
@@ -27,7 +31,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news-intelligence/data/news.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update automated news monitoring feed"
+            git commit -m "Update automated news and social monitoring feed"
             git push
           else
             echo "No feed changes to publish."
