@@ -53,6 +53,9 @@ def platform_of(url):
  try:
   host=(urllib.parse.urlparse(url).hostname or "").lower()
   host=host[4:] if host.startswith("www.") else host
+  if host=="youtube.com" or host.endswith(".youtube.com") or host=="youtu.be": return "YouTube"
+  if host=="facebook.com" or host.endswith(".facebook.com"): return "Facebook"
+  if host=="instagram.com" or host.endswith(".instagram.com"): return "Instagram"
   return HOSTS.get(host)
  except Exception: return None
 def resolve_url(url):
@@ -65,7 +68,7 @@ def add_item(items,seen,category,title,link,source,pub,platform):
  if pub and pub < NOW-timedelta(days=30): return
  if platform not in ("News","YouTube","Facebook","Instagram"): return
  hay=(title+" "+source).lower()
- if not any(k in hay for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and source.endswith("Google Search")): return
+ if not any(k in hay for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Search" in (source or "")): return
  key=hashlib.sha256((link.split("?")[0].rstrip("/")+"|"+re.sub(r"\W+"," ",title.lower())).encode()).hexdigest()
  if key in seen: return
  seen.add(key)
@@ -98,16 +101,23 @@ class GoogleResultParser(HTMLParser):
    title=clean(" ".join(self.parts))
    if title and len(title)>12: self.results.append((title,self.href))
    self.href=None; self.parts=[]
-def google_search(query):
- params=urllib.parse.urlencode({"q":query,"num":"20","hl":"en","gl":"in","filter":"0"})
- raw=fetch("https://www.google.com/search?"+params)
- parser=GoogleResultParser(); parser.feed(raw.decode("utf-8","ignore"))
- seen_urls=set(); results=[]
- for title,url in parser.results:
-  url=urllib.parse.unquote(url); platform=platform_of(url)
-  if platform and url not in seen_urls:
-   seen_urls.add(url); results.append((title,url,platform))
+def bing_search(query):
+ # Bing's public RSS search endpoint requires no account, cookies or API key.
+ params=urllib.parse.urlencode({"q":query,"format":"rss","setlang":"en-IN"})
+ raw=fetch("https://www.bing.com/search?"+params)
+ root=ET.fromstring(raw)
+ results=[]; seen_urls=set()
+ for node in root.findall(".//item"):
+  title=clean(node.findtext("title"))
+  link=(node.findtext("link") or "").strip()
+  desc=clean(node.findtext("description"))
+  pub=parse_date(node.findtext("pubDate"))
+  platform=platform_of(link)
+  if not title or not link or not platform or link in seen_urls: continue
+  seen_urls.add(link)
+  results.append((title,link,platform,pub,desc))
  return results
+
 def main():
  old={"items":[]}
  if os.path.exists(OUT):
@@ -135,11 +145,13 @@ def main():
    configured+=1
    query=SOCIAL_TERMS[category]+" ("+site+")"
    try:
-    entries=google_search(query); successes+=1
-    for title,link,actual in entries:
+    entries=bing_search(query); successes+=1
+    for title,link,actual,pub,desc in entries:
      if actual!=platform: continue
-     add_item(items,seen,category,title,link,platform+" · Google Search",None,platform)
-   except Exception as e: errors.append(category+" "+platform+" Google Search: "+str(e)[:160])
+     add_item(items,seen,category,title,link,platform+" · Bing Search",pub,platform)
+     if items and items[-1].get("url")==link and desc:
+      items[-1]["summary"]=desc[:700]
+   except Exception as e: errors.append(category+" "+platform+" Bing Search: "+str(e)[:160])
  # Preserve previous verified/manual statuses and records; do not retain old X/other platforms.
  for x in old.get("items",[]):
   plat=x.get("platform") or platform_of(x.get("url","")) or "News"
@@ -149,7 +161,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-search-v4-youtube-facebook-instagram","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"News plus best-effort anonymous public search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-search-v5-youtube-facebook-instagram","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"News RSS plus anonymous Bing public RSS search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
