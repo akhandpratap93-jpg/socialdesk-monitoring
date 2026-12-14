@@ -20,9 +20,9 @@ SOCIAL_TERMS = {
  "Bullet Train": '"bullet train" OR NHSRCL OR "high speed rail"'
 }
 SOCIAL_SITES = {
- "YouTube": "site:youtube.com/watch OR site:youtu.be",
- "Facebook": "site:facebook.com",
- "Instagram": "site:instagram.com"
+ "YouTube": "site:youtube.com/watch OR site:youtube.com/shorts OR site:youtu.be",
+ "Facebook": "site:facebook.com/posts OR site:facebook.com/permalink.php OR site:facebook.com/photo OR site:facebook.com/reel",
+ "Instagram": "site:instagram.com/p OR site:instagram.com/reel"
 }
 RULES = {
  "Education Ministry": ["ministry of education","education ministry","शिक्षा मंत्रालय","ugc","aicte","nta","cbse","ncert","kvs","nvs","nios","ncte","iit","iim","iiser","nit","iiit","central university","higher education","school education","national testing agency","education minister"],
@@ -161,7 +161,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-search-v5-youtube-facebook-instagram","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"News RSS plus anonymous Bing public RSS search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-search-v6-youtube-facebook-instagram","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"News RSS plus anonymous Bing public RSS search for YouTube, Facebook and Instagram URLs. No account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
