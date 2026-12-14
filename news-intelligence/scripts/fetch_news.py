@@ -81,7 +81,7 @@ def main():
  for category,queries in TRACKS:
   for query in queries: feeds.append((category,query,False,None))
   for social_platform,site_query in SOCIAL_SITES.items():
-   feeds.append((category,SOCIAL_TERMS[category]+" ("+site_query+")",True,social_platform)))
+   feeds.append((category,SOCIAL_TERMS[category]+" ("+site_query+")",True,social_platform))
  for category,query,is_social,expected_platform in feeds:
   params=urllib.parse.urlencode({"q":query,"hl":"en-IN","gl":"IN","ceid":"IN:en"})
   url="https://news.google.com/rss/search?"+params
