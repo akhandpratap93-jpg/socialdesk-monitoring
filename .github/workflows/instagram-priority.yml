@@ -1,40 +1,11 @@
-name: SocialDesk Instagram Priority Collector
+name: SocialDesk Instagram Priority Collector (manual only)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/instagram-priority.yml'
-      - 'news-intelligence/scripts/fetch_news.py'
-  schedule:
-    - cron: "*/5 * * * *"
 permissions:
-  contents: write
-concurrency:
-  group: news-intelligence-collector
-  cancel-in-progress: false
+  contents: read
 jobs:
-  collect-instagram:
+  info:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Search public Instagram posts for Ministry of Education and Pralhad Joshi
-        env:
-          INSTAGRAM_PRIORITY_ONLY: "1"
-        run: python news-intelligence/scripts/fetch_news.py
-      - name: Publish updated portal feed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news-intelligence/data/news.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Update five-minute Instagram priority feed"
-            git push
-          else
-            echo "No new public Instagram results to publish."
-          fi
+      - name: Collector schedule
+        run: echo "Instagram collection is handled by the unified five-minute news-intelligence workflow."
