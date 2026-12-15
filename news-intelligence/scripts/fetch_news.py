@@ -143,6 +143,27 @@ class GoogleResultParser(HTMLParser):
    title=clean(" ".join(self.parts))
    if title and len(title)>12: self.results.append((title,self.href))
    self.href=None; self.parts=[]
+def google_search(query):
+ # Public Google Search HTML fallback for direct Instagram post/reel URLs.
+ params=urllib.parse.urlencode({"q":query,"num":20,"hl":"en","gl":"in"})
+ raw=fetch("https://www.google.com/search?"+params)
+ parser=GoogleResultParser()
+ parser.feed(raw.decode("utf-8","replace"))
+ out=[]; seen=set()
+ for title,link in parser.results:
+  parsed=urllib.parse.urlparse(link)
+  if parsed.hostname and parsed.hostname.lower().endswith("google.com"):
+   qs=urllib.parse.parse_qs(parsed.query)
+   link=(qs.get("q") or qs.get("url") or qs.get("adurl") or [""])[0]
+  link=urllib.parse.unquote(link)
+  if not link.startswith("http"): continue
+  if platform_of(link)!="Instagram": continue
+  if not re.search(r"instagram\\.com/(p|reel|tv)/",link,re.I): continue
+  link=link.split("?")[0].rstrip("/")
+  if link not in seen:
+   seen.add(link); out.append((title,link,"Instagram",None,"Google public search result"))
+ return out
+
 def bing_search(query):
  # Bing's public RSS search endpoint requires no account, cookies or API key.
  params=urllib.parse.urlencode({"q":query,"format":"rss","setlang":"en-IN"})
@@ -275,6 +296,12 @@ def main():
      entries=bing_search(query); successes+=1
      if not any(x[2]==platform for x in entries):
       try:
+       google_fallback=google_search(query); entries += google_fallback
+       if google_fallback: successes+=1
+      except Exception as search_error:
+       errors.append(category+" "+platform+" Google Search: "+str(search_error)[:120])
+     if not any(x[2]==platform for x in entries):
+      try:
        fallback=duckduckgo_search(query); entries += fallback
        if fallback: successes+=1
       except Exception as search_error:
@@ -294,7 +321,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-ddg-lite-pib-v13-query-matched-social","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing public search for public Instagram URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-google-ddg-pib-v14-instagram-permalink","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
