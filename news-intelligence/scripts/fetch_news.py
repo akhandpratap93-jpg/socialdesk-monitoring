@@ -1,4 +1,4 @@
-import json, os, re, hashlib, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, hashlib, base64, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -164,6 +164,27 @@ def google_search(query):
    seen.add(link); out.append((title,link,"Instagram",None,"Google public search result"))
  return out
 
+def unwrap_search_url(url):
+ # Unwrap Bing click-tracking URLs so platform detection sees the original permalink.
+ try:
+  p=urllib.parse.urlparse(url); q=urllib.parse.parse_qs(p.query)
+  if p.hostname and p.hostname.lower().endswith("bing.com"):
+   token=(q.get("u") or [""])[0]
+   if token.startswith("a1"):
+    token=token[2:]
+    token += "="*((4-len(token)%4)%4)
+    decoded=base64.urlsafe_b64decode(token.encode()).decode("utf-8","ignore")
+    if decoded.startswith("http"): return decoded
+  if p.hostname and p.hostname.lower().endswith("duckduckgo.com"):
+   target=(q.get("uddg") or [""])[0]
+   if target.startswith("http"): return urllib.parse.unquote(target)
+  if p.hostname and p.hostname.lower() in ("google.com","www.google.com","google.co.in","www.google.co.in"):
+   for k in ("q","url","adurl"):
+    target=(q.get(k) or [""])[0]
+    if target.startswith("http"): return urllib.parse.unquote(target)
+ except Exception: pass
+ return url
+
 def bing_search(query):
  # Bing's public RSS search endpoint requires no account, cookies or API key.
  params=urllib.parse.urlencode({"q":query,"format":"rss","setlang":"en-IN"})
@@ -172,10 +193,13 @@ def bing_search(query):
  results=[]; seen_urls=set()
  for node in root.findall(".//item"):
   title=clean(node.findtext("title"))
-  link=(node.findtext("link") or "").strip()
+  link=unwrap_search_url((node.findtext("link") or "").strip())
   desc=clean(node.findtext("description"))
   pub=parse_date(node.findtext("pubDate"))
   platform=platform_of(link)
+  if not platform and link.startswith("http"):
+   link=unwrap_search_url(resolve_url(link))
+   platform=platform_of(link)
   if not title or not link or not platform or link in seen_urls: continue
   seen_urls.add(link)
   results.append((title,link,platform,pub,desc))
@@ -207,36 +231,32 @@ class DuckDuckGoParser(HTMLParser):
    if self.current: self.current["snippet"]=clean(" ".join(self.parts))
    self.mode=None; self.parts=[]
 def duckduckgo_search(query):
+ # DuckDuckGo Lite fallback. Parse all result anchors and unwrap redirect URLs,
+ # rather than depending on a single CSS class that changes frequently.
  params=urllib.parse.urlencode({"q":query,"kl":"in-en"})
  raw=fetch("https://lite.duckduckgo.com/lite/?"+params)
  html=raw.decode("utf-8","replace")
- parser=DuckDuckGoParser(); parser.feed(html)
- out=[]
- for x in parser.results:
-  link=x["url"]; plat=platform_of(link)
-  if plat: out.append((x["title"],link,plat,None,x.get("snippet","")))
- # Lite results use result-link anchors; parse these separately if classic selectors were absent.
- if not out:
-  class LiteParser(HTMLParser):
-   def __init__(self):
-    super().__init__(); self.results=[]; self.active=False; self.href=""; self.parts=[]
-   def handle_starttag(self,tag,attrs):
-    a=dict(attrs)
-    if tag=="a" and ("result-link" in a.get("class","") or "result-link" in a.get("id","")):
-     self.active=True; self.href=a.get("href",""); self.parts=[]
-   def handle_data(self,data):
-    if self.active: self.parts.append(data)
-   def handle_endtag(self,tag):
-    if tag=="a" and self.active:
-     title=clean(" ".join(self.parts)); link=self.href
-     parsed=urllib.parse.urlparse(link)
-     if parsed.hostname and parsed.hostname.endswith("duckduckgo.com"):
-      target=urllib.parse.parse_qs(parsed.query).get("uddg",[""])[0]
-      if target: link=urllib.parse.unquote(target)
-     plat=platform_of(link)
-     if title and plat: self.results.append((title,link,plat,None,""))
-     self.active=False
-  lite=LiteParser(); lite.feed(html); out=lite.results
+ class AnchorParser(HTMLParser):
+  def __init__(self):
+   super().__init__(); self.results=[]; self.href=None; self.parts=[]
+  def handle_starttag(self,tag,attrs):
+   if tag=="a":
+    self.href=dict(attrs).get("href",""); self.parts=[]
+  def handle_data(self,data):
+   if self.href is not None: self.parts.append(data)
+  def handle_endtag(self,tag):
+   if tag=="a" and self.href is not None:
+    url=unwrap_search_url(self.href)
+    title=clean(" ".join(self.parts))
+    if url.startswith("http"):
+     self.results.append((title,url))
+    self.href=None; self.parts=[]
+ parser=AnchorParser(); parser.feed(html)
+ out=[]; seen=set()
+ for title,link in parser.results:
+  platform=platform_of(link)
+  if platform and link not in seen:
+   seen.add(link); out.append((title or "Instagram public search result",link,platform,None,"DuckDuckGo public search"))
  return out
 
 def main():
