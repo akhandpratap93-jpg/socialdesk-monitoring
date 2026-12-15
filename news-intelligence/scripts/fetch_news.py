@@ -158,7 +158,7 @@ def google_search(query):
   link=urllib.parse.unquote(link)
   if not link.startswith("http"): continue
   if platform_of(link)!="Instagram": continue
-  if not re.search(r"instagram\\.com/(p|reel|tv)/",link,re.I): continue
+  if not re.search(r"instagram\.com/(p|reel|tv)/",link,re.I): continue
   link=link.split("?")[0].rstrip("/")
   if link not in seen:
    seen.add(link); out.append((title,link,"Instagram",None,"Google public search result"))
