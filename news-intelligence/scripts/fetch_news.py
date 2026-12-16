@@ -9,37 +9,17 @@ NOW = datetime.now(timezone.utc)
 UA = "Mozilla/5.0 (compatible; SocialDeskIntelligence/2.0; public-source-monitoring)"
 TRACKS = [
  ("Education Ministry", [
-  '"Ministry of Education" India OR "Union Education Minister" OR "Pralhad Joshi" education',
-  '"Pralhad Joshi" "Education Minister" OR "शिक्षा मंत्री" प्रल्हाद जोशी',
-  '"Department of School Education and Literacy" OR "Department of Higher Education" India',
-  'site:pib.gov.in "Ministry of Education" OR "Department of Higher Education" OR "School Education"',
-  'site:ugc.gov.in/Notices UGC notice circular public notice university India',
-  'site:nta.ac.in/NoticeBoardArchive NTA public notice examination',
-  'site:cbse.gov.in/cbsenew/examination_circular CBSE examination circular 2026',
-  'site:aicte-india.org/bulletins-category/announcement AICTE announcement notice',
-  'site:ncert.nic.in NCERT notification circular textbook curriculum',
-  'site:kvsangathan.nic.in OR site:navodaya.gov.in notice recruitment circular',
-  'site:education.gov.in "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR "APAAR"',
-  'site:education.gov.in Ministry of Education India announcement OR notice OR scheme',
-  'UGC OR AICTE OR NTA India higher education university examination',
-  'CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE India central education',
-  '"Indian Institute of Technology" OR IIT OR "Indian Institute of Management" OR IIM OR "National Institute of Technology" OR NIT OR IISER OR IIIT OR "Central University" India education',
-  '"National Education Policy 2020" OR NEP 2020 OR "National Curriculum Framework" India',
-  '"PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR "PM eVIDYA" OR DIKSHA education',
-  'APAAR OR "Academic Bank of Credits" OR ABC ID OR SWAYAM OR ULLAS education India',
-  'CUET OR "UGC NET" OR "JEE Main" OR NTA examination India',
-  '"शिक्षा मंत्रालय" OR "धर्मेंद्र प्रधान" OR "उच्च शिक्षा विभाग" OR "स्कूल शिक्षा और साक्षरता विभाग"',
-  'सीबीएसई OR एनसीईआरटी OR यूजीसी OR एनटीए OR एआईसीटीई OR केंद्रीय विश्वविद्यालय शिक्षा'
- ]),
- ("Pralhad Joshi", ['"Pralhad Joshi" India','"प्रल्हाद जोशी" OR "प्रह्लाद जोशी"']),
- ("ISRO", ['ISRO India space research','इसरो भारत अंतरिक्ष']),
- ("Bullet Train", ['"Mumbai Ahmedabad High Speed Rail" OR NHSRCL OR "bullet train" India','"बुलेट ट्रेन" भारत NHSRCL'])
+  '"Pralhad Joshi" OR "प्रहलाद जोशी" OR शिक्षा OR स्कूल OR School OR Education OR NCERT OR NTA OR IIT OR छात्र OR Student OR "शिक्षा मंत्रालय" OR "Education Ministry" OR "Higher Education" OR "उच्च शिक्षा" OR "नई शिक्षा नीति" OR "New Education Policy" OR "NEET UG" OR "Prahlad Joshi"',
+  'UGC OR AICTE OR CBSE OR IISER OR NIT OR IIIT OR IISc OR "Central University" OR "Department of Higher Education" OR "Department of School Education and Literacy"',
+  'केंद्रीय विश्वविद्यालय OR "उच्च शिक्षा विभाग" OR "स्कूल शिक्षा और साक्षरता विभाग" OR "राष्ट्रीय परीक्षा एजेंसी" OR "केंद्रीय विद्यालय" OR "नवोदय विद्यालय"',
+  '"NEP 2020" OR "NEET UG" OR "JEE Main" OR CUET OR "UGC NET" OR "NTA Exam" OR "Exam Paper Leak"',
+  'site:instagram.com/p "Ministry of Education" OR UGC OR AICTE OR CBSE OR NCERT OR "Pralhad Joshi"',
+  'site:instagram.com/reel "Ministry of Education" OR UGC OR AICTE OR CBSE OR NCERT OR "Pralhad Joshi"',
+  'site:instagram.com/eduminofindia OR site:instagram.com/ugc_india OR site:instagram.com/aicte_india OR site:instagram.com/ncertindia'
+ ])
 ]
 SOCIAL_TERMS = {
- "Education Ministry": '"Ministry of Education" OR "EduMinOfIndia" OR "Pralhad Joshi" education OR "Education Minister" OR UGC OR AICTE OR NTA OR CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE OR "NEP 2020" OR "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR "शिक्षा मंत्रालय" OR "शिक्षा मंत्री" OR "प्रल्हाद जोशी"',
- "Pralhad Joshi": '"Pralhad Joshi" OR "JoshiPralhad" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"',
- "ISRO": 'ISRO OR "Indian Space Research Organisation" OR "इसरो"',
- "Bullet Train": '"bullet train" OR NHSRCL OR "Mumbai Ahmedabad High Speed Rail" OR "बुलेट ट्रेन"'
+ "Education Ministry": '"Pralhad Joshi" OR "प्रहलाद जोशी" OR शिक्षा OR स्कूल OR School OR Education OR NCERT OR NTA OR IIT OR छात्र OR Student OR "शिक्षा मंत्रालय" OR "Education Ministry" OR "Higher Education" OR "उच्च शिक्षा" OR "नई शिक्षा नीति" OR "New Education Policy" OR "NEET UG" OR "Prahlad Joshi" OR UGC OR AICTE OR CBSE OR IISER OR NIT OR IIIT OR IISc OR "Central University" OR "Department of Higher Education" OR "Department of School Education and Literacy" OR "केंद्रीय विश्वविद्यालय" OR "उच्च शिक्षा विभाग" OR "स्कूल शिक्षा और साक्षरता विभाग" OR "राष्ट्रीय परीक्षा एजेंसी" OR "केंद्रीय विद्यालय" OR "नवोदय विद्यालय" OR "NEP 2020" OR "JEE Main" OR CUET OR "UGC NET" OR "NTA Exam" OR "Exam Paper Leak"',
 }
 SOCIAL_SITES = {
  "YouTube": '(site:youtube.com/watch OR site:youtube.com/shorts OR site:youtu.be)',
@@ -48,20 +28,15 @@ SOCIAL_SITES = {
 }
 RULES = {
  "Education Ministry": [
-  "ministry of education","education ministry","union education minister","dharmendra pradhan",
-  "department of school education and literacy","department of higher education",
-  "शिक्षा मंत्रालय","धर्मेंद्र प्रधान","प्रल्हाद जोशी शिक्षा","pralhad joshi education","उच्च शिक्षा विभाग","स्कूल शिक्षा और साक्षरता विभाग",
-  "aicte","nta","cbse","ncert","kvs","nvs","nios","ncte","central university",
-  "indian institute of technology","indian institute of management","national institute of technology",
-  "indian institute of science education and research","indian institute of science","iiser","iiit","iit","iim","nit",
-  "national testing agency","national education policy","nep 2020","national curriculum framework",
-  "pm shri","samagra shiksha","nipun bharat","pm evidya","diksha","apaar",
-  "academic bank of credits","swayam","ullas","cuet","ugc net","jee main",
-  "सीबीएसई","एनसीईआरटी","यूजीसी","एनटीए","एआईसीटीई","केंद्रीय विश्वविद्यालय"
- ],
- "Pralhad Joshi": ["pralhad joshi","joshipralhad","प्रल्हाद जोशी","प्रह्लाद जोशी"],
- "ISRO": ["isro","indian space research organisation","indian space research organization","इसरो"],
- "Bullet Train": ["bullet train","high speed rail","high-speed rail","nhsrcl","mumbai-ahmedabad","mumbai ahmedabad","बुलेट ट्रेन"]
+  "pralhad joshi","prahlad joshi","प्रहलाद जोशी","शिक्षा","स्कूल","school","education",
+  "ncert","nta","iit","छात्र","student","शिक्षा मंत्रालय","education ministry",
+  "higher education","उच्च शिक्षा","नई शिक्षा नीति","new education policy","neet ug",
+  "ugc","aicte","cbse","iiser","nit","iiit","iisc","central university",
+  "department of higher education","department of school education and literacy",
+  "केंद्रीय विश्वविद्यालय","उच्च शिक्षा विभाग","स्कूल शिक्षा और साक्षरता विभाग",
+  "राष्ट्रीय परीक्षा एजेंसी","केंद्रीय विद्यालय","नवोदय विद्यालय","nep 2020",
+  "jee main","cuet","ugc net","nta exam","exam paper leak"
+ ]
 }
 HOSTS = {
  "youtube.com":"YouTube","m.youtube.com":"YouTube","youtu.be":"YouTube",
@@ -107,6 +82,10 @@ def add_item(items,seen,category,title,link,source,pub,platform,extra_text=''):
  if platform not in ("News","Instagram"): return
  hay=(title+" "+source+" "+(extra_text or "")).lower()
  if not any(keyword_match(hay,k) for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Public Search" in (source or "")): return
+ # A Joshi-name match alone is not sufficient: require an education-related context.
+ if re.search(r"pralhad joshi|prahlad joshi|प्रहलाद जोशी|प्रल्हाद जोशी|प्रह्लाद जोशी",hay,re.I):
+  education_context = ["शिक्षा","education","school","ncert","nta","iit","student","छात्र","ugc","aicte","cbse","iiser","nit","iiit","iisc","central university","higher education","उच्च शिक्षा","शिक्षा मंत्रालय","neet","jee","cuet","ugc net","nep 2020","exam"]
+  if not any(k in hay for k in education_context): return
  if platform=="YouTube" and re.search(r"youtube\.com/(channel|@|user|c)/",link,re.I): return
  if platform=="Facebook" and not re.search(r"facebook\.com/(.+/)?(posts|videos|permalink\.php|reel|photo)",link,re.I): return
  if platform=="Instagram" and not re.search(r"instagram\.com/(p|reel|tv)/",link,re.I): return
@@ -291,22 +270,15 @@ def main():
    except Exception as e: errors.append(category+": news: "+str(e)[:160])
  # Standard Google Search (google.com/search), using public indexed pages only.
  # No login, cookies, API key, or account connection. This is deliberately not Google News RSS.
- for category,_ in TRACKS[:2]:
-  if instagram_only and category not in ("Education Ministry","Pralhad Joshi"): continue
+ for category,_ in TRACKS:
+  if instagram_only and category != "Education Ministry": continue
   social_queries=[SOCIAL_TERMS[category]]
   if category=="Education Ministry":
    social_queries += [
-    '"Pralhad Joshi" OR "PralhadJoshi" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"',
-    '"Ministry of Education" OR "EduMinOfIndia" OR "शिक्षा मंत्रालय" OR "शिक्षा मंत्री" OR "धर्मेंद्र प्रधान"',
-    'site:instagram.com/eduminofindia/p OR site:instagram.com/educationministry/p OR site:instagram.com/dharmendrapradhan/p',
-    'site:instagram.com/ugc_india/p OR site:instagram.com/aicte_india/p OR site:instagram.com/ncertindia/p',
-    'UGC OR AICTE OR NTA OR CBSE OR NCERT OR KVS OR NVS OR NIOS OR NCTE',
-    '"NEP 2020" OR "PM SHRI" OR "Samagra Shiksha" OR "NIPUN Bharat" OR APAAR OR DIKSHA',
-    'CUET OR "UGC NET" OR "JEE Main" OR "NEET UG"'
+    'site:instagram.com/eduminofindia/p OR site:instagram.com/ugc_india/p OR site:instagram.com/aicte_india/p OR site:instagram.com/ncertindia/p',
+    'site:instagram.com/p "Pralhad Joshi" OR "प्रहलाद जोशी" शिक्षा OR Education OR UGC OR AICTE OR CBSE OR NCERT',
+    'site:instagram.com/reel "Pralhad Joshi" OR "प्रहलाद जोशी" शिक्षा OR Education OR UGC OR AICTE OR CBSE OR NCERT'
    ]
-  if category=="Pralhad Joshi":
-   social_queries += ['"Pralhad Joshi" OR "PralhadJoshi" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी"']
-   social_queries += ['site:instagram.com/pralhadjoshi/p OR site:instagram.com/pralhadjoshi/reel OR "Pralhad Joshi" Instagram']
   platforms=[("Instagram",SOCIAL_SITES["Instagram"])]
   for platform,site in platforms:
    for term in social_queries:
@@ -333,7 +305,7 @@ def main():
  # Preserve previous verified/manual statuses and records; do not retain old X/other platforms.
  for x in old.get("items",[]):
   plat=x.get("platform") or platform_of(x.get("url","")) or "News"
-  if plat not in ("News","Instagram") or x.get("category") not in ("Education Ministry","Pralhad Joshi"): continue
+  if plat not in ("News","Instagram") or x.get("category") != "Education Ministry": continue
   url=x.get("url","")
   key=hashlib.sha256(url.split("?")[0].rstrip("/").encode()).hexdigest() if url else x.get("id")
   if key and key not in seen:
@@ -341,7 +313,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"anonymous-public-rss-bing-google-ddg-pib-v14-instagram-permalink","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"approved-central-education-keywords-instagram-public-search-v15","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
