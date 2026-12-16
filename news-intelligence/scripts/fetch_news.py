@@ -9,7 +9,7 @@ NOW = datetime.now(timezone.utc)
 UA = "Mozilla/5.0 (compatible; SocialDeskIntelligence/2.0; public-source-monitoring)"
 TRACKS = [
  ("Education Ministry", [
-  '"Pralhad Joshi" OR "प्रहलाद जोशी" OR शिक्षा OR स्कूल OR School OR Education OR NCERT OR NTA OR IIT OR छात्र OR Student OR "शिक्षा मंत्रालय" OR "Education Ministry" OR "Higher Education" OR "उच्च शिक्षा" OR "नई शिक्षा नीति" OR "New Education Policy" OR "NEET UG" OR "Prahlad Joshi"',
+  '"Pralhad Joshi" OR "Prahlad Joshi" OR "प्रहलाद जोशी" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी" OR JoshiPralhad OR PralhadJoshiOfc OR शिक्षा OR स्कूल OR School OR Education OR NCERT OR NTA OR IIT OR छात्र OR Student OR "शिक्षा मंत्रालय" OR "Education Ministry" OR "Higher Education" OR "उच्च शिक्षा" OR "नई शिक्षा नीति" OR "New Education Policy" OR "NEET UG" OR "Prahlad Joshi"',
   'UGC OR AICTE OR CBSE OR IISER OR NIT OR IIIT OR IISc OR "Central University" OR "Department of Higher Education" OR "Department of School Education and Literacy"',
   'केंद्रीय विश्वविद्यालय OR "उच्च शिक्षा विभाग" OR "स्कूल शिक्षा और साक्षरता विभाग" OR "राष्ट्रीय परीक्षा एजेंसी" OR "केंद्रीय विद्यालय" OR "नवोदय विद्यालय"',
   '"NEP 2020" OR "NEET UG" OR "JEE Main" OR CUET OR "UGC NET" OR "NTA Exam" OR "Exam Paper Leak"',
@@ -19,16 +19,17 @@ TRACKS = [
  ])
 ]
 SOCIAL_TERMS = {
- "Education Ministry": '"Pralhad Joshi" OR "प्रहलाद जोशी" OR शिक्षा OR स्कूल OR School OR Education OR NCERT OR NTA OR IIT OR छात्र OR Student OR "शिक्षा मंत्रालय" OR "Education Ministry" OR "Higher Education" OR "उच्च शिक्षा" OR "नई शिक्षा नीति" OR "New Education Policy" OR "NEET UG" OR "Prahlad Joshi" OR UGC OR AICTE OR CBSE OR IISER OR NIT OR IIIT OR IISc OR "Central University" OR "Department of Higher Education" OR "Department of School Education and Literacy" OR "केंद्रीय विश्वविद्यालय" OR "उच्च शिक्षा विभाग" OR "स्कूल शिक्षा और साक्षरता विभाग" OR "राष्ट्रीय परीक्षा एजेंसी" OR "केंद्रीय विद्यालय" OR "नवोदय विद्यालय" OR "NEP 2020" OR "JEE Main" OR CUET OR "UGC NET" OR "NTA Exam" OR "Exam Paper Leak"',
+ "Education Ministry": '"Pralhad Joshi" OR "Prahlad Joshi" OR "प्रहलाद जोशी" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी" OR JoshiPralhad OR PralhadJoshiOfc OR शिक्षा OR स्कूल OR School OR Education OR NCERT OR NTA OR IIT OR छात्र OR Student OR "शिक्षा मंत्रालय" OR "Education Ministry" OR "Higher Education" OR "उच्च शिक्षा" OR "नई शिक्षा नीति" OR "New Education Policy" OR "NEET UG" OR "Prahlad Joshi" OR UGC OR AICTE OR CBSE OR IISER OR NIT OR IIIT OR IISc OR "Central University" OR "Department of Higher Education" OR "Department of School Education and Literacy" OR "केंद्रीय विश्वविद्यालय" OR "उच्च शिक्षा विभाग" OR "स्कूल शिक्षा और साक्षरता विभाग" OR "राष्ट्रीय परीक्षा एजेंसी" OR "केंद्रीय विद्यालय" OR "नवोदय विद्यालय" OR "NEP 2020" OR "JEE Main" OR CUET OR "UGC NET" OR "NTA Exam" OR "Exam Paper Leak"',
 }
 SOCIAL_SITES = {
  "YouTube": '(site:youtube.com/watch OR site:youtube.com/shorts OR site:youtu.be)',
  "Facebook": '(site:facebook.com/posts OR site:facebook.com/videos OR site:facebook.com/permalink.php OR site:facebook.com/reel OR site:facebook.com/photo)',
- "Instagram": '(site:instagram.com/p OR site:instagram.com/reel)'
+ "Instagram": '(site:instagram.com/p OR site:instagram.com/reel)',
+ "X": '(site:x.com OR site:twitter.com)'
 }
 RULES = {
  "Education Ministry": [
-  "pralhad joshi","prahlad joshi","प्रहलाद जोशी","शिक्षा","स्कूल","school","education",
+  "pralhad joshi","prahlad joshi","प्रहलाद जोशी","प्रल्हाद जोशी","प्रह्लाद जोशी","joshipralhad","pralhadjoshiofc","शिक्षा","स्कूल","school","education",
   "ncert","nta","iit","छात्र","student","शिक्षा मंत्रालय","education ministry",
   "higher education","उच्च शिक्षा","नई शिक्षा नीति","new education policy","neet ug",
   "ugc","aicte","cbse","iiser","nit","iiit","iisc","central university",
@@ -64,6 +65,7 @@ def platform_of(url):
   if host=="youtube.com" or host.endswith(".youtube.com") or host=="youtu.be": return "YouTube"
   if host=="facebook.com" or host.endswith(".facebook.com"): return "Facebook"
   if host=="instagram.com" or host.endswith(".instagram.com"): return "Instagram"
+  if host=="x.com" or host.endswith(".x.com") or host=="twitter.com" or host.endswith(".twitter.com"): return "X"
   return HOSTS.get(host)
  except Exception: return None
 def resolve_url(url):
@@ -79,13 +81,12 @@ def keyword_match(hay, keyword):
 def add_item(items,seen,category,title,link,source,pub,platform,extra_text=''):
  if not title or not link: return
  if pub and pub < NOW-timedelta(days=30): return
- if platform not in ("News","Instagram"): return
+ if platform not in ("News","Instagram","X"): return
  hay=(title+" "+source+" "+(extra_text or "")).lower()
  if not any(keyword_match(hay,k) for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Public Search" in (source or "")): return
- # A Joshi-name match alone is not sufficient: require an education-related context.
- if re.search(r"pralhad joshi|prahlad joshi|प्रहलाद जोशी|प्रल्हाद जोशी|प्रह्लाद जोशी",hay,re.I):
-  education_context = ["शिक्षा","education","school","ncert","nta","iit","student","छात्र","ugc","aicte","cbse","iiser","nit","iiit","iisc","central university","higher education","उच्च शिक्षा","शिक्षा मंत्रालय","neet","jee","cuet","ugc net","nep 2020","exam"]
-  if not any(k in hay for k in education_context): return
+ # Capture every publicly indexed post mentioning Pralhad Joshi, even when unrelated to education.
+ if re.search(r"pralhad joshi|prahlad joshi|प्रहलाद जोशी|प्रल्हाद जोशी|प्रह्लाद जोशी|joshipralhad|pralhadjoshiofc",hay,re.I):
+  category = "Pralhad Joshi"
  if platform=="YouTube" and re.search(r"youtube\.com/(channel|@|user|c)/",link,re.I): return
  if platform=="Facebook" and not re.search(r"facebook\.com/(.+/)?(posts|videos|permalink\.php|reel|photo)",link,re.I): return
  if platform=="Instagram" and not re.search(r"instagram\.com/(p|reel|tv)/",link,re.I): return
@@ -274,12 +275,14 @@ def main():
   if instagram_only and category != "Education Ministry": continue
   social_queries=[SOCIAL_TERMS[category]]
   if category=="Education Ministry":
+   social_queries += ['"Pralhad Joshi" OR "Prahlad Joshi" OR "प्रहलाद जोशी" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी" OR @JoshiPralhad OR @PralhadJoshiOfc OR JoshiPralhad']
+  if category=="Education Ministry":
    social_queries += [
     'site:instagram.com/eduminofindia/p OR site:instagram.com/ugc_india/p OR site:instagram.com/aicte_india/p OR site:instagram.com/ncertindia/p',
     'site:instagram.com/p "Pralhad Joshi" OR "प्रहलाद जोशी" शिक्षा OR Education OR UGC OR AICTE OR CBSE OR NCERT',
     'site:instagram.com/reel "Pralhad Joshi" OR "प्रहलाद जोशी" शिक्षा OR Education OR UGC OR AICTE OR CBSE OR NCERT'
    ]
-  platforms=[("Instagram",SOCIAL_SITES["Instagram"])]
+  platforms=[("X",SOCIAL_SITES["X"]),("Instagram",SOCIAL_SITES["Instagram"])]
   for platform,site in platforms:
    for term in social_queries:
     configured+=1
@@ -313,7 +316,7 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"approved-central-education-keywords-instagram-public-search-v15","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
+ payload={"last_updated":NOW.isoformat(),"items":items,"collector":"approved-central-education-and-all-pralhad-joshi-public-search-v16","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
