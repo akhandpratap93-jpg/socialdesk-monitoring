@@ -88,11 +88,36 @@ function lcPlatform(u){try{const h=new URL(u).hostname.toLowerCase();if(h.includ
 function lcSaved(){try{return JSON.parse(localStorage.getItem(LC_KEY)||'[]')}catch{return []}}
 function lcStore(a){localStorage.setItem(LC_KEY,JSON.stringify(a))}
 function lcRender(){const a=lcSaved();document.getElementById('lcNew').textContent=lcNew;document.getElementById('lcDup').textContent=lcDup;document.getElementById('lcTotal').textContent=a.length;document.getElementById('lcList').innerHTML=a.slice(-20).reverse().map(x=>'<div class="lc-row"><a href="'+escapeHtml(x.link)+'" target="_blank" rel="noopener">'+escapeHtml(x.link)+'</a><span>'+escapeHtml(x.platform)+'</span></div>').join('')}
-document.getElementById('lcAdd').addEventListener('click',()=>{
+async function lcExtractCaption(link){
+ const platform=lcPlatform(link);
+ const readEmbed=async(url)=>{
+  const r=await fetch(url,{headers:{'Accept':'application/json,text/html'}});
+  if(!r.ok)throw new Error('Embed lookup unavailable');
+  const j=await r.json();
+  if(j.html){const doc=new DOMParser().parseFromString(j.html,'text/html');const b=doc.querySelector('blockquote');const t=(b?.textContent||'').trim();if(t)return t}
+  return '';
+ };
+ if(platform==='X'){
+  try{const t=await readEmbed('https://publish.twitter.com/oembed?omit_script=true&url='+encodeURIComponent(link));if(t)return t}catch(e){}
+ }
+ if(platform==='Instagram'){
+  try{const t=await readEmbed('https://www.instagram.com/api/v1/oembed/?url='+encodeURIComponent(link));if(t)return t}catch(e){}
+ }
+ // Public-page metadata fallback. Some platforms block anonymous access.
+ try{
+  const proxy='https://api.allorigins.win/raw?url='+encodeURIComponent(link);
+  const r=await fetch(proxy);if(!r.ok)throw new Error('Metadata lookup unavailable');
+  const html=await r.text();const doc=new DOMParser().parseFromString(html,'text/html');
+  const meta=doc.querySelector('meta[property="og:description"],meta[name="description"],meta[property="og:title"]');
+  return (meta?.getAttribute('content')||'').trim();
+ }catch(e){return ''}
+}
+document.getElementById('lcAdd').addEventListener('click',async()=>{
  const msg=document.getElementById('lcMessage');
+ const btn=document.getElementById('lcAdd');
  try{
   const raw=document.getElementById('lcInput').value;
-  const urls=[...new Set(raw.split(/[ \t\r\n]+/).map(s=>s.trim()).filter(s=>/^https?:\/\//i.test(s)))];
+  const urls=[...new Set(raw.split(/[ \\t\\r\\n]+/).map(s=>s.trim()).filter(s=>/^https?:\\/\\//i.test(s)))];
   if(!urls.length){msg.textContent='Please paste at least one valid http/https link.';return}
   const saved=lcSaved();
   const feedRows=Array.isArray(rows)?rows:[];
@@ -102,23 +127,32 @@ document.getElementById('lcAdd').addEventListener('click',()=>{
    const key=lcNormalize(link);
    if(!key||known.has(key)){skipped++;continue}
    known.add(key);
-   fresh.push({date:new Date().toISOString(),platform:lcPlatform(link),link,caption:'',briefing:'',status:'Review Required'});
+   fresh.push({date:new Date().toISOString(),platform:lcPlatform(link),link,caption:'',briefing:'',status:'Manual Review Required'});
   }
   lcDup+=skipped;
   if(!fresh.length){msg.textContent='All pasted links were duplicates. Nothing new was sent.';lcRender();return}
+  btn.disabled=true;
+  for(let i=0;i<fresh.length;i++){
+   msg.textContent='Reading post caption '+(i+1)+' of '+fresh.length+'…';
+   const caption=await lcExtractCaption(fresh[i].link);
+   if(caption){
+    fresh[i].caption=caption;
+    fresh[i].status='Caption Added - Review';
+   }
+  }
   let frame=document.getElementById('lcSheetFrame');
   if(!frame){frame=document.createElement('iframe');frame.name='lcSheetFrame';frame.id='lcSheetFrame';frame.style.display='none';document.body.appendChild(frame)}
   const form=document.createElement('form');
-  form.method='POST';form.action=SHEET_WEB_APP_URL;form.target='lcSheetFrame';
-  form.style.display='none';
+  form.method='POST';form.action=SHEET_WEB_APP_URL;form.target='lcSheetFrame';form.style.display='none';
   const field=document.createElement('input');
   field.type='hidden';field.name='payload';field.value=JSON.stringify({rows:fresh});
   form.appendChild(field);document.body.appendChild(form);
   msg.textContent='Sending '+fresh.length+' link(s) to Google Sheet…';
   form.submit();
-  setTimeout(()=>{form.remove();lcStore([...saved,...fresh]);lcNew+=fresh.length;msg.textContent='Form submitted to Google Apps Script. Please verify Sheet1; duplicate(s) skipped: '+skipped+'.';document.getElementById('lcInput').value='';lcRender()},1200);
+  setTimeout(()=>{form.remove();lcStore([...saved,...fresh]);lcNew+=fresh.length;const got=fresh.filter(x=>x.caption).length;msg.textContent='Submitted '+fresh.length+' link(s). Caption found: '+got+'; manual review needed: '+(fresh.length-got)+'; duplicates skipped: '+skipped+'. Please verify Sheet1.';document.getElementById('lcInput').value='';lcRender();btn.disabled=false},1400);
  }catch(err){
   msg.textContent='Collector error: '+(err&&err.message?err.message:String(err));
+  btn.disabled=false;
  }
 });
 document.getElementById('lcExport').addEventListener('click',()=>{const a=lcSaved();const csv=[['Date','Platform','Link','Caption','Hindi Briefing','Status'],...a.map(x=>[x.date,x.platform,x.link,x.caption,x.briefing,x.status])].map(r=>r.map(v=>'"'+String(v??'').split('"').join('""')+'"').join(',')).join(String.fromCharCode(13,10));const blob=new Blob([String.fromCharCode(65279)+csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),el=document.createElement('a');el.href=url;el.download='SocialDesk-Link-Collector.csv';el.click();URL.revokeObjectURL(url)});
