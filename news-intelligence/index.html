@@ -117,7 +117,7 @@ document.getElementById('lcAdd').addEventListener('click',async()=>{
  const btn=document.getElementById('lcAdd');
  try{
   const raw=document.getElementById('lcInput').value;
-  const urls=[...new Set(raw.split(/\\s+/).map(s=>s.trim()).filter(s=>/^https?:\\/\\//i.test(s)))];
+    const urls=[...new Set(raw.split(/\s+/).map(s=>s.trim()).filter(s=>s.toLowerCase().startsWith('https://')||s.toLowerCase().startsWith('http://')))];
   if(!urls.length){msg.textContent='Please paste at least one valid http/https link.';return}
   const saved=lcSaved();
   const feedRows=Array.isArray(rows)?rows:[];
