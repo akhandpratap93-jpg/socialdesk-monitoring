@@ -21,13 +21,25 @@ button,.btn{border:1px solid var(--line);background:#fff;border-radius:8px;paddi
 @media(max-width:1000px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.healthgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){header{align-items:flex-start}.headright{display:none}.cards{grid-template-columns:1fr 1fr}.item{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.healthgrid{grid-template-columns:1fr}}
+
+.linkcollector{background:#fff;border:1px solid var(--line);border-radius:12px;margin:18px 0;padding:17px}.linkcollector h3{margin:0 0 6px;font-size:15px}.linkcollector p{color:var(--muted);font-size:12px;margin:0 0 12px}.linkcollector textarea{width:100%;min-height:92px;border:1px solid var(--line);border-radius:8px;padding:11px;font:12px/1.5 inherit;resize:vertical}.lc-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.lc-stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--muted)}.lc-stats b{color:var(--ink)}.lc-msg{font-size:12px;margin-top:9px;white-space:pre-wrap}.lc-list{max-height:220px;overflow:auto;margin-top:10px;font-size:11px}.lc-row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}.lc-row a{color:var(--blue)}
 </style>
 </head>
 <body>
 <header><div class="brand"><div class="mark">S</div><div><h1>SocialDesk Intelligence</h1><p>News &amp; Social Media Intelligence Dashboard</p></div></div><div class="headright">PUBLIC SOURCE MONITORING<br><span id="today">—</span></div></header>
 <main>
 <div class="notice"><b>Coverage notice:</b> News articles and publicly indexed Instagram posts are collected from public search results. Login-only and private content is not collected; coverage depends on public indexing. Every item remains <b>Review Required</b> until a human verifies the original source and context.</div>
-<div class="toolbar"><h2>Monitoring overview</h2><div class="actions"><button onclick="loadData()">↻ Refresh feed</button><a class="btn" href="data/news.json" target="_blank" rel="noopener">View data JSON</a></div></div>
+
+<section class="linkcollector" aria-labelledby="lcTitle">
+ <h3 id="lcTitle">Link Collector · Duplicate-safe</h3>
+ <p>Paste one or multiple X, Instagram, Facebook, YouTube or news links (one per line). Already-seen links in the current news feed or this browser's saved collector list will be skipped.</p>
+ <textarea id="lcInput" placeholder="Paste links here — one per line"></textarea>
+ <div class="lc-actions"><button class="primary" id="lcAdd" type="button">Add new links</button><button id="lcExport" type="button">Export Excel CSV</button><button id="lcClear" type="button">Clear input</button></div>
+ <div class="lc-stats"><span>New this session: <b id="lcNew">0</b></span><span>Duplicates skipped: <b id="lcDup">0</b></span><span>Saved links: <b id="lcTotal">0</b></span></div>
+ <div class="lc-msg" id="lcMessage" aria-live="polite">Saved locally in this browser. Export CSV to open in Excel.</div>
+ <div class="lc-list" id="lcList"></div>
+</section>
+\n<div class="toolbar"><h2>Monitoring overview</h2><div class="actions"><button onclick="loadData()">↻ Refresh feed</button><a class="btn" href="data/news.json" target="_blank" rel="noopener">View data JSON</a></div></div>
 <section class="cards">
 <div class="stat"><div class="k">Total captured</div><div class="v" id="total">—</div><small>Current retained feed</small></div>
 <div class="stat"><div class="k">Review required</div><div class="v" id="review">—</div><small>Human verification pending</small></div>
