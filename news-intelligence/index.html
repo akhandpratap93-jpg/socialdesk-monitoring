@@ -89,20 +89,35 @@ function lcSaved(){try{return JSON.parse(localStorage.getItem(LC_KEY)||'[]')}cat
 function lcStore(a){localStorage.setItem(LC_KEY,JSON.stringify(a))}
 function lcRender(){const a=lcSaved();document.getElementById('lcNew').textContent=lcNew;document.getElementById('lcDup').textContent=lcDup;document.getElementById('lcTotal').textContent=a.length;document.getElementById('lcList').innerHTML=a.slice(-20).reverse().map(x=>'<div class="lc-row"><a href="'+escapeHtml(x.link)+'" target="_blank" rel="noopener">'+escapeHtml(x.link)+'</a><span>'+escapeHtml(x.platform)+'</span></div>').join('')}
 document.getElementById('lcAdd').addEventListener('click',async()=>{
- const msg=document.getElementById('lcMessage'),raw=document.getElementById('lcInput').value;
- const urls=[...new Set(raw.split(/[ \t\r\n]+/).map(s=>s.trim()).filter(s=>s.startsWith('https://')||s.startsWith('http://')))];
- if(!urls.length){msg.textContent='Please paste at least one valid http/https link.';return}
- const saved=lcSaved(),known=new Set([...saved.map(x=>lcNormalize(x.link)),...rows.map(x=>lcNormalize(x.url||''))]);
- const fresh=[];let skipped=0;
- for(const link of urls){const key=lcNormalize(link);if(known.has(key)){skipped++;continue}known.add(key);fresh.push({date:new Date().toISOString(),platform:lcPlatform(link),link,caption:'',briefing:'',status:'Review Required'})}
- lcDup+=skipped;
- if(!fresh.length){msg.textContent='All pasted links were duplicates. Nothing new was submitted.';lcRender();return}
+ const msg=document.getElementById('lcMessage');
  try{
-   await fetch(SHEET_WEB_APP_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({rows:fresh})});
-   lcStore([...saved,...fresh]);lcNew+=fresh.length;
-   msg.textContent=fresh.length+' link(s) submitted to the Google Sheet endpoint. Duplicate(s) skipped: '+skipped+'. Please check Sheet1; the browser cannot read the Apps Script response.';
-   document.getElementById('lcInput').value='';
- }catch(err){msg.textContent='Could not send links to Google Sheet. Please retry. '+err.message}
+  const raw=document.getElementById('lcInput').value;
+  const urls=[...new Set(raw.split(/[ \\t\\r\\n]+/).map(s=>s.trim()).filter(s=>/^https?:\\/\\//i.test(s)))];
+  if(!urls.length){msg.textContent='Please paste at least one valid http/https link.';return}
+  const saved=lcSaved();
+  const feedRows=Array.isArray(rows)?rows:[];
+  const known=new Set([...saved.map(x=>lcNormalize(x.link)),...feedRows.map(x=>lcNormalize(x.url||''))]);
+  const fresh=[];let skipped=0;
+  for(const link of urls){
+   const key=lcNormalize(link);
+   if(!key||known.has(key)){skipped++;continue}
+   known.add(key);
+   fresh.push({date:new Date().toISOString(),platform:lcPlatform(link),link,caption:'',briefing:'',status:'Review Required'});
+  }
+  lcDup+=skipped;
+  if(!fresh.length){msg.textContent='All pasted links were duplicates. Nothing new was sent.';lcRender();return}
+  msg.textContent='Sending '+fresh.length+' link(s) to Google Sheet…';
+  await fetch(SHEET_WEB_APP_URL+'?source=socialdesk_portal&ts='+Date.now(),{
+   method:'POST',mode:'no-cors',cache:'no-store',
+   headers:{'Content-Type':'text/plain;charset=utf-8'},
+   body:JSON.stringify({rows:fresh})
+  });
+  lcStore([...saved,...fresh]);lcNew+=fresh.length;
+  msg.textContent='Request sent for '+fresh.length+' link(s). Google Apps Script response is blocked by browser security, so check Sheet1 to confirm. Duplicates skipped: '+skipped+'.';
+  document.getElementById('lcInput').value='';
+ }catch(err){
+  msg.textContent='Collector error before or during sending: '+(err&&err.message?err.message:String(err));
+ }
  lcRender();
 });
 document.getElementById('lcExport').addEventListener('click',()=>{const a=lcSaved();const csv=[['Date','Platform','Link','Caption','Hindi Briefing','Status'],...a.map(x=>[x.date,x.platform,x.link,x.caption,x.briefing,x.status])].map(r=>r.map(v=>'"'+String(v??'').split('"').join('""')+'"').join(',')).join(String.fromCharCode(13,10));const blob=new Blob([String.fromCharCode(65279)+csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),el=document.createElement('a');el.href=url;el.download='SocialDesk-Link-Collector.csv';el.click();URL.revokeObjectURL(url)});
