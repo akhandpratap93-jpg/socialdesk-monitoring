@@ -134,7 +134,10 @@ document.getElementById('lcAdd').addEventListener('click',async()=>{
   btn.disabled=true;
   for(let i=0;i<fresh.length;i++){
    msg.textContent='Reading post caption '+(i+1)+' of '+fresh.length+'…';
-   const caption=await lcExtractCaption(fresh[i].link);
+   const caption=await Promise.race([
+    lcExtractCaption(fresh[i].link),
+    new Promise(resolve=>setTimeout(()=>resolve(''),4500))
+   ]);
    if(caption){
     fresh[i].caption=caption;
     fresh[i].status='Caption Added - Review';
