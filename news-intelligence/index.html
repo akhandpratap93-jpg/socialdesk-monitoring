@@ -88,6 +88,30 @@ function lcPlatform(u){try{const h=new URL(u).hostname.toLowerCase();if(h.includ
 function lcSaved(){try{return JSON.parse(localStorage.getItem(LC_KEY)||'[]')}catch{return []}}
 function lcStore(a){localStorage.setItem(LC_KEY,JSON.stringify(a))}
 function lcRender(){const a=lcSaved();document.getElementById('lcNew').textContent=lcNew;document.getElementById('lcDup').textContent=lcDup;document.getElementById('lcTotal').textContent=a.length;document.getElementById('lcList').innerHTML=a.slice(-20).reverse().map(x=>'<div class="lc-row"><a href="'+escapeHtml(x.link)+'" target="_blank" rel="noopener">'+escapeHtml(x.link)+'</a><span>'+escapeHtml(x.platform)+'</span></div>').join('')}
+async function lcInstagramCaption(link){
+ try{
+  const proxy='https://api.allorigins.win/raw?url='+encodeURIComponent(link);
+  const response=await Promise.race([fetch(proxy),new Promise((_,reject)=>setTimeout(()=>reject(new Error('timeout')),7000))]);
+  if(!response.ok) return '';
+  const html=await response.text();
+  const doc=new DOMParser().parseFromString(html,'text/html');
+  const meta=doc.querySelector('meta[property="og:description"],meta[name="description"]');
+  let caption=(meta?.getAttribute('content')||'').trim();
+  caption=caption.replace(/^\d+ likes,?\s*\d+ comments?\s*[-–:]?\s*/i,'').trim();
+  return caption;
+ }catch(e){return ''}
+}
+function lcSendCaptionUpdate(item){
+ const frame=document.getElementById('lcSheetFrame');
+ const form=document.createElement('form');
+ form.method='POST';form.action=SHEET_WEB_APP_URL;form.target=frame.name;
+ form.style.display='none';
+ const field=document.createElement('input');
+ field.type='hidden';field.name='payload';
+ field.value=JSON.stringify({rows:[{date:item.date,platform:item.platform,link:item.link,caption:item.caption,briefing:'',status:'Caption Added - Review'}]});
+ form.appendChild(field);document.body.appendChild(form);form.submit();
+ setTimeout(()=>form.remove(),1200);
+}
 document.getElementById('lcAdd').addEventListener('click',()=>{
  const msg=document.getElementById('lcMessage');
  try{
@@ -116,7 +140,8 @@ document.getElementById('lcAdd').addEventListener('click',()=>{
   form.appendChild(field);document.body.appendChild(form);
   msg.textContent='Sending '+fresh.length+' link(s) to Google Sheet…';
   form.submit();
-  setTimeout(()=>{form.remove();lcStore([...saved,...fresh]);lcNew+=fresh.length;msg.textContent='Form submitted to Google Apps Script. Please verify Sheet1; duplicate(s) skipped: '+skipped+'.';document.getElementById('lcInput').value='';lcRender()},1200);
+  setTimeout(()=>{form.remove();lcStore([...saved,...fresh]);lcNew+=fresh.length;msg.textContent='Links submitted. Instagram captions are being checked in the background; please verify Sheet1.';document.getElementById('lcInput').value='';lcRender()},1200);
+  fresh.filter(x=>x.platform==='Instagram').forEach(async item=>{const caption=await lcInstagramCaption(item.link);if(caption){item.caption=caption;item.status='Caption Added - Review';const current=lcSaved();const updated=current.map(x=>lcNormalize(x.link)===lcNormalize(item.link)?{...x,caption,status:item.status}:x);lcStore(updated);lcSendCaptionUpdate(item);lcRender();msg.textContent='Instagram caption found and sent to Google Sheet. Please review the caption.';}else{msg.textContent='Instagram link saved. Caption could not be read automatically; manual review required.';}});
  }catch(err){
   msg.textContent='Collector error: '+(err&&err.message?err.message:String(err));
  }
