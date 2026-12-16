@@ -7,6 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "news.json")
 NOW = datetime.now(timezone.utc)
 UA = "Mozilla/5.0 (compatible; SocialDeskIntelligence/2.0; public-source-monitoring)"
+SHEET_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwCJntk_0lG6qa8T12ofDePB8DzcZrkzBOi0z3AuwooW_ixUcmgjpIalMbN8uhUjnegmA/exec"
 TRACKS = [
  ("Education Ministry", [
   '"Pralhad Joshi" OR "Prahlad Joshi" OR "प्रहलाद जोशी" OR "प्रल्हाद जोशी" OR "प्रह्लाद जोशी" OR JoshiPralhad OR PralhadJoshiOfc OR शिक्षा OR स्कूल OR School OR Education OR NCERT OR NTA OR IIT OR छात्र OR Student OR "शिक्षा मंत्रालय" OR "Education Ministry" OR "Higher Education" OR "उच्च शिक्षा" OR "नई शिक्षा नीति" OR "New Education Policy" OR "NEET UG" OR "Prahlad Joshi"',
@@ -83,10 +84,11 @@ def add_item(items,seen,category,title,link,source,pub,platform,extra_text=''):
  if pub and pub < NOW-timedelta(days=30): return
  if platform not in ("News","Instagram","X"): return
  hay=(title+" "+source+" "+(extra_text or "")).lower()
- if not any(keyword_match(hay,k) for k in RULES[category]) and not (platform in ("YouTube","Facebook","Instagram") and "Public Search" in (source or "")): return
- # Capture every publicly indexed post mentioning Pralhad Joshi, even when unrelated to education.
- if re.search(r"pralhad joshi|prahlad joshi|प्रहलाद जोशी|प्रल्हाद जोशी|प्रह्लाद जोशी|joshipralhad|pralhadjoshiofc",hay,re.I):
+ joshi_match = re.search(r"pralhad joshi|prahlad joshi|प्रहलाद जोशी|प्रल्हाद जोशी|प्रह्लाद जोशी|joshipralhad|pralhadjoshiofc",hay,re.I)
+ if joshi_match:
   category = "Pralhad Joshi"
+ elif not any(keyword_match(hay,k) for k in RULES["Education Ministry"]) and not (platform in ("Instagram","X") and "Public Search" in (source or "")):
+  return
  if platform=="YouTube" and re.search(r"youtube\.com/(channel|@|user|c)/",link,re.I): return
  if platform=="Facebook" and not re.search(r"facebook\.com/(.+/)?(posts|videos|permalink\.php|reel|photo)",link,re.I): return
  if platform=="Instagram" and not re.search(r"instagram\.com/(p|reel|tv)/",link,re.I): return
@@ -308,7 +310,7 @@ def main():
  # Preserve previous verified/manual statuses and records; do not retain old X/other platforms.
  for x in old.get("items",[]):
   plat=x.get("platform") or platform_of(x.get("url","")) or "News"
-  if plat not in ("News","Instagram") or x.get("category") != "Education Ministry": continue
+  if plat not in ("News","Instagram","X") or x.get("category") not in ("Education Ministry","Pralhad Joshi"): continue
   url=x.get("url","")
   key=hashlib.sha256(url.split("?")[0].rstrip("/").encode()).hexdigest() if url else x.get("id")
   if key and key not in seen:
@@ -316,7 +318,33 @@ def main():
  items.sort(key=lambda x:x.get("published") or x.get("collected_at") or "",reverse=True)
  items=items[:600]
  os.makedirs(os.path.dirname(OUT),exist_ok=True)
- payload={"last_updated":NOW.isoformat(),"items":items,"collector":"approved-central-education-and-all-pralhad-joshi-public-search-v16","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
+  # Push newly discovered links to the existing Google Sheet web app.
+ # Failed rows remain queued and are retried on the next scheduled run.
+ synced_ids=set(old.get("sheet_synced_ids",[]))
+ pending_ids=set(old.get("sheet_pending_ids",[]))
+ pending_ids.update(x["id"] for x in items if x.get("id") and x["id"] not in synced_ids)
+ by_id={x.get("id"):x for x in items if x.get("id")}
+ pending_rows=[]
+ for item_id in sorted(pending_ids):
+  x=by_id.get(item_id)
+  if not x: continue
+  pending_rows.append({"date":x.get("published") or x.get("collected_at") or NOW.isoformat(),"platform":x.get("platform") or "News","link":x.get("url",""),"caption":x.get("title",""),"briefing":x.get("summary",""),"status":"Review Required"})
+ sheet_error=None
+ if pending_rows:
+  try:
+   form_data=urllib.parse.urlencode({"payload":json.dumps({"rows":pending_rows},ensure_ascii=False)}).encode("utf-8")
+   req=urllib.request.Request(SHEET_WEB_APP_URL,data=form_data,headers={"User-Agent":UA,"Content-Type":"application/x-www-form-urlencoded"},method="POST")
+   with urllib.request.urlopen(req,timeout=35) as response:
+    sheet_response=response.read().decode("utf-8","replace")
+    if response.status < 200 or response.status >= 300:
+     raise RuntimeError("Google Sheet returned HTTP "+str(response.status))
+   synced_ids.update(pending_ids)
+   pending_ids.clear()
+   print("Google Sheet sync: submitted",len(pending_rows),"new rows; HTTP",response.status)
+  except Exception as e:
+   sheet_error=str(e)[:240]
+   print("Google Sheet sync failed; rows queued for retry:",sheet_error)
+  payload={"last_updated":NOW.isoformat(),"items":items,"sheet_sync":{"status":"ok" if not sheet_error else "pending","rows_submitted":len(pending_rows) if not sheet_error else 0,"pending_rows":len(pending_ids),"error":sheet_error},"sheet_synced_ids":sorted(synced_ids)[-2000:],"sheet_pending_ids":sorted(pending_ids),"collector":"approved-central-education-and-all-pralhad-joshi-public-search-v17","feeds_succeeded":successes,"feeds_configured":configured,"errors":errors[:40],"status":"ok" if successes else "failed","note":"Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."}
  with open(OUT,"w",encoding="utf-8") as f: json.dump(payload,f,ensure_ascii=False,indent=2)
  print("Search feeds succeeded:",successes,"of",configured)
  print("Candidate items:",len(items))
