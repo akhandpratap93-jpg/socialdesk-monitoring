@@ -108,7 +108,7 @@ function lcSendCaptionUpdate(item){
  form.style.display='none';
  const field=document.createElement('input');
  field.type='hidden';field.name='payload';
- field.value=JSON.stringify({rows:[{date:item.date,platform:item.platform,link:item.link,caption:item.caption,briefing:'',status:'Caption Added - Review'}]});
+ field.value=JSON.stringify({rows:[{date:item.date,platform:item.platform,link:item.link,caption:item.caption,briefing:'',status:'Caption Added - Review',source:'portal_manual'}]});
  form.appendChild(field);document.body.appendChild(form);form.submit();
  setTimeout(()=>form.remove(),1200);
 }
@@ -120,13 +120,13 @@ document.getElementById('lcAdd').addEventListener('click',()=>{
   if(!urls.length){msg.textContent='Please paste at least one valid http/https link.';return}
   const saved=lcSaved();
   const feedRows=Array.isArray(rows)?rows:[];
-  const known=new Set([...saved.map(x=>lcNormalize(x.link)),...feedRows.map(x=>lcNormalize(x.url||''))]);
+  const known=new Set();
   const fresh=[];let skipped=0;
   for(const link of urls){
    const key=lcNormalize(link);
    if(!key||known.has(key)){skipped++;continue}
    known.add(key);
-   fresh.push({date:new Date().toISOString(),platform:lcPlatform(link),link,caption:'',briefing:'',status:'Review Required'});
+   fresh.push({date:new Date().toISOString(),platform:lcPlatform(link),link,caption:'',briefing:'',status:'Review Required',source:'portal_manual'});
   }
   lcDup+=skipped;
   if(!fresh.length){msg.textContent='All pasted links were duplicates. Nothing new was sent.';lcRender();return}
@@ -140,7 +140,7 @@ document.getElementById('lcAdd').addEventListener('click',()=>{
   form.appendChild(field);document.body.appendChild(form);
   msg.textContent='Sending '+fresh.length+' link(s) to Google Sheet…';
   form.submit();
-  setTimeout(()=>{form.remove();lcStore([...saved,...fresh]);lcNew+=fresh.length;msg.textContent='Links submitted. Instagram captions are being checked in the background; please verify Sheet1.';document.getElementById('lcInput').value='';lcRender()},1200);
+  setTimeout(()=>{form.remove();lcStore([...new Map([...saved,...fresh].map(x=>[lcNormalize(x.link),x])).values()]);lcNew+=fresh.length;msg.textContent='Links sent, not yet confirmed by Google Sheet. Verify Sheet1; you may resend missing links.';document.getElementById('lcInput').value='';lcRender()},1200);
   fresh.filter(x=>x.platform==='Instagram').forEach(async item=>{const caption=await lcInstagramCaption(item.link);if(caption){item.caption=caption;item.status='Caption Added - Review';const current=lcSaved();const updated=current.map(x=>lcNormalize(x.link)===lcNormalize(item.link)?{...x,caption,status:item.status}:x);lcStore(updated);lcSendCaptionUpdate(item);lcRender();msg.textContent='Instagram caption found and sent to Google Sheet. Please review the caption.';}else{msg.textContent='Instagram link saved. Caption could not be read automatically; manual review required.';}});
  }catch(err){
   msg.textContent='Collector error: '+(err&&err.message?err.message:String(err));
