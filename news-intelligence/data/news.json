@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T02:40:14.956917+00:00",
+  "last_updated": "2026-12-19T08:39:43.479450+00:00",
   "items": [
     {
       "id": "74674337a1420915",
@@ -11,7 +11,7 @@
       "published": null,
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
-      "collected_at": "2026-12-19T02:40:14.956917+00:00"
+      "collected_at": "2026-12-19T08:39:43.479450+00:00"
     },
     {
       "id": "f69e2684d1e164b0",
@@ -8856,9 +8856,21 @@
     "fff65c8261e15640"
   ],
   "collector": "approved-central-education-and-all-pralhad-joshi-public-search-v17",
-  "feeds_succeeded": 19,
+  "feeds_succeeded": 11,
   "feeds_configured": 18,
-  "errors": [],
+  "errors": [
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry Instagram Google Search: HTTP Error 429: Too Many Requests",
+    "Education Ministry Instagram Google Search: HTTP Error 429: Too Many Requests",
+    "Education Ministry Instagram Google Search: HTTP Error 429: Too Many Requests",
+    "Education Ministry Instagram Google Search: HTTP Error 429: Too Many Requests"
+  ],
   "status": "ok",
   "note": "Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."
 }
