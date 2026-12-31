@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-30T22:20:45.938363+00:00",
+  "last_updated": "2026-12-31T02:53:10.913160+00:00",
   "items": [
+    {
+      "id": "74674337a1420915",
+      "category": "Education Ministry",
+      "title": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357401",
+      "source": "PIB · Official RSS",
+      "platform": "News",
+      "published": null,
+      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
+      "status": "review_required",
+      "collected_at": "2026-12-31T02:53:10.913160+00:00"
+    },
     {
       "id": "0f288a6faedcb6fa",
       "category": "Education Ministry",
@@ -960,18 +972,6 @@
       "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
       "status": "review_required",
       "collected_at": "2026-12-30T22:20:45.938363+00:00"
-    },
-    {
-      "id": "74674337a1420915",
-      "category": "Education Ministry",
-      "title": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357401",
-      "source": "PIB · Official RSS",
-      "platform": "News",
-      "published": null,
-      "summary": "Automatically collected public-source candidate. Verify the original post/article, date, facts and relevance before sharing.",
-      "status": "review_required",
-      "collected_at": "2026-12-30T16:24:54.608433+00:00"
     },
     {
       "id": "397e038883ba2d7e",
@@ -12762,10 +12762,16 @@
     "fff65c8261e15640"
   ],
   "collector": "approved-central-education-and-all-pralhad-joshi-public-search-v17",
-  "feeds_succeeded": 17,
+  "feeds_succeeded": 11,
   "feeds_configured": 18,
   "errors": [
-    "Education Ministry: PIB RSS: not well-formed (invalid token): line 8, column 766"
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable",
+    "Education Ministry: news: HTTP Error 503: Service Unavailable"
   ],
   "status": "ok",
   "note": "Instagram priority search every five minutes plus scheduled Google News RSS and official PIB RSS. Uses anonymous Bing, Google Search HTML and DuckDuckGo public search for public Instagram post/reel URLs; no account login, cookies, API key or account connection. Search indexing is incomplete and may omit recent, private, login-only or unindexed posts. Five-minute checks do not guarantee five-minute discovery. Human verification required; coverage is not exhaustive."
